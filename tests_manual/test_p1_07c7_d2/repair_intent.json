@@ -1,0 +1,53 @@
+{
+  "created_at_utc": "2026-08-17T22:01:38.698561+00:00",
+  "d1_evidence_sha256": "6a3e9836c70eb569c25e3ff190ead8a81556e7e67dfc8f42b86d73e3d1982b8a",
+  "frozen_local_hashes": {
+    "modules\\confluencer.py": "ce72fb6a215af60f2429bc8aa70c91d90b3f9b9c0ef4c7a5160d96fa23c86004",
+    "tests_manual\\test_p1_07c1c\\STAGE4_CHUNKED_SHA256SUMS.txt": "be12822d97b692cb92210aace1eaece9ca43abbe5a53b42e18cf9e3e6673d0d0",
+    "tests_manual\\test_p1_07c6\\COMPLETED.json": "2ecd0044b183cd25e7d2929dacf743dd165f8228bcdf2d803caee94fa004530c",
+    "tests_manual\\test_p1_07c6\\continuation_manifest_v4.jsonl": "86d09dbd88c3260f41383501fec45b262feb9555f36fba4e92c0d935c66fdd83",
+    "tests_manual\\test_p1_07c6\\mutation_journal.jsonl": "a971ad83d868b8a6178b258b9ce78a1c2b7df171e63d2f2b34749c61aae19842",
+    "tests_manual\\test_p1_07c6\\progress.json": "03e2cfb9c28821a973e340583500aaf06f320dcb8630d657269a591458dcd57b",
+    "tests_manual\\test_p1_07c6_v4_s1_postrun_seal\\v4_postrun_duplicate_invocation_recovery_seal.json": "f16495f683c8ccdee7c064d728accecfa3ba67737799ee5b32cb980b7a8a1c94",
+    "tests_manual\\test_p1_07c7\\independent_real_confluence_final_getonly_seal.json": "63f67fa0c69db3ab2cbb3fca81248df02c1d3a862ee2c2973252ea4a4aa4db1d",
+    "tests_manual\\test_p1_07c7_d1\\full_corpus_parent_hierarchy_diagnosis.json": "6a3e9836c70eb569c25e3ff190ead8a81556e7e67dfc8f42b86d73e3d1982b8a",
+    "tests_manual\\test_p1_07c7_d1_full_corpus_getonly_parent_hierarchy_diagnosis.py": "b2b60f9932cf77bf395a8ee9ee0c5247ca6780530caa808fbfc6896493b37d2c",
+    "tests_manual\\test_p1_07c7_independent_real_confluence_final_getonly_seal.py": "395e2b992d6057e7faa21c9dcd1de836511e36cc3afbdcfb14000efaa096e121"
+  },
+  "mutation_contract": {
+    "body_sha256": "6c5db01d991abd2669a105aa47f6a41eade10036b07bf77aa5e81b3eb6d69f3c",
+    "from_version": 1,
+    "max_put_attempts": 1,
+    "method": "PUT",
+    "new_parent_id": "3510110",
+    "old_parent_id": "3412402",
+    "page_id": "3478114",
+    "space_id": "65718",
+    "title": "CHAPTER IIIOPERATING CONDITIONS FOR AIFMs : OPERATING CONDITIONS FOR AIFMs — 02013R0231-20240212",
+    "to_version": 2,
+    "url": "https://poubelletest100.atlassian.net/wiki/api/v2/pages/3478114"
+  },
+  "phase": "P1-07C7-D2",
+  "schema_version": 1,
+  "script_sha256": "16158700012ce449f88462e39506346043c5b841fcb2b48d91da8aa4a139656c",
+  "target": {
+    "checkpoint_state_path": "tests_manual\\test_p1_07c6\\document_states\\02013R0231-20240212.json",
+    "checkpoint_state_sha256": "498cb5c4146d5a3a197ec8979322755371832e06a2fa1bead1b9500f80c6c451",
+    "current_version": 1,
+    "desired_parent_id": "3510110",
+    "expected_body_sha256": "6c5db01d991abd2669a105aa47f6a41eade10036b07bf77aa5e81b3eb6d69f3c",
+    "expected_body_utf8_bytes": 81,
+    "local_synthetic_operation_key": "page:D2LOCAL:00001:CHAPTER IIIOPERATING CONDITIONS FOR AIFMs : OPERATING CONDITIONS FOR AIFMs",
+    "next_version": 2,
+    "normalized_operation_identity": [
+      "page",
+      "CHAPTER IIIOPERATING CONDITIONS FOR AIFMs : OPERATING CONDITIONS FOR AIFMs"
+    ],
+    "page_id": "3478114",
+    "persisted_operation_key": "page:3510110:CHAPTER IIIOPERATING CONDITIONS FOR AIFMs : OPERATING CONDITIONS FOR AIFMs",
+    "reg_id": "02013R0231-20240212",
+    "remote_raw_body_sha256": "6c5db01d991abd2669a105aa47f6a41eade10036b07bf77aa5e81b3eb6d69f3c",
+    "title": "CHAPTER IIIOPERATING CONDITIONS FOR AIFMs : OPERATING CONDITIONS FOR AIFMs — 02013R0231-20240212",
+    "wrong_parent_id": "3412402"
+  }
+}

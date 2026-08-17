@@ -1,0 +1,178 @@
+{
+  "checks": {
+    "all_frozen_local_artifacts_unchanged": true,
+    "d1_unique_target_red_exact": true,
+    "desired_parent_id_exact": true,
+    "desired_parent_space_current": true,
+    "desired_parent_title_exact": true,
+    "exactly_one_put_attempt": true,
+    "frozen_red_chain_green": true,
+    "manifest_body_sha_exact": true,
+    "manifest_body_size_exact": true,
+    "manifest_reg_id_exact": true,
+    "put_body_exact": true,
+    "put_parent_exact": true,
+    "put_response_id_exact": true,
+    "put_response_parent_now_desired": true,
+    "put_response_space_exact": true,
+    "put_response_status_current": true,
+    "put_response_title_exact": true,
+    "put_response_version_exact": true,
+    "put_target_page_exact": true,
+    "put_title_exact": true,
+    "put_version_exact": true,
+    "readback_id_exact": true,
+    "readback_parent_desired": true,
+    "readback_space_exact": true,
+    "readback_status_current": true,
+    "readback_storage_present": true,
+    "readback_storage_structure_exact": true,
+    "readback_title_exact": true,
+    "readback_version_exact": true,
+    "space_key_exact": true,
+    "state_operation_identity_normalized_exact": true,
+    "state_page_id_exact": true,
+    "state_parent_desired": true,
+    "state_status_SUCCESS": true,
+    "target_id_exact": true,
+    "target_space_exact": true,
+    "target_status_current": true,
+    "target_storage_present": true,
+    "target_storage_structure_matches_product": true,
+    "target_title_exact": true,
+    "target_version_int": true,
+    "target_wrong_parent_still_exact": true,
+    "token_present": true,
+    "url_exact": true,
+    "user_exact": true,
+    "wrong_parent_id_exact": true,
+    "wrong_parent_space_current": true,
+    "wrong_parent_title_exact": true,
+    "zero_blocked_write_attempts": true,
+    "zero_delete": true,
+    "zero_patch": true,
+    "zero_post": true
+  },
+  "classification": "GUARDED_SINGLE_REMOTE_PARENT_HIERARCHY_REPAIR_GREEN_D2",
+  "completed_sha256_final": "2ecd0044b183cd25e7d2929dacf743dd165f8228bcdf2d803caee94fa004530c",
+  "decision": "Exactly one remote parent hierarchy defect was repaired in place. C6 checkpoints were already semantically correct and remain byte-identical. A new distinct C7-V2 full GET-only seal is required before P1-07 closure.",
+  "error": null,
+  "finished_at_utc": "2026-08-17T22:01:39.425099+00:00",
+  "journal_sha256_final": "a971ad83d868b8a6178b258b9ce78a1c2b7df171e63d2f2b34749c61aae19842",
+  "local_immutability": {
+    "modules\\confluencer.py": true,
+    "tests_manual\\test_p1_07c1c\\STAGE4_CHUNKED_SHA256SUMS.txt": true,
+    "tests_manual\\test_p1_07c6\\COMPLETED.json": true,
+    "tests_manual\\test_p1_07c6\\continuation_manifest_v4.jsonl": true,
+    "tests_manual\\test_p1_07c6\\mutation_journal.jsonl": true,
+    "tests_manual\\test_p1_07c6\\progress.json": true,
+    "tests_manual\\test_p1_07c6_v4_s1_postrun_seal\\v4_postrun_duplicate_invocation_recovery_seal.json": true,
+    "tests_manual\\test_p1_07c7\\independent_real_confluence_final_getonly_seal.json": true,
+    "tests_manual\\test_p1_07c7_d1\\full_corpus_parent_hierarchy_diagnosis.json": true,
+    "tests_manual\\test_p1_07c7_d1_full_corpus_getonly_parent_hierarchy_diagnosis.py": true,
+    "tests_manual\\test_p1_07c7_independent_real_confluence_final_getonly_seal.py": true
+  },
+  "network_request_count": 6,
+  "network_requests": [
+    {
+      "method": "GET",
+      "url": "https://poubelletest100.atlassian.net/wiki/rest/api/user/current"
+    },
+    {
+      "method": "GET",
+      "url": "https://poubelletest100.atlassian.net/wiki/api/v2/pages/3478114"
+    },
+    {
+      "method": "GET",
+      "url": "https://poubelletest100.atlassian.net/wiki/api/v2/pages/3510110"
+    },
+    {
+      "method": "GET",
+      "url": "https://poubelletest100.atlassian.net/wiki/api/v2/pages/3412402"
+    },
+    {
+      "method": "PUT",
+      "url": "https://poubelletest100.atlassian.net/wiki/api/v2/pages/3478114"
+    },
+    {
+      "method": "GET",
+      "url": "https://poubelletest100.atlassian.net/wiki/api/v2/pages/3478114"
+    }
+  ],
+  "network_write_attempt_count": 1,
+  "network_write_attempts": [
+    {
+      "body_sha256": "6c5db01d991abd2669a105aa47f6a41eade10036b07bf77aa5e81b3eb6d69f3c",
+      "body_utf8_bytes": 81,
+      "http_status": 200,
+      "method": "PUT",
+      "page_id": "3478114",
+      "parent_id": "3510110",
+      "response_json": {
+        "_links": {
+          "base": "https://poubelletest100.atlassian.net/wiki",
+          "editui": "/pages/resumedraft.action?draftId=3478114",
+          "edituiv2": "/spaces/ekbspace/pages/edit-v2/3478114",
+          "tinyui": "/x/YhI1",
+          "webui": "/spaces/ekbspace/pages/3478114/CHAPTER+IIIOPERATING+CONDITIONS+FOR+AIFMs+OPERATING+CONDITIONS+FOR+AIFMs+02013R0231-20240212"
+        },
+        "authorId": "712020:bd1c1b4e-593d-49b8-9df5-530e099acaa5",
+        "body": {
+          "storage": {
+            "representation": "storage",
+            "value": "<p>CHAPTER IIIOPERATING CONDITIONS FOR AIFMs : OPERATING CONDITIONS FOR AIFMs</p>"
+          }
+        },
+        "createdAt": "2026-08-17T18:11:01.355Z",
+        "id": "3478114",
+        "lastOwnerId": null,
+        "ownerId": "712020:bd1c1b4e-593d-49b8-9df5-530e099acaa5",
+        "parentId": "3510110",
+        "parentType": "page",
+        "position": null,
+        "spaceId": "65718",
+        "status": "current",
+        "title": "CHAPTER IIIOPERATING CONDITIONS FOR AIFMs : OPERATING CONDITIONS FOR AIFMs — 02013R0231-20240212",
+        "version": {
+          "authorId": "712020:bd1c1b4e-593d-49b8-9df5-530e099acaa5",
+          "createdAt": "2026-08-17T22:01:39.146Z",
+          "message": "P1-07C7-D2 single certified parent hierarchy repair",
+          "minorEdit": false,
+          "ncsStepVersion": "1",
+          "number": 2
+        }
+      },
+      "space_id": "65718",
+      "title": "CHAPTER IIIOPERATING CONDITIONS FOR AIFMs : OPERATING CONDITIONS FOR AIFMs — 02013R0231-20240212",
+      "url": "https://poubelletest100.atlassian.net/wiki/api/v2/pages/3478114",
+      "version_number": 2
+    }
+  ],
+  "phase": "P1-07C7-D2",
+  "production_sha256_final": "ce72fb6a215af60f2429bc8aa70c91d90b3f9b9c0ef4c7a5160d96fa23c86004",
+  "progress_sha256_final": "03e2cfb9c28821a973e340583500aaf06f320dcb8630d657269a591458dcd57b",
+  "remote_mutation_reached": true,
+  "repair_intent_sha256": "1a220a0ab886e16320ec9c0b0fef0f68df2c58ea07b291750f5f97e63f3a4753",
+  "status": "GREEN",
+  "target": {
+    "checkpoint_state_path": "tests_manual\\test_p1_07c6\\document_states\\02013R0231-20240212.json",
+    "checkpoint_state_sha256": "498cb5c4146d5a3a197ec8979322755371832e06a2fa1bead1b9500f80c6c451",
+    "current_version": 1,
+    "desired_parent_id": "3510110",
+    "expected_body_sha256": "6c5db01d991abd2669a105aa47f6a41eade10036b07bf77aa5e81b3eb6d69f3c",
+    "expected_body_utf8_bytes": 81,
+    "local_synthetic_operation_key": "page:D2LOCAL:00001:CHAPTER IIIOPERATING CONDITIONS FOR AIFMs : OPERATING CONDITIONS FOR AIFMs",
+    "next_version": 2,
+    "normalized_operation_identity": [
+      "page",
+      "CHAPTER IIIOPERATING CONDITIONS FOR AIFMs : OPERATING CONDITIONS FOR AIFMs"
+    ],
+    "page_id": "3478114",
+    "persisted_operation_key": "page:3510110:CHAPTER IIIOPERATING CONDITIONS FOR AIFMs : OPERATING CONDITIONS FOR AIFMs",
+    "readback_raw_body_sha256": "6c5db01d991abd2669a105aa47f6a41eade10036b07bf77aa5e81b3eb6d69f3c",
+    "reg_id": "02013R0231-20240212",
+    "remote_raw_body_sha256": "6c5db01d991abd2669a105aa47f6a41eade10036b07bf77aa5e81b3eb6d69f3c",
+    "title": "CHAPTER IIIOPERATING CONDITIONS FOR AIFMs : OPERATING CONDITIONS FOR AIFMs — 02013R0231-20240212",
+    "wrong_parent_id": "3412402"
+  }
+}

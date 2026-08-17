@@ -1,0 +1,157 @@
+{
+  "artifact_hashes": {
+    "candidate_entrypoints_and_configs": "7258e861481fbc3b73b454caa971252ce379f19195577a1164e1f03680388c9f",
+    "critical_anchor_hashes": "5a473bfbfbf54a7b755de72251340fb3963e95584e7a02b4ac95f3e3c51cab14",
+    "git_status_porcelain": "61fb4959350b0f9ca6cc45b45140b7e8d789af3dd0c9cd3013b77d56b2bf5f93",
+    "git_tracked_sha256sums": "61fb4959350b0f9ca6cc45b45140b7e8d789af3dd0c9cd3013b77d56b2bf5f93",
+    "pip_freeze_all": "f9110f72affa7640adc10b47aaa770161234bfdfbeccb8da9d3a11cd721d8400",
+    "production_surface_sha256sums": "3f546f9981ce28765eb9fbcf4a75254dded0482ad1ad9c8bf2dda65b1f29c3d0",
+    "runtime_environment": "402f2404af795f9ed4ce372231c08388d8656577e9cdeecdb6adc06bd202148c"
+  },
+  "artifacts": {
+    "candidate_entrypoints_and_configs": "tests_manual/test_p2_00_baseline_freeze/candidate_entrypoints_and_configs.json",
+    "critical_anchor_hashes": "tests_manual/test_p2_00_baseline_freeze/critical_anchor_hashes.json",
+    "git_status_porcelain": "tests_manual/test_p2_00_baseline_freeze/git_status_porcelain.txt",
+    "git_tracked_sha256sums": "tests_manual/test_p2_00_baseline_freeze/git_tracked_sha256sums.txt",
+    "pip_freeze_all": "tests_manual/test_p2_00_baseline_freeze/pip_freeze_all.txt",
+    "production_surface_sha256sums": "tests_manual/test_p2_00_baseline_freeze/production_surface_sha256sums.txt",
+    "runtime_environment": "tests_manual/test_p2_00_baseline_freeze/runtime_environment.json"
+  },
+  "checks": {
+    "c7_v2_semantic_closed_green": true,
+    "critical_p1_07_chain_exact": true,
+    "e2e_space_name_frozen_EKB_E2E": true,
+    "entrypoint_config_discovery_captured": true,
+    "git_baseline_captured": true,
+    "production_surface_captured": true,
+    "runtime_dependencies_captured": true,
+    "zero_confluence_contact": true,
+    "zero_network": true,
+    "zero_production_modification": true
+  },
+  "classification": "EKB_RPC_PRE_E2E_PRODUCTION_BASELINE_FROZEN_P2_00",
+  "confluence_contacted": false,
+  "created_at_utc": "2026-08-17T22:27:01.494815+00:00",
+  "critical_anchors": {
+    "modules/confluencer.py": {
+      "actual_sha256": "ce72fb6a215af60f2429bc8aa70c91d90b3f9b9c0ef4c7a5160d96fa23c86004",
+      "expected_sha256": "ce72fb6a215af60f2429bc8aa70c91d90b3f9b9c0ef4c7a5160d96fa23c86004",
+      "pass": true
+    },
+    "tests_manual/test_p1_07c1c/STAGE4_CHUNKED_SHA256SUMS.txt": {
+      "actual_sha256": "be12822d97b692cb92210aace1eaece9ca43abbe5a53b42e18cf9e3e6673d0d0",
+      "expected_sha256": "be12822d97b692cb92210aace1eaece9ca43abbe5a53b42e18cf9e3e6673d0d0",
+      "pass": true
+    },
+    "tests_manual/test_p1_07c6/COMPLETED.json": {
+      "actual_sha256": "2ecd0044b183cd25e7d2929dacf743dd165f8228bcdf2d803caee94fa004530c",
+      "expected_sha256": "2ecd0044b183cd25e7d2929dacf743dd165f8228bcdf2d803caee94fa004530c",
+      "pass": true
+    },
+    "tests_manual/test_p1_07c6/continuation_manifest_v4.jsonl": {
+      "actual_sha256": "86d09dbd88c3260f41383501fec45b262feb9555f36fba4e92c0d935c66fdd83",
+      "expected_sha256": "86d09dbd88c3260f41383501fec45b262feb9555f36fba4e92c0d935c66fdd83",
+      "pass": true
+    },
+    "tests_manual/test_p1_07c6/mutation_journal.jsonl": {
+      "actual_sha256": "a971ad83d868b8a6178b258b9ce78a1c2b7df171e63d2f2b34749c61aae19842",
+      "expected_sha256": "a971ad83d868b8a6178b258b9ce78a1c2b7df171e63d2f2b34749c61aae19842",
+      "pass": true
+    },
+    "tests_manual/test_p1_07c6/progress.json": {
+      "actual_sha256": "03e2cfb9c28821a973e340583500aaf06f320dcb8630d657269a591458dcd57b",
+      "expected_sha256": "03e2cfb9c28821a973e340583500aaf06f320dcb8630d657269a591458dcd57b",
+      "pass": true
+    },
+    "tests_manual/test_p1_07c7_d2/guarded_single_remote_parent_repair.json": {
+      "actual_sha256": "16213fd566e11815914861d527a50f63f068e7173b1a79005b14bcc4cef8e4c1",
+      "expected_sha256": "16213fd566e11815914861d527a50f63f068e7173b1a79005b14bcc4cef8e4c1",
+      "pass": true
+    },
+    "tests_manual/test_p1_07c7_d2/repair_intent.json": {
+      "actual_sha256": "1a220a0ab886e16320ec9c0b0fef0f68df2c58ea07b291750f5f97e63f3a4753",
+      "expected_sha256": "1a220a0ab886e16320ec9c0b0fef0f68df2c58ea07b291750f5f97e63f3a4753",
+      "pass": true
+    },
+    "tests_manual/test_p1_07c7_v2/independent_real_confluence_final_getonly_seal_v2.json": {
+      "actual_sha256": "b50ec8d303d8b6b5446cd94c66619e2f393b72c635cf17667fae405fb9c751f3",
+      "expected_sha256": "b50ec8d303d8b6b5446cd94c66619e2f393b72c635cf17667fae405fb9c751f3",
+      "pass": true
+    },
+    "tests_manual/test_p1_07c7_v2_independent_real_confluence_final_getonly_reseal.py": {
+      "actual_sha256": "df282708913c618f2752a187c62a05574a9820401b2477a493c3c13d47066aad",
+      "expected_sha256": "df282708913c618f2752a187c62a05574a9820401b2477a493c3c13d47066aad",
+      "pass": true
+    }
+  },
+  "decision": "Baseline frozen before P2 end-to-end FULL AUTO review. No product change is authorized without explicit evidence from the P2 review. P2-01 real pipeline and production entrypoint mapping is authorized.",
+  "error": null,
+  "future_e2e_target": {
+    "confluence_space_id": null,
+    "confluence_space_key": null,
+    "confluence_space_name": "EKB_E2E",
+    "status": "DECLARED_NOT_CREATED_BY_P2_00"
+  },
+  "git": {
+    "detected": false,
+    "probe": {
+      "available": true,
+      "returncode": 128,
+      "stderr": "fatal: not a git repository (or any of the parent directories): .git\n",
+      "stdout": ""
+    },
+    "status_porcelain_sha256": "61fb4959350b0f9ca6cc45b45140b7e8d789af3dd0c9cd3013b77d56b2bf5f93",
+    "tracked_file_count": 0,
+    "tracked_manifest_sha256": "61fb4959350b0f9ca6cc45b45140b7e8d789af3dd0c9cd3013b77d56b2bf5f93"
+  },
+  "network_used": false,
+  "phase": "P2-00",
+  "production_modified": false,
+  "production_surface": {
+    "file_count": 16,
+    "root_counts": {
+      "chunking_P1_01B_FINAL.py": 1,
+      "chunking_before_p1_01b.py": 1,
+      "config.py": 1,
+      "create_ekb_rpc_current_production_snapshot.cmd": 1,
+      "create_ekb_rpc_current_production_snapshot.py": 1,
+      "main.py": 1,
+      "modules": 9,
+      "requirements.txt": 1
+    },
+    "sha256_manifest": "3f546f9981ce28765eb9fbcf4a75254dded0482ad1ad9c8bf2dda65b1f29c3d0"
+  },
+  "project_root": "C:\\Users\\amine\\Documents\\EURLEX-1008\\ekb rpc",
+  "runtime": {
+    "cwd": "C:\\Users\\amine\\Documents\\EURLEX-1008\\ekb rpc",
+    "implementation": "CPython",
+    "machine": "AMD64",
+    "nonsecret_environment": {
+      "EKB_CONFLUENCE_SPACE_KEY": "ekbspace",
+      "EKB_CONFLUENCE_URL": "https://poubelletest100.atlassian.net/wiki",
+      "EKB_CONFLUENCE_USER": "poubelletest100@gmail.com",
+      "PYTHONIOENCODING": "utf-8 "
+    },
+    "pip_freeze_line_count": 44,
+    "pip_freeze_sha256": "f9110f72affa7640adc10b47aaa770161234bfdfbeccb8da9d3a11cd721d8400",
+    "platform": "Windows-11-10.0.22631-SP0",
+    "processor": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+    "project_root": "C:\\Users\\amine\\Documents\\EURLEX-1008\\ekb rpc",
+    "python_executable": "C:\\Users\\amine\\Documents\\EURLEX-1008\\ekb rpc\\.venv\\Scripts\\python.exe",
+    "python_version": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+    "python_version_info": [
+      3,
+      12,
+      0,
+      "final",
+      0
+    ],
+    "secret_presence_only": {
+      "ATLASSIAN_API_TOKEN": false,
+      "CONFLUENCE_API_TOKEN": false,
+      "EKB_CONFLUENCE_PASSWORD": true
+    }
+  },
+  "script_sha256": "1f4213668b76ba0b27d46082fa847d5add649df92e8ab50cde6f89f19bb497ba",
+  "status": "GREEN"
+}

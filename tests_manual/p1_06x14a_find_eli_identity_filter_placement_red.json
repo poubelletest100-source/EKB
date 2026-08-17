@@ -1,0 +1,134 @@
+{
+  "phase": "P1-06X14A",
+  "hashes_ok": true,
+  "candidate_order": {
+    "Regulation": [
+      "reg",
+      "reg_del",
+      "reg_impl"
+    ],
+    "Directive": [
+      "dir",
+      "dir_del",
+      "dir_impl"
+    ],
+    "Decision": [
+      "dec"
+    ]
+  },
+  "find_eli_source_sha256": "c83550425cfa10ddcc7076a8a9fb89a9d67d34e342ec1c9d9308e2ef7c86f1e0",
+  "cases": [
+    {
+      "name": "matching_first_candidate",
+      "requested_celex": "32016R0099",
+      "candidate_order": [
+        "reg",
+        "reg_del",
+        "reg_impl"
+      ],
+      "resources_by_candidate": {
+        "reg": [
+          "http://data.europa.eu/eli/reg/2016/99/oj"
+        ]
+      },
+      "result": "http://data.europa.eu/eli/reg/2016/99/oj",
+      "result_base_celex": "32016R0099",
+      "expected": "http://data.europa.eu/eli/reg/2016/99/oj",
+      "expected_base_celex": "32016R0099",
+      "result_identity_matches_request": true,
+      "session_calls": [
+        "https://eur-lex.europa.eu/eli/reg/2016/99/2026-08-16"
+      ],
+      "session_closed": false,
+      "exception": null,
+      "passed": true
+    },
+    {
+      "name": "wrong_first_correct_later",
+      "requested_celex": "32016R0099",
+      "candidate_order": [
+        "reg",
+        "reg_del",
+        "reg_impl"
+      ],
+      "resources_by_candidate": {
+        "reg": [
+          "http://data.europa.eu/eli/reg_impl/2025/790/oj"
+        ],
+        "reg_del": [
+          "http://data.europa.eu/eli/reg/2016/99/oj"
+        ]
+      },
+      "result": "http://data.europa.eu/eli/reg_impl/2025/790/oj",
+      "result_base_celex": "32025R0790",
+      "expected": "http://data.europa.eu/eli/reg/2016/99/oj",
+      "expected_base_celex": "32016R0099",
+      "result_identity_matches_request": false,
+      "session_calls": [
+        "https://eur-lex.europa.eu/eli/reg/2016/99/2026-08-16"
+      ],
+      "session_closed": false,
+      "exception": null,
+      "passed": false
+    },
+    {
+      "name": "wrong_only",
+      "requested_celex": "32016R0099",
+      "candidate_order": [
+        "reg",
+        "reg_del",
+        "reg_impl"
+      ],
+      "resources_by_candidate": {
+        "reg": [
+          "http://data.europa.eu/eli/reg_impl/2025/790/oj"
+        ]
+      },
+      "result": "http://data.europa.eu/eli/reg_impl/2025/790/oj",
+      "result_base_celex": "32025R0790",
+      "expected": null,
+      "expected_base_celex": null,
+      "result_identity_matches_request": false,
+      "session_calls": [
+        "https://eur-lex.europa.eu/eli/reg/2016/99/2026-08-16"
+      ],
+      "session_closed": false,
+      "exception": null,
+      "passed": false
+    },
+    {
+      "name": "wrong_document_type_first_correct_later",
+      "requested_celex": "32016R0099",
+      "candidate_order": [
+        "reg",
+        "reg_del",
+        "reg_impl"
+      ],
+      "resources_by_candidate": {
+        "reg": [
+          "http://data.europa.eu/eli/dir/2016/99/oj"
+        ],
+        "reg_del": [
+          "http://data.europa.eu/eli/reg/2016/99/oj"
+        ]
+      },
+      "result": "http://data.europa.eu/eli/dir/2016/99/oj",
+      "result_base_celex": "32016L0099",
+      "expected": "http://data.europa.eu/eli/reg/2016/99/oj",
+      "expected_base_celex": "32016R0099",
+      "result_identity_matches_request": false,
+      "session_calls": [
+        "https://eur-lex.europa.eu/eli/reg/2016/99/2026-08-16"
+      ],
+      "session_closed": false,
+      "exception": null,
+      "passed": false
+    }
+  ],
+  "checks": {
+    "nominal_green": true,
+    "upstream_identity_filter_green": false,
+    "needs_find_eli_filter": true,
+    "scrape_from_tuple_terminal_guard_required": true
+  }
+}

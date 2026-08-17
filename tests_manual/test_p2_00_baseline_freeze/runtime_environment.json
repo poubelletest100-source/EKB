@@ -1,0 +1,30 @@
+{
+  "cwd": "C:\\Users\\amine\\Documents\\EURLEX-1008\\ekb rpc",
+  "implementation": "CPython",
+  "machine": "AMD64",
+  "nonsecret_environment": {
+    "EKB_CONFLUENCE_SPACE_KEY": "ekbspace",
+    "EKB_CONFLUENCE_URL": "https://poubelletest100.atlassian.net/wiki",
+    "EKB_CONFLUENCE_USER": "poubelletest100@gmail.com",
+    "PYTHONIOENCODING": "utf-8 "
+  },
+  "pip_freeze_line_count": 44,
+  "pip_freeze_sha256": "f9110f72affa7640adc10b47aaa770161234bfdfbeccb8da9d3a11cd721d8400",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "processor": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+  "project_root": "C:\\Users\\amine\\Documents\\EURLEX-1008\\ekb rpc",
+  "python_executable": "C:\\Users\\amine\\Documents\\EURLEX-1008\\ekb rpc\\.venv\\Scripts\\python.exe",
+  "python_version": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+  "python_version_info": [
+    3,
+    12,
+    0,
+    "final",
+    0
+  ],
+  "secret_presence_only": {
+    "ATLASSIAN_API_TOKEN": false,
+    "CONFLUENCE_API_TOKEN": false,
+    "EKB_CONFLUENCE_PASSWORD": true
+  }
+}

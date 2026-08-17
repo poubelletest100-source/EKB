@@ -1,0 +1,312 @@
+Le run global est terminé, mais il met en évidence une différence importante entre « pipeline terminé avec code 0 » et « corpus complet ».
+
+Le résultat global est : 19/19 PDF racines téléchargés à l’étape 1, mais seulement 18/19 CELEX racines arrivent jusqu’aux JSON/chunks. Le CELEX racine manquant est précisément CRR 32013R0575. Le processus termine néanmoins en 4m 20s avec EXIT_CODE=0.
+
+Vue d’ensemble
+Étape	Entrée / tentatives	Résultat exploitable
+Stage 1 — racines	19	19 PDF téléchargés
+Stage 1 — descendants	252 tentatives	245 téléchargés
+Manifest total	—	264 PDF = 19 racines + 245 descendants
+Stage 2 — documents	259	55 succès de tâches, 204 échecs
+Stage 2 — dossiers uniques créés	—	53
+Stage 3	53 dossiers	52 parsés, 1 sans XML
+Stage 3	—	1 771 objets
+Stage 4	52 JSON	7 440 chunks
+Racines end-to-end	19	18/19 = 94,74 %
+
+Ces chiffres sont cohérents entre le manifest, le log et l’inventaire disque.
+
+1. depth=4 n’a pas réellement atteint 4 niveaux
+
+Le manifest est bien configuré avec :
+
+recursive_depth = 4
+
+mais l’arbre réellement obtenu est :
+
+depth 1 : 19
+depth 2 : 240
+depth 3 : 5
+depth 4 : 0
+
+Donc la profondeur maximale réellement atteinte est 3. Le Stage 1 a tenté 252 téléchargements récursifs et en a réussi 245.
+
+Un point beaucoup plus problématique apparaît dans le log : 114 PDF descendants provoquent :
+
+'IndirectObject' object is not iterable
+
+lors de l’extraction de leurs liens. Cela concerne 110 documents de profondeur 2 et 4 des 5 documents de profondeur 3.
+
+Cela ne signifie pas que les PDF n’ont pas été téléchargés. Cela signifie :
+
+PDF téléchargé
+      ↓
+lecture des annotations/liens
+      ↓
+ERROR IndirectObject
+      ↓
+branche non explorée davantage
+
+Donc depth=4 constitue aujourd’hui une limite maximale théorique, pas une garantie que quatre niveaux seront réellement parcourus.
+
+2. Le finding de propagation Stage 1 → Stage 2 est confirmé à grande échelle
+
+Le manifest contient :
+
+19 racines
++ 240 documents depth 2
++   5 documents depth 3
+= 264 documents
+
+Mais Stage 2 annonce :
+
+259 document(s) unique(s) à traiter
+
+Et :
+
+259 = 19 + 240
+
+Les 5 documents découverts au depth 3 sont donc absents de la file Stage 2.
+
+C’est exactement le comportement que nous avions démontré avec les petits tests 18b/18c, mais cette fois il est confirmé sur le vrai run complet.
+
+Donc augmenter RTS_DOWNLOAD_DEPTH ne suffit pas : les descendants plus profonds peuvent être téléchargés dans in_RTS, tout en n’étant jamais enrichis par ELI, parsés ni chunkés.
+
+3. Stage 2 est le principal goulet d’étranglement
+
+Sur les 259 tâches :
+
+55  Contenu enregistré
+198 ELI introuvable
+6   ELI trouvé mais CELEX impossible à identifier
+---
+259
+
+Soit :
+
+succès tâches Stage 2 : 21,24 %
+échecs                 : 78,76 %
+
+Parmi les 6 échecs après sélection d’un ELI, on trouve notamment :
+
+http://data.europa.eu/eli/reg/2013/575/2026-06-26
+
+c’est-à-dire le CRR lui-même.
+
+C’est particulièrement intéressant parce que quelques minutes auparavant notre test réel isolé avait téléchargé ce même CRR avec succès, avec FORMEX, PDF et HTML valides.
+
+Je ne conclurais pas encore que la concurrence est la cause du CRR : nous n’avons pas conservé le HTML exact reçu lors de l’échec global. Le fait sûr est :
+
+le même ELI que le runtime sait traiter correctement en exécution isolée a échoué pendant le run global.
+
+C’est un problème de robustesse très important.
+
+4. Les 19 actes racines
+
+Voici ce qui arrive réellement au bout du pipeline :
+
+CELEX source	Dossier résolu	Objets	Chunks	Statut
+32013R0575	—	0	0	FAIL
+32013L0036	02013L0036-20260711	196	803	OK
+32013R1024	32013R1024	35	219	OK
+32014R0468	32014R0468	154	263	OK
+32002L0087	02002L0087-20240109	41	137	OK
+32014L0049	02014L0049-20140702	24	124	OK
+32022R2554	32022R2554	65	459	OK
+32010R1093	02010R1093-20251231	97	304	OK
+32009L0065	02009L0065-20260416	138	478	OK
+32011L0061	02011L0061-20260416	77	462	OK
+32013R0345	02013R0345-20240109	35	99	OK
+32013R0346	02013R0346-20240109	36	108	OK
+32012R0648	02012R0648-20250117	138	708	OK
+32017R1129	02017R1129-20260605	53	303	OK
+32016R1011	02016R1011-20260101	84	361	OK
+32014R0909	02014R0909-20260117	83	343	OK
+32014R0596	02014R0596-20260605	42	229	OK
+32023R2631	02023R2631-20240109	74	214	OK
+32014L0059	02014L0059-20260511	149	826	OK
+
+Les 18 racines réussies représentent à elles seules :
+
+1 521 objets
+6 440 chunks
+
+Les documents liés ayant réussi ajoutent :
+
+250 objets
+1 000 chunks
+
+pour le total observé de 1 771 objets / 7 440 chunks.
+
+5. Nouveau problème réel de concurrence : 32024R3117
+
+Le log contient :
+
+WinError 32
+Le processus ne peut pas accéder au fichier car ce fichier
+est utilisé par un autre processus
+
+sur :
+
+...\32024R3117\pdf\L_202403117EN.pdf.part
+
+Ce n’est plus une hypothèse : deux workers peuvent effectivement converger vers la même cible physique et tenter d’écrire le même fichier.
+
+C’est cohérent avec un autre chiffre :
+
+55 messages "Contenu enregistré"
+mais seulement
+53 dossiers data\input uniques
+
+Deux destinations apparaissent deux fois dans le log :
+
+32024R3117
+32025R2338
+
+Le dédoublonnage actuel des tuples avant résolution ELI n’est donc pas suffisant pour empêcher deux entrées différentes de résoudre vers la même cible.
+
+Le cas 32024R3117 est encore plus intéressant : l’inventaire final contient simultanément :
+
+02024R3117-20251229
+32024R3117
+
+Le premier ne contient finalement aucun XML exploitable :
+
+[xml_parser] Aucun XML dans ...\02024R3117-20251229\xml
+
+alors que 32024R3117 est bien parsé en :
+
+27 éléments
+76 chunks
+
+Cela recoupe exactement notre finding précédent : « Contenu enregistré » ne garantit pas que PDF/HTML/XML sont réellement présents et valides.
+
+6. Stage 4 n’a pas enrichi davantage le corpus
+
+Le run termine Stage 4 par :
+
+[chunking] Plus de nouvelle référence au niveau 2.
+
+Il ne faut surtout pas interpréter cela comme :
+
+« le graphe réglementaire a été exhaustivement parcouru ».
+
+Nous avions déjà démontré que le regex Stage 4 ne détecte pratiquement pas les références juridiques naturelles du type :
+
+Regulation (EU) 2019/2033
+Directive 2014/59/EU
+
+Donc l’absence de « nouvelle référence » est principalement une propriété de la stratégie d’extraction actuelle, pas une preuve qu’aucune autre relation n’existe.
+
+7. Le EXIT_CODE=0 est maintenant un défaut démontré en production réelle
+
+C’est probablement la conclusion la plus importante de ce run.
+
+Nous avons :
+
+114 échecs de lecture de liens Stage 1
+7 échecs téléchargement récursif
+204 échecs Stage 2 sur 259
+CRR racine totalement absent
+1 dossier sans XML
+1 collision de fichier WinError32
+
+et pourtant :
+
+Pipeline terminée en 4m 20s
+EXIT_CODE=0
+
+Nos tests synthétiques 19b/19j avaient montré que cela pouvait arriver. Le run global vient de confirmer que cela arrive réellement.
+
+Donc actuellement :
+
+EXIT_CODE=0
+
+signifie essentiellement :
+
+aucune exception fatale n'a remonté jusqu'à main
+
+et pas :
+
+les documents demandés ont tous été téléchargés,
+résolus,
+parsés
+et chunkés correctement.
+
+Pour un pipeline alimentant un RAG, c’est un finding P0 : une chaîne CI/CD ou un job batch pourrait considérer le corpus comme publiable alors qu’un acte aussi central que le CRR est absent.
+
+Ce que je recommande maintenant
+
+Je ne lancerais surtout pas Confluence sur ce corpus.
+
+Et je ne modifierais pas encore le code.
+
+Avant la synthèse générale, je ferais une petite phase de recovery diagnostique, en conservant ce run intact comme baseline :
+
+baseline global actuel
+        ↓
+CRR manquant
++ 02024R3117 incomplet
++ forte sous-couverture related
+        ↓
+reprises ciblées
+
+Le premier objectif serait de comprendre pourquoi CRR réussit seul mais échoue dans le run parallèle, puis de vérifier si N_JOBS=1 supprime également le WinError 32.
+
+C’est à mon avis la dernière investigation utile avant de figer les REMARQUES finales : le run global vient de révéler deux comportements qui n’étaient pas visibles lors des tests unitaires isolés — l’échec intermittent d’un acte racine critique et une vraie collision d’écriture entre workers.
+
+oui nous devons découvrir toutes les erreurs de ce run
+Memory updated
+
+Oui. J’ai maintenant relu le log complet de 898 lignes, le manifest et l’inventaire final. Le run contient plusieurs familles d’erreurs distinctes ; il faut les fermer une par une avant la synthèse finale.
+
+Inventaire actuel des erreurs du run
+#	Zone	Erreur / anomalie	Volume	Statut
+1	Stage 1	'IndirectObject' object is not iterable pendant lecture des liens PDF	114	Erreur réelle confirmée
+2	Stage 1	téléchargements HTTP récursifs en échec	7	Confirmé
+3	Stage 1	URL anormale CELEX:3A32015R0233	1	À expliquer
+4	Stage 1	fichier suspect 31616A2.pdf dérivé d’une URL ESRB sans CELEX apparent	1	À expliquer
+5	Stage 1→2	depth 3 découvert/téléchargé mais non transmis à Stage 2	5 documents	Bug de couverture confirmé
+6	Stage 2	ELI introuvable	198/259	Confirmé, causes à classifier
+7	Stage 2	ELI sélectionné mais CELEX impossible à extraire	6/259	Confirmé
+8	Stage 2	concurrence sur une même cible	au moins 2 cibles	Confirmé
+9	Stage 2	WinError 32 sur 32024R3117	1	Race condition confirmée
+10	Stage 2→3	faux succès : dossier créé mais manifestations absentes	02024R3117-20251229	Confirmé
+11	Stage 3	dossier sans XML	1/53	Confirmé
+12	Stage 2/3	XMLParsedAsHTMLWarning	31 occurrences réelles	Fragilité confirmée
+13	Pipeline	erreurs massives mais EXIT_CODE=0	1 run	P0 confirmé
+14	Logs	stdout joblib réordonné/bufferisé	global	Observabilité P1
+
+Le cas n°1 est extrêmement important : 114 des 245 descendants téléchargés, soit environ 46,5 %, n’ont pas pu être rescannés pour leurs liens. Le runtime attrape l’exception puis fait continue, ce qui coupe la branche de récursion.
+
+Les sept échecs HTTP comprennent notamment l’URL manifestement anormale :
+
+https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:3A32015R0233
+
+ainsi que plusieurs URLs CELEX retournant 404 et une ancienne URL EBA.
+
+Le manifest contient également ce cas étrange :
+
+31616A2.pdf
+
+alors que son URL source est une URL ESRB dont la query contient simplement un fragment hexadécimal ressemblant à ...31616a2.... Je le considère pour l’instant comme suspicion de faux positif d’identification, pas encore comme cause démontrée.
+
+Stage 2 est encore plus critique : sur 259 documents, nous avons exactement 55 succès déclarés, 198 ELI introuvables et 6 ELI trouvés mais CELEX impossible à identifier. Le CRR fait partie de ces six échecs, alors que ce même ELI avait réussi dans notre test isolé.
+
+Et nous avons une vraie preuve de concurrence : 32024R3117 et 32025R2338 sont chacun annoncés deux fois comme cible réussie, et 32024R3117 provoque un WinError 32 sur son fichier .part. Ce n’est plus un risque théorique.
+
+Une correction également importante par rapport à ce que j’avais relevé avant le run : la ligne DORA de l’Excel porte bien une incohérence Type=Directive, mais le runtime courant recalcule Type/Year/Number à partir de CELEX lorsqu’une colonne CELEX existe. DORA est donc transformé en Regulation et a bien produit 65 objets/459 chunks. C’est une anomalie de qualité du fichier source, pas une erreur opérationnelle de ce run.
+
+On commence par l’erreur la plus massive : IndirectObject
+
+La source du runtime montre que la récursion appelle _extract_all_links_from_pdf(), et qu’en cas d’exception elle abandonne simplement l’exploration de ce PDF.
+
+La première hypothèse à tester est très précise :
+
+sur certains PDF, /Annots est lui-même un IndirectObject PyPDF2 ; le code essaie de l’itérer sans le déréférencer.
+
+Nous allons vérifier les 114 fichiers réels, sans modifier EKB_rpc.
+
+Crée :
+
+notepad tests_manual\test_21a_indirectobject_fullrun.py

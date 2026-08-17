@@ -1,0 +1,35 @@
+{
+  "candidate_entrypoint_count": 3,
+  "candidate_entrypoints": [
+    {
+      "kind": "shell_launcher",
+      "path": "create_ekb_rpc_current_production_snapshot.cmd",
+      "sha256": "819471272f65c621e9176c76c0285b6b06e7718768508e1578229dc67c175bc4"
+    },
+    {
+      "kind": "python_entrypoint_candidate",
+      "markers": [
+        "python_main_guard"
+      ],
+      "path": "create_ekb_rpc_current_production_snapshot.py",
+      "sha256": "b9c4cb2c8d8df21c0d8c0f53f475f2afd64b972c8c4d8d43b2eeb9c520fdee09"
+    },
+    {
+      "kind": "python_entrypoint_candidate",
+      "markers": [
+        "python_main_guard",
+        "argparse"
+      ],
+      "path": "main.py",
+      "sha256": "f5f0a4e6a52b712d10c4e396eb21ade0b65eca72f67de15d8ef83fecf1676969"
+    }
+  ],
+  "config_file_count": 1,
+  "config_files": [
+    {
+      "path": "requirements.txt",
+      "sha256": "80ad9d86f1fda1c0b09fa3af2802e573a9ce86480d51388aa349c1c68b9ca372"
+    }
+  ],
+  "note": "Discovery only. P2-01 will determine the real production FULL AUTO path; no candidate is assumed to be canonical yet."
+}

@@ -1,0 +1,1508 @@
+{
+  "test": "P1-07A3B",
+  "hashes_ok": true,
+  "x12": {
+    "jsonl_rows": 264,
+    "latest_requested_celex": 259,
+    "unique_resolved_folders": 254,
+    "collision_folder_count": 5,
+    "collision_details": [
+      {
+        "folder": "32024R3117",
+        "folder_base_celex": "32024R3117",
+        "requested_celexes": [
+          "32022R1994",
+          "32024R0855"
+        ],
+        "physical_counts": {
+          "pdf": 1,
+          "html": 1,
+          "xml": 3,
+          "rdf": 2,
+          "zip": 0,
+          "other": 1
+        },
+        "requests": [
+          {
+            "celex": "32022R1994",
+            "role": "related",
+            "status": "SUCCESS",
+            "resolution_status": null,
+            "eli_url": "http://data.europa.eu/eli/reg_impl/2024/3117/oj",
+            "returned_path": "C:\\Users\\amine\\Documents\\EURLEX-1008\\ekb rpc\\tests_manual\\test_p1_06x12\\acquired_documents\\32024R3117",
+            "artifact_counts": {
+              "pdf": 1,
+              "html": 1,
+              "xml": 3,
+              "rdf": 2,
+              "zip": 0,
+              "other": 1
+            },
+            "artifact_valid_counts": {
+              "pdf": 1,
+              "nonempty_html": 1,
+              "nonempty_xml": 3,
+              "nonempty_rdf": 2
+            }
+          },
+          {
+            "celex": "32024R0855",
+            "role": "related",
+            "status": "SUCCESS",
+            "resolution_status": null,
+            "eli_url": "http://data.europa.eu/eli/reg_impl/2024/3117/oj",
+            "returned_path": "C:\\Users\\amine\\Documents\\EURLEX-1008\\ekb rpc\\tests_manual\\test_p1_06x12\\acquired_documents\\32024R3117",
+            "artifact_counts": {
+              "pdf": 1,
+              "html": 1,
+              "xml": 3,
+              "rdf": 2,
+              "zip": 0,
+              "other": 1
+            },
+            "artifact_valid_counts": {
+              "pdf": 1,
+              "nonempty_html": 1,
+              "nonempty_xml": 3,
+              "nonempty_rdf": 2
+            }
+          }
+        ]
+      },
+      {
+        "folder": "32025R0790",
+        "folder_base_celex": "32025R0790",
+        "requested_celexes": [
+          "32016R0099",
+          "32025R0790"
+        ],
+        "physical_counts": {
+          "pdf": 1,
+          "html": 1,
+          "xml": 10,
+          "rdf": 2,
+          "zip": 0,
+          "other": 3
+        },
+        "requests": [
+          {
+            "celex": "32016R0099",
+            "role": "related",
+            "status": "SUCCESS",
+            "resolution_status": null,
+            "eli_url": "http://data.europa.eu/eli/reg_impl/2025/790/oj",
+            "returned_path": "C:\\Users\\amine\\Documents\\EURLEX-1008\\ekb rpc\\tests_manual\\test_p1_06x12\\acquired_documents\\32025R0790",
+            "artifact_counts": {
+              "pdf": 1,
+              "html": 1,
+              "xml": 10,
+              "rdf": 2,
+              "zip": 0,
+              "other": 3
+            },
+            "artifact_valid_counts": {
+              "pdf": 1,
+              "nonempty_html": 1,
+              "nonempty_xml": 10,
+              "nonempty_rdf": 2
+            }
+          },
+          {
+            "celex": "32025R0790",
+            "role": "related",
+            "status": "SUCCESS",
+            "resolution_status": null,
+            "eli_url": "http://data.europa.eu/eli/reg_impl/2025/790/oj",
+            "returned_path": "C:\\Users\\amine\\Documents\\EURLEX-1008\\ekb rpc\\tests_manual\\test_p1_06x12\\acquired_documents\\32025R0790",
+            "artifact_counts": {
+              "pdf": 1,
+              "html": 1,
+              "xml": 10,
+              "rdf": 2,
+              "zip": 0,
+              "other": 3
+            },
+            "artifact_valid_counts": {
+              "pdf": 1,
+              "nonempty_html": 1,
+              "nonempty_xml": 10,
+              "nonempty_rdf": 2
+            }
+          }
+        ]
+      },
+      {
+        "folder": "32025R0791",
+        "folder_base_celex": "32025R0791",
+        "requested_celexes": [
+          "32016R0098",
+          "32025R0791"
+        ],
+        "physical_counts": {
+          "pdf": 1,
+          "html": 1,
+          "xml": 4,
+          "rdf": 2,
+          "zip": 0,
+          "other": 1
+        },
+        "requests": [
+          {
+            "celex": "32016R0098",
+            "role": "related",
+            "status": "SUCCESS",
+            "resolution_status": null,
+            "eli_url": "http://data.europa.eu/eli/reg_del/2025/791/oj",
+            "returned_path": "C:\\Users\\amine\\Documents\\EURLEX-1008\\ekb rpc\\tests_manual\\test_p1_06x12\\acquired_documents\\32025R0791",
+            "artifact_counts": {
+              "pdf": 1,
+              "html": 1,
+              "xml": 4,
+              "rdf": 2,
+              "zip": 0,
+              "other": 1
+            },
+            "artifact_valid_counts": {
+              "pdf": 1,
+              "nonempty_html": 1,
+              "nonempty_xml": 4,
+              "nonempty_rdf": 2
+            }
+          },
+          {
+            "celex": "32025R0791",
+            "role": "related",
+            "status": "SUCCESS",
+            "resolution_status": null,
+            "eli_url": "http://data.europa.eu/eli/reg_del/2025/791/oj",
+            "returned_path": "C:\\Users\\amine\\Documents\\EURLEX-1008\\ekb rpc\\tests_manual\\test_p1_06x12\\acquired_documents\\32025R0791",
+            "artifact_counts": {
+              "pdf": 1,
+              "html": 1,
+              "xml": 4,
+              "rdf": 2,
+              "zip": 0,
+              "other": 1
+            },
+            "artifact_valid_counts": {
+              "pdf": 1,
+              "nonempty_html": 1,
+              "nonempty_xml": 4,
+              "nonempty_rdf": 2
+            }
+          }
+        ]
+      },
+      {
+        "folder": "32025R0855",
+        "folder_base_celex": "32025R0855",
+        "requested_celexes": [
+          "32021R0931",
+          "32025R0855"
+        ],
+        "physical_counts": {
+          "pdf": 1,
+          "html": 1,
+          "xml": 3,
+          "rdf": 2,
+          "zip": 0,
+          "other": 1
+        },
+        "requests": [
+          {
+            "celex": "32021R0931",
+            "role": "related",
+            "status": "SUCCESS",
+            "resolution_status": null,
+            "eli_url": "http://data.europa.eu/eli/reg_del/2025/855/oj",
+            "returned_path": "C:\\Users\\amine\\Documents\\EURLEX-1008\\ekb rpc\\tests_manual\\test_p1_06x12\\acquired_documents\\32025R0855",
+            "artifact_counts": {
+              "pdf": 1,
+              "html": 1,
+              "xml": 3,
+              "rdf": 2,
+              "zip": 0,
+              "other": 1
+            },
+            "artifact_valid_counts": {
+              "pdf": 1,
+              "nonempty_html": 1,
+              "nonempty_xml": 3,
+              "nonempty_rdf": 2
+            }
+          },
+          {
+            "celex": "32025R0855",
+            "role": "related",
+            "status": "SUCCESS",
+            "resolution_status": null,
+            "eli_url": "http://data.europa.eu/eli/reg_del/2025/855/oj",
+            "returned_path": "C:\\Users\\amine\\Documents\\EURLEX-1008\\ekb rpc\\tests_manual\\test_p1_06x12\\acquired_documents\\32025R0855",
+            "artifact_counts": {
+              "pdf": 1,
+              "html": 1,
+              "xml": 3,
+              "rdf": 2,
+              "zip": 0,
+              "other": 1
+            },
+            "artifact_valid_counts": {
+              "pdf": 1,
+              "nonempty_html": 1,
+              "nonempty_xml": 3,
+              "nonempty_rdf": 2
+            }
+          }
+        ]
+      },
+      {
+        "folder": "32025R0878",
+        "folder_base_celex": "32025R0878",
+        "requested_celexes": [
+          "32022R2060",
+          "32025R0878"
+        ],
+        "physical_counts": {
+          "pdf": 1,
+          "html": 1,
+          "xml": 3,
+          "rdf": 2,
+          "zip": 0,
+          "other": 1
+        },
+        "requests": [
+          {
+            "celex": "32022R2060",
+            "role": "related",
+            "status": "SUCCESS",
+            "resolution_status": null,
+            "eli_url": "http://data.europa.eu/eli/reg_del/2025/878/oj",
+            "returned_path": "C:\\Users\\amine\\Documents\\EURLEX-1008\\ekb rpc\\tests_manual\\test_p1_06x12\\acquired_documents\\32025R0878",
+            "artifact_counts": {
+              "pdf": 1,
+              "html": 1,
+              "xml": 3,
+              "rdf": 2,
+              "zip": 0,
+              "other": 1
+            },
+            "artifact_valid_counts": {
+              "pdf": 1,
+              "nonempty_html": 1,
+              "nonempty_xml": 3,
+              "nonempty_rdf": 2
+            }
+          },
+          {
+            "celex": "32025R0878",
+            "role": "related",
+            "status": "SUCCESS",
+            "resolution_status": null,
+            "eli_url": "http://data.europa.eu/eli/reg_del/2025/878/oj",
+            "returned_path": "C:\\Users\\amine\\Documents\\EURLEX-1008\\ekb rpc\\tests_manual\\test_p1_06x12\\acquired_documents\\32025R0878",
+            "artifact_counts": {
+              "pdf": 1,
+              "html": 1,
+              "xml": 3,
+              "rdf": 2,
+              "zip": 0,
+              "other": 1
+            },
+            "artifact_valid_counts": {
+              "pdf": 1,
+              "nonempty_html": 1,
+              "nonempty_xml": 3,
+              "nonempty_rdf": 2
+            }
+          }
+        ]
+      }
+    ],
+    "logical_artifact_totals": {
+      "html": 259,
+      "other": 541,
+      "pdf": 259,
+      "rdf": 518,
+      "xml": 895,
+      "zip": 0
+    },
+    "physical_artifact_totals": {
+      "pdf": 254,
+      "html": 254,
+      "xml": 872,
+      "rdf": 508,
+      "zip": 0,
+      "other": 534
+    },
+    "logical_minus_physical": {
+      "html": 5,
+      "other": 7,
+      "pdf": 5,
+      "rdf": 10,
+      "xml": 23,
+      "zip": 0
+    }
+  },
+  "common_folder_diff": {
+    "common_count": 53,
+    "classification_counts": {
+      "MIXED_DIFFERENCE": 52,
+      "RUNTIME_STRICT_SUBSET_OF_X12": 1
+    },
+    "aggregate": {
+      "only_x12_files": 110,
+      "only_runtime_files": 208,
+      "hash_mismatches": 0,
+      "shared_same_hash": 283
+    },
+    "comparisons": {
+      "02002L0087-20240109": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/02002L0087-20240109.json",
+          "json/02002L0087-20240109_chunked.json",
+          "txt/02002L0087-20240109_long.txt",
+          "txt/02002L0087-20240109_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "02009L0065-20260416": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/02009L0065-20260416.json",
+          "json/02009L0065-20260416_chunked.json",
+          "txt/02009L0065-20260416_long.txt",
+          "txt/02009L0065-20260416_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "02010R1093-20251231": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/02010R1093-20251231.json",
+          "json/02010R1093-20251231_chunked.json",
+          "txt/02010R1093-20251231_long.txt",
+          "txt/02010R1093-20251231_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "02011L0061-20260416": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/02011L0061-20260416.json",
+          "json/02011L0061-20260416_chunked.json",
+          "txt/02011L0061-20260416_long.txt",
+          "txt/02011L0061-20260416_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "02012R0648-20250117": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/02012R0648-20250117.json",
+          "json/02012R0648-20250117_chunked.json",
+          "txt/02012R0648-20250117_long.txt",
+          "txt/02012R0648-20250117_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "02013L0036-20260711": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/02013L0036-20260711.json",
+          "json/02013L0036-20260711_chunked.json",
+          "txt/02013L0036-20260711_long.txt",
+          "txt/02013L0036-20260711_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "02013R0345-20240109": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/02013R0345-20240109.json",
+          "json/02013R0345-20240109_chunked.json",
+          "txt/02013R0345-20240109_long.txt",
+          "txt/02013R0345-20240109_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "02013R0346-20240109": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/02013R0346-20240109.json",
+          "json/02013R0346-20240109_chunked.json",
+          "txt/02013R0346-20240109_long.txt",
+          "txt/02013R0346-20240109_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "02014L0049-20140702": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/02014L0049-20140702.json",
+          "json/02014L0049-20140702_chunked.json",
+          "txt/02014L0049-20140702_long.txt",
+          "txt/02014L0049-20140702_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "02014L0059-20260511": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/02014L0059-20260511.json",
+          "json/02014L0059-20260511_chunked.json",
+          "txt/02014L0059-20260511_long.txt",
+          "txt/02014L0059-20260511_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "02014R0528-20160602": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/02014R0528-20160602.json",
+          "json/02014R0528-20160602_chunked.json",
+          "txt/02014R0528-20160602_long.txt",
+          "txt/02014R0528-20160602_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "02014R0596-20260605": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/02014R0596-20260605.json",
+          "json/02014R0596-20260605_chunked.json",
+          "txt/02014R0596-20260605_long.txt",
+          "txt/02014R0596-20260605_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "02014R0909-20260117": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/02014R0909-20260117.json",
+          "json/02014R0909-20260117_chunked.json",
+          "txt/02014R0909-20260117_long.txt",
+          "txt/02014R0909-20260117_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "02015R2197-20231001": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/02015R2197-20231001.json",
+          "json/02015R2197-20231001_chunked.json",
+          "txt/02015R2197-20231001_long.txt",
+          "txt/02015R2197-20231001_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "02016R1011-20260101": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/02016R1011-20260101.json",
+          "json/02016R1011-20260101_chunked.json",
+          "txt/02016R1011-20260101_long.txt",
+          "txt/02016R1011-20260101_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "02016R1646-20221017": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/02016R1646-20221017.json",
+          "json/02016R1646-20221017_chunked.json",
+          "txt/02016R1646-20221017_long.txt",
+          "txt/02016R1646-20221017_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "02016R1801-20221225": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/02016R1801-20221225.json",
+          "json/02016R1801-20221225_chunked.json",
+          "txt/02016R1801-20221225_long.txt",
+          "txt/02016R1801-20221225_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "02017R1129-20260605": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/02017R1129-20260605.json",
+          "json/02017R1129-20260605_chunked.json",
+          "txt/02017R1129-20260605_long.txt",
+          "txt/02017R1129-20260605_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "02023R2631-20240109": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/02023R2631-20240109.json",
+          "json/02023R2631-20240109_chunked.json",
+          "txt/02023R2631-20240109_long.txt",
+          "txt/02023R2631-20240109_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "02024R3117-20251229": {
+        "classification": "RUNTIME_STRICT_SUBSET_OF_X12",
+        "x12_file_count": 7,
+        "runtime_file_count": 1,
+        "shared_path_count": 1,
+        "shared_same_hash_count": 1,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 6,
+        "only_runtime_count": 0,
+        "only_x12_sample": [
+          "html/CL2024R3117EN0010010.0001.html",
+          "pdf/CL2024R3117EN0010010.0001.pdf",
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf",
+          "xml/CL2024R3117EN0010010.0001.doc.xml",
+          "xml/CL2024R3117EN0010010.0001.xml"
+        ],
+        "only_runtime_sample": [],
+        "hash_mismatch_sample": []
+      },
+      "02024R3172-20260416": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/02024R3172-20260416.json",
+          "json/02024R3172-20260416_chunked.json",
+          "txt/02024R3172-20260416_long.txt",
+          "txt/02024R3172-20260416_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "32013R1024": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/32013R1024.json",
+          "json/32013R1024_chunked.json",
+          "txt/32013R1024_long.txt",
+          "txt/32013R1024_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "32014R0342": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 8,
+        "runtime_file_count": 10,
+        "shared_path_count": 6,
+        "shared_same_hash_count": 6,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/32014R0342.json",
+          "json/32014R0342_chunked.json",
+          "txt/32014R0342_long.txt",
+          "txt/32014R0342_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "32014R0468": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/32014R0468.json",
+          "json/32014R0468_chunked.json",
+          "txt/32014R0468_long.txt",
+          "txt/32014R0468_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "32014R1317": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/32014R1317.json",
+          "json/32014R1317_chunked.json",
+          "txt/32014R1317_long.txt",
+          "txt/32014R1317_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "32015R0062": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/32015R0062.json",
+          "json/32015R0062_chunked.json",
+          "txt/32015R0062_long.txt",
+          "txt/32015R0062_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "32015R0233": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 8,
+        "runtime_file_count": 10,
+        "shared_path_count": 6,
+        "shared_same_hash_count": 6,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/32015R0233.json",
+          "json/32015R0233_chunked.json",
+          "txt/32015R0233_long.txt",
+          "txt/32015R0233_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "32015R0585": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/32015R0585.json",
+          "json/32015R0585_chunked.json",
+          "txt/32015R0585_long.txt",
+          "txt/32015R0585_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "32015R0850": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/32015R0850.json",
+          "json/32015R0850_chunked.json",
+          "txt/32015R0850_long.txt",
+          "txt/32015R0850_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "32016R0709": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/32016R0709.json",
+          "json/32016R0709_chunked.json",
+          "txt/32016R0709_long.txt",
+          "txt/32016R0709_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "32016R2227": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/32016R2227.json",
+          "json/32016R2227_chunked.json",
+          "txt/32016R2227_long.txt",
+          "txt/32016R2227_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "32017R0072": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/32017R0072.json",
+          "json/32017R0072_chunked.json",
+          "txt/32017R0072_long.txt",
+          "txt/32017R0072_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "32017R0208": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/32017R0208.json",
+          "json/32017R0208_chunked.json",
+          "txt/32017R0208_long.txt",
+          "txt/32017R0208_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "32017R0954": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/32017R0954.json",
+          "json/32017R0954_chunked.json",
+          "txt/32017R0954_long.txt",
+          "txt/32017R0954_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "32017R1230": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/32017R1230.json",
+          "json/32017R1230_chunked.json",
+          "txt/32017R1230_long.txt",
+          "txt/32017R1230_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "32018R0634": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 9,
+        "runtime_file_count": 11,
+        "shared_path_count": 7,
+        "shared_same_hash_count": 7,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/32018R0634.json",
+          "json/32018R0634_chunked.json",
+          "txt/32018R0634_long.txt",
+          "txt/32018R0634_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "32018R1620": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/32018R1620.json",
+          "json/32018R1620_chunked.json",
+          "txt/32018R1620_long.txt",
+          "txt/32018R1620_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "32018R1889": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/32018R1889.json",
+          "json/32018R1889_chunked.json",
+          "txt/32018R1889_long.txt",
+          "txt/32018R1889_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "32020R0866": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 8,
+        "runtime_file_count": 10,
+        "shared_path_count": 6,
+        "shared_same_hash_count": 6,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/32020R0866.json",
+          "json/32020R0866_chunked.json",
+          "txt/32020R0866_long.txt",
+          "txt/32020R0866_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "32021R0930": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/32021R0930.json",
+          "json/32021R0930_chunked.json",
+          "txt/32021R0930_long.txt",
+          "txt/32021R0930_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "32021R2005": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 9,
+        "runtime_file_count": 11,
+        "shared_path_count": 7,
+        "shared_same_hash_count": 7,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/32021R2005.json",
+          "json/32021R2005_chunked.json",
+          "txt/32021R2005_long.txt",
+          "txt/32021R2005_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "32022R0676": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/32022R0676.json",
+          "json/32022R0676_chunked.json",
+          "txt/32022R0676_long.txt",
+          "txt/32022R0676_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "32022R1011": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/32022R1011.json",
+          "json/32022R1011_chunked.json",
+          "txt/32022R1011_long.txt",
+          "txt/32022R1011_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "32022R2554": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 7,
+        "runtime_file_count": 9,
+        "shared_path_count": 5,
+        "shared_same_hash_count": 5,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/32022R2554.json",
+          "json/32022R2554_chunked.json",
+          "txt/32022R2554_long.txt",
+          "txt/32022R2554_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "32023R2779": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 9,
+        "runtime_file_count": 11,
+        "shared_path_count": 7,
+        "shared_same_hash_count": 7,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/32023R2779.json",
+          "json/32023R2779_chunked.json",
+          "txt/32023R2779_long.txt",
+          "txt/32023R2779_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "32024R0397": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 8,
+        "runtime_file_count": 10,
+        "shared_path_count": 6,
+        "shared_same_hash_count": 6,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/32024R0397.json",
+          "json/32024R0397_chunked.json",
+          "txt/32024R0397_long.txt",
+          "txt/32024R0397_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "32024R1618": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 11,
+        "runtime_file_count": 13,
+        "shared_path_count": 9,
+        "shared_same_hash_count": 9,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/32024R1618.json",
+          "json/32024R1618_chunked.json",
+          "txt/32024R1618_long.txt",
+          "txt/32024R1618_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "32024R2795": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 8,
+        "runtime_file_count": 10,
+        "shared_path_count": 6,
+        "shared_same_hash_count": 6,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/32024R2795.json",
+          "json/32024R2795_chunked.json",
+          "txt/32024R2795_long.txt",
+          "txt/32024R2795_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "32024R3117": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 8,
+        "runtime_file_count": 10,
+        "shared_path_count": 6,
+        "shared_same_hash_count": 6,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/32024R3117.json",
+          "json/32024R3117_chunked.json",
+          "txt/32024R3117_long.txt",
+          "txt/32024R3117_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "32025R1265": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 9,
+        "runtime_file_count": 11,
+        "shared_path_count": 7,
+        "shared_same_hash_count": 7,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/32025R1265.json",
+          "json/32025R1265_chunked.json",
+          "txt/32025R1265_long.txt",
+          "txt/32025R1265_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "32025R1496": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 8,
+        "runtime_file_count": 10,
+        "shared_path_count": 6,
+        "shared_same_hash_count": 6,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/32025R1496.json",
+          "json/32025R1496_chunked.json",
+          "txt/32025R1496_long.txt",
+          "txt/32025R1496_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "32025R2338": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 8,
+        "runtime_file_count": 10,
+        "shared_path_count": 6,
+        "shared_same_hash_count": 6,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/32025R2338.json",
+          "json/32025R2338_chunked.json",
+          "txt/32025R2338_long.txt",
+          "txt/32025R2338_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      },
+      "32025R2475": {
+        "classification": "MIXED_DIFFERENCE",
+        "x12_file_count": 9,
+        "runtime_file_count": 11,
+        "shared_path_count": 7,
+        "shared_same_hash_count": 7,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 2,
+        "only_runtime_count": 4,
+        "only_x12_sample": [
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf"
+        ],
+        "only_runtime_sample": [
+          "json/32025R2475.json",
+          "json/32025R2475_chunked.json",
+          "txt/32025R2475_long.txt",
+          "txt/32025R2475_short.txt"
+        ],
+        "hash_mismatch_sample": []
+      }
+    }
+  },
+  "runtime_zero_xml": [
+    {
+      "folder": "02024R3117-20251229",
+      "runtime_xml": 0,
+      "x12_folder_exists": true,
+      "x12_xml": 2,
+      "diff": {
+        "classification": "RUNTIME_STRICT_SUBSET_OF_X12",
+        "x12_file_count": 7,
+        "runtime_file_count": 1,
+        "shared_path_count": 1,
+        "shared_same_hash_count": 1,
+        "shared_hash_mismatch_count": 0,
+        "only_x12_count": 6,
+        "only_runtime_count": 0,
+        "only_x12_sample": [
+          "html/CL2024R3117EN0010010.0001.html",
+          "pdf/CL2024R3117EN0010010.0001.pdf",
+          "rdf/object_full.rdf",
+          "rdf/tree_full.rdf",
+          "xml/CL2024R3117EN0010010.0001.doc.xml",
+          "xml/CL2024R3117EN0010010.0001.xml"
+        ],
+        "only_runtime_sample": [],
+        "hash_mismatch_sample": []
+      }
+    }
+  ],
+  "flags": {
+    "collision_all_same_artifact_counts": true,
+    "collision_any_folder_base_not_requested": true,
+    "collision_any_distinct_eli_urls": false,
+    "x12_unchanged": true,
+    "runtime_unchanged": true
+  }
+}

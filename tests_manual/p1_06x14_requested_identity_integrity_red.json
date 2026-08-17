@@ -1,0 +1,175 @@
+{
+  "phase": "P1-06X14-V2",
+  "status": "RED",
+  "hashes_ok": true,
+  "historical": {
+    "jsonl_rows": 264,
+    "latest_requested_celex": 259,
+    "mismatches": {
+      "32016R0098": "32025R0791",
+      "32016R0099": "32025R0790",
+      "32021R0931": "32025R0855",
+      "32022R1210": "32026R1291",
+      "32022R1994": "32024R3117",
+      "32022R2060": "32025R0878",
+      "32024R0855": "32024R3117"
+    },
+    "expected_mismatches": {
+      "32016R0098": "32025R0791",
+      "32016R0099": "32025R0790",
+      "32021R0931": "32025R0855",
+      "32022R1210": "32026R1291",
+      "32022R1994": "32024R3117",
+      "32022R2060": "32025R0878",
+      "32024R0855": "32024R3117"
+    },
+    "selected_eli_identity_exact": true,
+    "unparsable": [
+      {
+        "requested_celex": "32014D0077",
+        "folder": "22014D0077",
+        "eli_url": "http://data.europa.eu/eli/dec/2014/77/oj"
+      }
+    ],
+    "expected_unparsable": [
+      {
+        "requested_celex": "32014D0077",
+        "folder": "22014D0077",
+        "eli_url": "http://data.europa.eu/eli/dec/2014/77/oj"
+      }
+    ],
+    "storage_identity_exact": true
+  },
+  "cases": [
+    {
+      "name": "mismatch_regulation",
+      "doc_tuple": [
+        "Regulation",
+        2016,
+        99
+      ],
+      "requested_celex": "32016R0099",
+      "selected_eli": "http://data.europa.eu/eli/reg_impl/2025/790/oj",
+      "selected_base_celex": "32025R0790",
+      "identity_match": false,
+      "result": true,
+      "expected_result": false,
+      "scrape_calls": [
+        {
+          "eli_url": "http://data.europa.eu/eli/reg_impl/2025/790/oj",
+          "output_path": "C:\\Users\\amine\\Documents\\EURLEX-1008\\ekb rpc\\tests_manual\\_p1_06x14_no_write"
+        }
+      ],
+      "scrape_call_count": 1,
+      "expected_scrape_calls": 0,
+      "session_closed": true,
+      "exception": null,
+      "passed": false
+    },
+    {
+      "name": "mismatch_document_type",
+      "doc_tuple": [
+        "Directive",
+        2013,
+        36
+      ],
+      "requested_celex": "32013L0036",
+      "selected_eli": "http://data.europa.eu/eli/reg/2013/36/oj",
+      "selected_base_celex": "32013R0036",
+      "identity_match": false,
+      "result": true,
+      "expected_result": false,
+      "scrape_calls": [
+        {
+          "eli_url": "http://data.europa.eu/eli/reg/2013/36/oj",
+          "output_path": "C:\\Users\\amine\\Documents\\EURLEX-1008\\ekb rpc\\tests_manual\\_p1_06x14_no_write"
+        }
+      ],
+      "scrape_call_count": 1,
+      "expected_scrape_calls": 0,
+      "session_closed": true,
+      "exception": null,
+      "passed": false
+    },
+    {
+      "name": "matching_implementing_regulation",
+      "doc_tuple": [
+        "Regulation",
+        2025,
+        790
+      ],
+      "requested_celex": "32025R0790",
+      "selected_eli": "http://data.europa.eu/eli/reg_impl/2025/790/oj",
+      "selected_base_celex": "32025R0790",
+      "identity_match": true,
+      "result": true,
+      "expected_result": true,
+      "scrape_calls": [
+        {
+          "eli_url": "http://data.europa.eu/eli/reg_impl/2025/790/oj",
+          "output_path": "C:\\Users\\amine\\Documents\\EURLEX-1008\\ekb rpc\\tests_manual\\_p1_06x14_no_write"
+        }
+      ],
+      "scrape_call_count": 1,
+      "expected_scrape_calls": 1,
+      "session_closed": true,
+      "exception": null,
+      "passed": true
+    },
+    {
+      "name": "matching_consolidated_regulation",
+      "doc_tuple": [
+        "Regulation",
+        2013,
+        575
+      ],
+      "requested_celex": "32013R0575",
+      "selected_eli": "http://data.europa.eu/eli/reg/2013/575/2026-06-26",
+      "selected_base_celex": "32013R0575",
+      "identity_match": true,
+      "result": true,
+      "expected_result": true,
+      "scrape_calls": [
+        {
+          "eli_url": "http://data.europa.eu/eli/reg/2013/575/2026-06-26",
+          "output_path": "C:\\Users\\amine\\Documents\\EURLEX-1008\\ekb rpc\\tests_manual\\_p1_06x14_no_write"
+        }
+      ],
+      "scrape_call_count": 1,
+      "expected_scrape_calls": 1,
+      "session_closed": true,
+      "exception": null,
+      "passed": true
+    },
+    {
+      "name": "matching_decision",
+      "doc_tuple": [
+        "Decision",
+        2014,
+        77
+      ],
+      "requested_celex": "32014D0077",
+      "selected_eli": "http://data.europa.eu/eli/dec/2014/77/oj",
+      "selected_base_celex": "32014D0077",
+      "identity_match": true,
+      "result": true,
+      "expected_result": true,
+      "scrape_calls": [
+        {
+          "eli_url": "http://data.europa.eu/eli/dec/2014/77/oj",
+          "output_path": "C:\\Users\\amine\\Documents\\EURLEX-1008\\ekb rpc\\tests_manual\\_p1_06x14_no_write"
+        }
+      ],
+      "scrape_call_count": 1,
+      "expected_scrape_calls": 1,
+      "session_closed": true,
+      "exception": null,
+      "passed": true
+    }
+  ],
+  "checks": {
+    "nominal_green": true,
+    "mismatch_rejection_green": false,
+    "wrong_act_download_attempted": true
+  }
+}

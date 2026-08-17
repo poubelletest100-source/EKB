@@ -1,0 +1,144 @@
+# EKB_rpc — repository hygiene
+# Generated for the pre-E2E Git baseline.
+# Intentionally conservative: ambiguous project assets are NOT ignored here.
+
+# ---------------------------------------------------------------------------
+# Python environments / bytecode / caches
+# ---------------------------------------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# ---------------------------------------------------------------------------
+# IDE / OS noise
+# ---------------------------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------------------------------------------------------------------------
+# Office lock/temp files
+# ---------------------------------------------------------------------------
+~$*
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# ---------------------------------------------------------------------------
+# Runtime corpus / checkpoints
+# Large or regenerable operational state must not be committed.
+# ---------------------------------------------------------------------------
+/data/
+/checkpoints/
+
+# ---------------------------------------------------------------------------
+# Generated production snapshots / archives
+# ---------------------------------------------------------------------------
+/EKB_rpc_PRODUCTION_CURRENT_*.zip
+/EKB_rpc_PRODUCTION_CURRENT_*.zip.sha256.txt
+
+# ---------------------------------------------------------------------------
+# Root execution logs / diagnostic captures
+# Keep source code and Markdown; ignore reproducible console captures.
+# ---------------------------------------------------------------------------
+/*_output.txt
+/apply_*_output.txt
+/checkpoint_*_output.txt
+/verify_*_output.txt
+/full_run_*_output.txt
+/full_run_*_data_after.txt
+/modules_python_files.txt
+
+# Generic logs
+*.log
+
+# ---------------------------------------------------------------------------
+# Backup / patch-candidate copies
+# Canonical source remains tracked; historical backups stay outside Git.
+# ---------------------------------------------------------------------------
+*.bak
+*.orig
+*.rej
+*.pre_patch
+*.prepatch
+
+# ---------------------------------------------------------------------------
+# tests_manual
+#
+# Harness source files normally live directly under tests_manual/ and remain
+# trackable. Generated evidence/worktrees are typically directories named
+# test_* and are ignored by default. Critical immutable evidence can be
+# force-added explicitly with `git add -f <exact path>`.
+# ---------------------------------------------------------------------------
+/tests_manual/test_*/
+
+# Common generated test artifacts outside those directories
+/tests_manual/**/*.log
+/tests_manual/**/*_output.txt
+
+# ---------------------------------------------------------------------------
+# P2 / E2E future runtime directories
+# Source launchers/harnesses should live outside these generated run roots.
+# ---------------------------------------------------------------------------
+/tests_e2e/
+/e2e_runs/
+/runtime/
+/cache/
+/tmp/
+
+# ---------------------------------------------------------------------------
+# Secrets
+# Do NOT commit real environment files or credential material.
+# Templates/examples remain allowed.
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.json
+credentials.json
+
+# ---------------------------------------------------------------------------
+# Historical duplicate/snapshot folders confirmed during P2-00 Git preflight
+# ---------------------------------------------------------------------------
+/ici/
+/version_1708/
+
+# Root historical test-console captures (source tests live under tests_manual/)
+# ---------------------------------------------------------------------------
+/test_*.txt
+
+# ---------------------------------------------------------------------------
+# Historical in-place source backups discovered by P2-00B
+# Examples: modules/legal_addresses.py.bak_p1_03..., chunking.py.bak_p1_04...
+# ---------------------------------------------------------------------------
+*.bak_*
+*.bak-*
+
+# ---------------------------------------------------------------------------
+# Historical root copies superseded by canonical production/docs
+# ---------------------------------------------------------------------------
+/chunking_P1_01B_FINAL.py
+/chunking_before_p1_01b.py
+/REMARQUES_EKB_RPC(1).md
+/REMARQUES_EKB_RPC(1).docx
+/REMARQUES_EKB_RPC_MAJ_2026-08-14.md
+/REMARQUES_EKB_RPC_MAJ_2026-08-14.docx
+/REMARQUES_EKB_RPC.docx

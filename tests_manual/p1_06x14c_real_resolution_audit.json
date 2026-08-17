@@ -1,0 +1,110 @@
+{
+  "phase": "P1-06X14C",
+  "reference_date": null,
+  "historical_wrong_targets": {
+    "32016R0098": "32025R0791",
+    "32016R0099": "32025R0790",
+    "32021R0931": "32025R0855",
+    "32022R1210": "32026R1291",
+    "32022R1994": "32024R3117",
+    "32022R2060": "32025R0878",
+    "32024R0855": "32024R3117"
+  },
+  "rows": [
+    {
+      "requested_celex": "32016R0098",
+      "doc_type": "Regulation",
+      "year": 2016,
+      "number": 98,
+      "historical_wrong_target": "32025R0791",
+      "selected_eli": "http://data.europa.eu/eli/reg_del/2016/98/oj",
+      "selected_base_celex": "32016R0098",
+      "classification": "CORRECT_RESOLVED",
+      "identity_match": true,
+      "exception": null
+    },
+    {
+      "requested_celex": "32016R0099",
+      "doc_type": "Regulation",
+      "year": 2016,
+      "number": 99,
+      "historical_wrong_target": "32025R0790",
+      "selected_eli": "http://data.europa.eu/eli/reg_impl/2016/99/oj",
+      "selected_base_celex": "32016R0099",
+      "classification": "CORRECT_RESOLVED",
+      "identity_match": true,
+      "exception": null
+    },
+    {
+      "requested_celex": "32021R0931",
+      "doc_type": "Regulation",
+      "year": 2021,
+      "number": 931,
+      "historical_wrong_target": "32025R0855",
+      "selected_eli": "http://data.europa.eu/eli/reg_del/2021/931/oj",
+      "selected_base_celex": "32021R0931",
+      "classification": "CORRECT_RESOLVED",
+      "identity_match": true,
+      "exception": null
+    },
+    {
+      "requested_celex": "32022R1210",
+      "doc_type": "Regulation",
+      "year": 2022,
+      "number": 1210,
+      "historical_wrong_target": "32026R1291",
+      "selected_eli": "http://data.europa.eu/eli/reg_impl/2022/1210/oj",
+      "selected_base_celex": "32022R1210",
+      "classification": "CORRECT_RESOLVED",
+      "identity_match": true,
+      "exception": null
+    },
+    {
+      "requested_celex": "32022R1994",
+      "doc_type": "Regulation",
+      "year": 2022,
+      "number": 1994,
+      "historical_wrong_target": "32024R3117",
+      "selected_eli": "http://data.europa.eu/eli/reg_impl/2022/1994/oj",
+      "selected_base_celex": "32022R1994",
+      "classification": "CORRECT_RESOLVED",
+      "identity_match": true,
+      "exception": null
+    },
+    {
+      "requested_celex": "32022R2060",
+      "doc_type": "Regulation",
+      "year": 2022,
+      "number": 2060,
+      "historical_wrong_target": "32025R0878",
+      "selected_eli": "http://data.europa.eu/eli/reg_del/2022/2060/oj",
+      "selected_base_celex": "32022R2060",
+      "classification": "CORRECT_RESOLVED",
+      "identity_match": true,
+      "exception": null
+    },
+    {
+      "requested_celex": "32024R0855",
+      "doc_type": "Regulation",
+      "year": 2024,
+      "number": 855,
+      "historical_wrong_target": "32024R3117",
+      "selected_eli": "http://data.europa.eu/eli/reg_impl/2024/855/oj",
+      "selected_base_celex": "32024R0855",
+      "classification": "CORRECT_RESOLVED",
+      "identity_match": true,
+      "exception": null
+    }
+  ],
+  "classification_counts": {
+    "CORRECT_RESOLVED": 7
+  },
+  "identity_safety_green": true,
+  "corpus_repair_ready": true,
+  "wrong_resolved": [],
+  "correct_resolved_count": 7,
+  "production_code_modified_by_test": false,
+  "production_corpus_modified_by_test": false,
+  "external_network_used": true,
+  "acquisition_download_invoked": false
+}

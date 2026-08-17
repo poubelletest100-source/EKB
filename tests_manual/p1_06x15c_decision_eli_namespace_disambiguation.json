@@ -1,0 +1,64 @@
+{
+  "phase": "P1-06X15C",
+  "requested_celex": "32014D0077",
+  "current_candidates": [
+    "dec"
+  ],
+  "current_selected": "http://data.europa.eu/eli/dec/2014/77/oj",
+  "current_exception": null,
+  "namespace_probes": [
+    {
+      "token": "dec",
+      "request_url": "https://eur-lex.europa.eu/eli/dec/2014/77/oj",
+      "http_status": 200,
+      "final_url": "https://eur-lex.europa.eu/eli/dec/2014/77/oj",
+      "id_local": [
+        {
+          "content": "22014D0077",
+          "resource": null,
+          "raw": "<meta about=\"http://data.europa.eu/eli/dec/2014/77/oj\" content=\"22014D0077\" lang=\"\" property=\"eli:id_local\"/>"
+        }
+      ],
+      "extracted_celex": "22014D0077",
+      "matches_requested": false,
+      "exception": null
+    },
+    {
+      "token": "dec_impl",
+      "request_url": "https://eur-lex.europa.eu/eli/dec_impl/2014/77/oj",
+      "http_status": 200,
+      "final_url": "https://eur-lex.europa.eu/eli/dec_impl/2014/77/oj",
+      "id_local": [
+        {
+          "content": "32014D0077",
+          "resource": null,
+          "raw": "<meta about=\"http://data.europa.eu/eli/dec_impl/2014/77/oj\" content=\"32014D0077\" lang=\"\" property=\"eli:id_local\"/>"
+        }
+      ],
+      "extracted_celex": "32014D0077",
+      "matches_requested": true,
+      "exception": null
+    },
+    {
+      "token": "dec_del",
+      "request_url": "https://eur-lex.europa.eu/eli/dec_del/2014/77/oj",
+      "http_status": 200,
+      "final_url": "https://eur-lex.europa.eu/eli/dec_del/2014/77/oj",
+      "id_local": [],
+      "extracted_celex": null,
+      "matches_requested": false,
+      "exception": null
+    }
+  ],
+  "exact_namespace_matches": [
+    "dec_impl"
+  ],
+  "dec_maps_foreign": true,
+  "dec_impl_maps_requested": true,
+  "current_selected_is_dec": true,
+  "decision_namespace_resolver_defect_proven": true,
+  "production_code_modified": false,
+  "production_corpus_modified": false,
+  "acquisition_download_invoked": false,
+  "external_network_used": true
+}

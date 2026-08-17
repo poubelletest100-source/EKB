@@ -1,0 +1,237 @@
+{
+  "phase": "P1-06X14-POSTPATCH-V2",
+  "status": "GREEN",
+  "expected_hashes": {
+    "main.py": "f5f0a4e6a52b712d10c4e396eb21ade0b65eca72f67de15d8ef83fecf1676969",
+    "config.py": "109a6375258d44c56281af0d280a16a399370fe1ccf1becd5f4b21b6380d0365",
+    "modules/eli_scraper.py": "2cfc63b91095567579e623d4ab9a7c75528804774fab926d40990da4cc237a36",
+    "modules/xml_parser.py": "b518da829419b4588ff24e96efe993e9f3473a965654062163c46847beb1ca6f",
+    "modules/chunking.py": "a892003185279e980846492de32ecc9cec8181831576b89b26cba2b4b7a9d19a",
+    "modules/eli_scraper.py.p1_06x14_pre_patch.bak": "095ceecbcbdbe7c76a1cf4c3ea8051444a8873f94a89d1b449f70573f2b5b135",
+    "tests_manual/test_p1_06x14_v2_requested_identity_integrity_red.py": "5e5758c0c6515d85c0d4330d84683fd3d7315e1f070bdf50ec11a84b37bf5627",
+    "tests_manual/test_p1_06x14a_find_eli_identity_filter_placement_red.py": "12a902959c935ea154eae2edda7c6665ad97ec465eab0b1a2dad7857e50b64b8",
+    "tests_manual/test_p1_06x14b_patch_insertion_point_anatomy.py": "eac16fb19e52bf9a6da3618eedd81252f0d40dbbc6e9c897ab25e914ea118643",
+    "tests_manual/apply_p1_06x14_v2_requested_identity_integrity_patch.py": "f886693a7e25df3ad7e8f825d1d56924ff4a6ffbd5d8a2ff945dfae981496417"
+  },
+  "hash_checks": {
+    "main.py": true,
+    "config.py": true,
+    "modules/eli_scraper.py": true,
+    "modules/xml_parser.py": true,
+    "modules/chunking.py": true,
+    "modules/eli_scraper.py.p1_06x14_pre_patch.bak": true,
+    "tests_manual/test_p1_06x14_v2_requested_identity_integrity_red.py": true,
+    "tests_manual/test_p1_06x14a_find_eli_identity_filter_placement_red.py": true,
+    "tests_manual/test_p1_06x14b_patch_insertion_point_anatomy.py": true,
+    "tests_manual/apply_p1_06x14_v2_requested_identity_integrity_patch.py": true
+  },
+  "patch_isolation": {
+    "anonymous_top_level_sequence_unchanged": true,
+    "helper_additions_exact": true,
+    "allowed_modified_functions_exact": true,
+    "unexpected_failures": [],
+    "isolated": true
+  },
+  "find_cases": [
+    {
+      "name": "matching_first_candidate",
+      "requested_celex": "32016R0099",
+      "candidate_order": [
+        "reg",
+        "reg_del",
+        "reg_impl"
+      ],
+      "resources_by_candidate": {
+        "reg": [
+          "http://data.europa.eu/eli/reg/2016/99/oj"
+        ]
+      },
+      "result": "http://data.europa.eu/eli/reg/2016/99/oj",
+      "result_base_celex": "32016R0099",
+      "expected_result": "http://data.europa.eu/eli/reg/2016/99/oj",
+      "expect_indeterminate": false,
+      "exception": null,
+      "session_calls": [
+        "https://eur-lex.europa.eu/eli/reg/2016/99/2026-08-16"
+      ],
+      "passed": true
+    },
+    {
+      "name": "wrong_first_correct_later",
+      "requested_celex": "32016R0099",
+      "candidate_order": [
+        "reg",
+        "reg_del",
+        "reg_impl"
+      ],
+      "resources_by_candidate": {
+        "reg": [
+          "http://data.europa.eu/eli/reg_impl/2025/790/oj"
+        ],
+        "reg_del": [
+          "http://data.europa.eu/eli/reg/2016/99/oj"
+        ]
+      },
+      "result": "http://data.europa.eu/eli/reg/2016/99/oj",
+      "result_base_celex": "32016R0099",
+      "expected_result": "http://data.europa.eu/eli/reg/2016/99/oj",
+      "expect_indeterminate": false,
+      "exception": null,
+      "session_calls": [
+        "https://eur-lex.europa.eu/eli/reg/2016/99/2026-08-16",
+        "https://eur-lex.europa.eu/eli/reg_del/2016/99/2026-08-16"
+      ],
+      "passed": true
+    },
+    {
+      "name": "wrong_document_type_first_correct_later",
+      "requested_celex": "32016R0099",
+      "candidate_order": [
+        "reg",
+        "reg_del",
+        "reg_impl"
+      ],
+      "resources_by_candidate": {
+        "reg": [
+          "http://data.europa.eu/eli/dir/2016/99/oj"
+        ],
+        "reg_del": [
+          "http://data.europa.eu/eli/reg/2016/99/oj"
+        ]
+      },
+      "result": "http://data.europa.eu/eli/reg/2016/99/oj",
+      "result_base_celex": "32016R0099",
+      "expected_result": "http://data.europa.eu/eli/reg/2016/99/oj",
+      "expect_indeterminate": false,
+      "exception": null,
+      "session_calls": [
+        "https://eur-lex.europa.eu/eli/reg/2016/99/2026-08-16",
+        "https://eur-lex.europa.eu/eli/reg_del/2016/99/2026-08-16"
+      ],
+      "passed": true
+    },
+    {
+      "name": "wrong_only_is_indeterminate",
+      "requested_celex": "32016R0099",
+      "candidate_order": [
+        "reg",
+        "reg_del",
+        "reg_impl"
+      ],
+      "resources_by_candidate": {
+        "reg": [
+          "http://data.europa.eu/eli/reg_impl/2025/790/oj"
+        ]
+      },
+      "result": null,
+      "result_base_celex": null,
+      "expected_result": null,
+      "expect_indeterminate": true,
+      "exception": {
+        "type": "_EliResolutionError",
+        "message": "ELI resolution did not reach a definitive result for Regulation/2016/99: indeterminate",
+        "resolution_status": "indeterminate",
+        "cause_type": "ValueError"
+      },
+      "session_calls": [
+        "https://eur-lex.europa.eu/eli/reg/2016/99/2026-08-16",
+        "https://eur-lex.europa.eu/eli/reg_del/2016/99/2026-08-16",
+        "https://eur-lex.europa.eu/eli/reg_impl/2016/99/2026-08-16"
+      ],
+      "passed": true
+    }
+  ],
+  "scrape_cases": [
+    {
+      "name": "terminal_mismatch_rejected",
+      "requested_celex": "32016R0099",
+      "selected_eli": "http://data.europa.eu/eli/reg_impl/2025/790/oj",
+      "selected_base_celex": "32025R0790",
+      "result": false,
+      "expected_result": false,
+      "scrape_calls": [],
+      "scrape_call_count": 0,
+      "expected_scrape_calls": 0,
+      "session_closed": true,
+      "exception": null,
+      "passed": true
+    },
+    {
+      "name": "terminal_type_mismatch_rejected",
+      "requested_celex": "32013L0036",
+      "selected_eli": "http://data.europa.eu/eli/reg/2013/36/oj",
+      "selected_base_celex": "32013R0036",
+      "result": false,
+      "expected_result": false,
+      "scrape_calls": [],
+      "scrape_call_count": 0,
+      "expected_scrape_calls": 0,
+      "session_closed": true,
+      "exception": null,
+      "passed": true
+    },
+    {
+      "name": "terminal_matching_implementing_regulation_allowed",
+      "requested_celex": "32025R0790",
+      "selected_eli": "http://data.europa.eu/eli/reg_impl/2025/790/oj",
+      "selected_base_celex": "32025R0790",
+      "result": true,
+      "expected_result": true,
+      "scrape_calls": [
+        "http://data.europa.eu/eli/reg_impl/2025/790/oj"
+      ],
+      "scrape_call_count": 1,
+      "expected_scrape_calls": 1,
+      "session_closed": true,
+      "exception": null,
+      "passed": true
+    },
+    {
+      "name": "terminal_matching_consolidated_regulation_allowed",
+      "requested_celex": "32013R0575",
+      "selected_eli": "http://data.europa.eu/eli/reg/2013/575/2026-06-26",
+      "selected_base_celex": "32013R0575",
+      "result": true,
+      "expected_result": true,
+      "scrape_calls": [
+        "http://data.europa.eu/eli/reg/2013/575/2026-06-26"
+      ],
+      "scrape_call_count": 1,
+      "expected_scrape_calls": 1,
+      "session_closed": true,
+      "exception": null,
+      "passed": true
+    },
+    {
+      "name": "terminal_matching_decision_allowed",
+      "requested_celex": "32014D0077",
+      "selected_eli": "http://data.europa.eu/eli/dec/2014/77/oj",
+      "selected_base_celex": "32014D0077",
+      "result": true,
+      "expected_result": true,
+      "scrape_calls": [
+        "http://data.europa.eu/eli/dec/2014/77/oj"
+      ],
+      "scrape_call_count": 1,
+      "expected_scrape_calls": 1,
+      "session_closed": true,
+      "exception": null,
+      "passed": true
+    }
+  ],
+  "checks": {
+    "hashes_green": true,
+    "patch_isolated": true,
+    "find_eli_unchanged": true,
+    "x13_run_unchanged": true,
+    "x13_finalize_unchanged": true,
+    "upstream_identity_filter_green": true,
+    "wrong_only_never_wrong_resolved": true,
+    "wrong_only_indeterminate": true,
+    "terminal_guard_green": true,
+    "zero_wrong_act_scrapes": true
+  },
+  "failures": [],
+  "production_code_modified_by_test": false,
+  "external_network_used": false
+}

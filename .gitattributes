@@ -1,0 +1,51 @@
+# EKB_rpc repository line-ending and binary policy
+# Deterministic source checkout + byte-exact immutable evidence.
+
+* text=auto
+
+# Source and canonical root documentation: canonical LF
+*.py      text eol=lf
+*.md      text eol=lf
+*.txt     text eol=lf
+*.json    text eol=lf
+*.jsonl   text eol=lf
+*.csv     text eol=lf
+*.xml     text eol=lf
+*.html    text eol=lf
+*.htm     text eol=lf
+*.toml    text eol=lf
+*.yaml    text eol=lf
+*.yml     text eol=lf
+*.ini     text eol=lf
+*.cfg     text eol=lf
+*.sql     text eol=lf
+.gitignore     text eol=lf
+.gitattributes text eol=lf
+
+# Windows launchers: canonical CRLF in working tree
+*.cmd     text eol=crlf
+*.bat     text eol=crlf
+
+# ---------------------------------------------------------------------------
+# Immutable manual-test evidence/oracles: preserve exact historical bytes.
+# Root harnesses tests_manual/*.py remain governed by the *.py LF rule above.
+# ---------------------------------------------------------------------------
+tests_manual/test_*/** -text -diff
+tests_manual/*.json    -text -diff
+tests_manual/*.jsonl   -text -diff
+tests_manual/*.csv     -text -diff
+tests_manual/*.md      -text -diff
+tests_manual/*.txt     -text -diff
+
+# Binary assets: never normalize
+*.xlsx    binary
+*.xls     binary
+*.docx    binary
+*.pptx    binary
+*.pdf     binary
+*.zip     binary
+*.png     binary
+*.jpg     binary
+*.jpeg    binary
+*.gif     binary
+*.webp    binary

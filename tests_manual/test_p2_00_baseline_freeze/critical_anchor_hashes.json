@@ -1,0 +1,52 @@
+{
+  "modules/confluencer.py": {
+    "actual_sha256": "ce72fb6a215af60f2429bc8aa70c91d90b3f9b9c0ef4c7a5160d96fa23c86004",
+    "expected_sha256": "ce72fb6a215af60f2429bc8aa70c91d90b3f9b9c0ef4c7a5160d96fa23c86004",
+    "pass": true
+  },
+  "tests_manual/test_p1_07c1c/STAGE4_CHUNKED_SHA256SUMS.txt": {
+    "actual_sha256": "be12822d97b692cb92210aace1eaece9ca43abbe5a53b42e18cf9e3e6673d0d0",
+    "expected_sha256": "be12822d97b692cb92210aace1eaece9ca43abbe5a53b42e18cf9e3e6673d0d0",
+    "pass": true
+  },
+  "tests_manual/test_p1_07c6/COMPLETED.json": {
+    "actual_sha256": "2ecd0044b183cd25e7d2929dacf743dd165f8228bcdf2d803caee94fa004530c",
+    "expected_sha256": "2ecd0044b183cd25e7d2929dacf743dd165f8228bcdf2d803caee94fa004530c",
+    "pass": true
+  },
+  "tests_manual/test_p1_07c6/continuation_manifest_v4.jsonl": {
+    "actual_sha256": "86d09dbd88c3260f41383501fec45b262feb9555f36fba4e92c0d935c66fdd83",
+    "expected_sha256": "86d09dbd88c3260f41383501fec45b262feb9555f36fba4e92c0d935c66fdd83",
+    "pass": true
+  },
+  "tests_manual/test_p1_07c6/mutation_journal.jsonl": {
+    "actual_sha256": "a971ad83d868b8a6178b258b9ce78a1c2b7df171e63d2f2b34749c61aae19842",
+    "expected_sha256": "a971ad83d868b8a6178b258b9ce78a1c2b7df171e63d2f2b34749c61aae19842",
+    "pass": true
+  },
+  "tests_manual/test_p1_07c6/progress.json": {
+    "actual_sha256": "03e2cfb9c28821a973e340583500aaf06f320dcb8630d657269a591458dcd57b",
+    "expected_sha256": "03e2cfb9c28821a973e340583500aaf06f320dcb8630d657269a591458dcd57b",
+    "pass": true
+  },
+  "tests_manual/test_p1_07c7_d2/guarded_single_remote_parent_repair.json": {
+    "actual_sha256": "16213fd566e11815914861d527a50f63f068e7173b1a79005b14bcc4cef8e4c1",
+    "expected_sha256": "16213fd566e11815914861d527a50f63f068e7173b1a79005b14bcc4cef8e4c1",
+    "pass": true
+  },
+  "tests_manual/test_p1_07c7_d2/repair_intent.json": {
+    "actual_sha256": "1a220a0ab886e16320ec9c0b0fef0f68df2c58ea07b291750f5f97e63f3a4753",
+    "expected_sha256": "1a220a0ab886e16320ec9c0b0fef0f68df2c58ea07b291750f5f97e63f3a4753",
+    "pass": true
+  },
+  "tests_manual/test_p1_07c7_v2/independent_real_confluence_final_getonly_seal_v2.json": {
+    "actual_sha256": "b50ec8d303d8b6b5446cd94c66619e2f393b72c635cf17667fae405fb9c751f3",
+    "expected_sha256": "b50ec8d303d8b6b5446cd94c66619e2f393b72c635cf17667fae405fb9c751f3",
+    "pass": true
+  },
+  "tests_manual/test_p1_07c7_v2_independent_real_confluence_final_getonly_reseal.py": {
+    "actual_sha256": "df282708913c618f2752a187c62a05574a9820401b2477a493c3c13d47066aad",
+    "expected_sha256": "df282708913c618f2752a187c62a05574a9820401b2477a493c3c13d47066aad",
+    "pass": true
+  }
+}

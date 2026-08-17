@@ -1,0 +1,33 @@
+{
+  "phase": "P1-06X15A",
+  "requested_celex": "32014D0077",
+  "historical_folder": "22014D0077",
+  "decision_candidates": [
+    "dec"
+  ],
+  "selected_eli": "http://data.europa.eu/eli/dec/2014/77/oj",
+  "selected_base_celex": "32014D0077",
+  "selected_identity_green": true,
+  "landing": {
+    "status_code": 200,
+    "final_url": "https://eur-lex.europa.eu/eli/dec/2014/77/oj",
+    "final_base_celex": "32014D0077",
+    "redirected": true,
+    "id_local": [
+      {
+        "content": "22014D0077",
+        "resource": null,
+        "name": null,
+        "raw": "<meta about=\"http://data.europa.eu/eli/dec/2014/77/oj\" content=\"22014D0077\" lang=\"\" property=\"eli:id_local\"/>"
+      }
+    ]
+  },
+  "extracted_celex": "22014D0077",
+  "storage_identity_green": false,
+  "historical_reproduced": true,
+  "extractor_source": "def _extract_celex_from_eli_page(soup: BeautifulSoup) -> Optional[str]:\n    for tag in soup.find_all(\"meta\", attrs={\"property\": \"eli:id_local\"}):\n        value = tag.get(\"content\") or tag.get(\"resource\")\n        if value:\n            match = re.search(r\"(3\\d{4}[A-Z]\\d+)\", str(value), re.IGNORECASE)\n            if match:\n                return match.group(1).upper()\n            return str(value).replace(\"CELEX:\", \"\").strip().upper()\n\n    text = soup.get_text(\" \", strip=True)\n    match = re.search(r\"\\b3\\d{4}[A-Z]\\d+\\b\", text)\n    return match.group(0).upper() if match else None\n",
+  "production_code_modified": false,
+  "production_corpus_modified": false,
+  "external_network_used": true,
+  "acquisition_download_invoked": false
+}
