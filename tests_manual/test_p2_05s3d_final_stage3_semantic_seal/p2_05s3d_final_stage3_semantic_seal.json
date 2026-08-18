@@ -1,0 +1,122 @@
+{
+  "acquisition_invoked": false,
+  "canonical_stage2_modified": false,
+  "checks": {
+    "acquisition_not_invoked": true,
+    "canonical_stage2_not_modified": true,
+    "head_unchanged": true,
+    "modified_set_unchanged": true,
+    "network_not_used": true,
+    "production_not_modified": true,
+    "s2u_final_stage2_green": true,
+    "s3a_real_execution_green": true,
+    "s3b_differential_exact_and_localized": true,
+    "s3c_v1_five_preamble_source_omissions_proven": true,
+    "s3c_v2_article16_deleted_reconciled": true,
+    "stage3_content_types_exact": true,
+    "stage3_corpus_not_modified": true,
+    "stage3_crr_identity_exact": true,
+    "stage3_document_dirs_256": true,
+    "stage3_duplicate_metadata_id_zero": true,
+    "stage3_empty_objects_exactly_61_preambles": true,
+    "stage3_json_all_valid_lists": true,
+    "stage3_json_files_256": true,
+    "stage3_manifest_all_files_present": true,
+    "stage3_manifest_all_hashes_exact": true,
+    "stage3_manifest_rows_256": true,
+    "stage3_metadata_id_count_5173": true,
+    "stage3_no_manifest_extra": true,
+    "stage3_no_unlisted_json": true,
+    "stage3_not_rerun": true,
+    "stage3_total_objects_5173": true,
+    "stage4_not_invoked": true,
+    "staged_unchanged": true,
+    "tag_unchanged": true
+  },
+  "classification": "P2_05S3D_FINAL_CANONICAL_STAGE3_RECERTIFIED_GREEN",
+  "evidence_chain": {
+    "s2u_valid": true,
+    "s3a_valid": true,
+    "s3b_valid": true,
+    "s3c_v1_valid": true,
+    "s3c_v2_valid": true
+  },
+  "frozen": {
+    "S2U evidence": {
+      "actual_sha256": "07bd2305c791d90ac88b9105c0980a676d9cc5bbd563b55118d6c84395d6a518",
+      "expected_sha256": "07bd2305c791d90ac88b9105c0980a676d9cc5bbd563b55118d6c84395d6a518",
+      "pass": true,
+      "path": "C:\\Users\\amine\\Documents\\EURLEX-1008\\ekb rpc\\tests_manual\\test_p2_05s2u_final_canonical_stage2_recertification\\p2_05s2u_final_canonical_stage2_recertification.json"
+    },
+    "S3A JSON sums": {
+      "actual_sha256": "ad96c04a3e3e239e46c1a4933f962dc634b5ff7e8ab75759c9c1368ebc97c03c",
+      "expected_sha256": "ad96c04a3e3e239e46c1a4933f962dc634b5ff7e8ab75759c9c1368ebc97c03c",
+      "pass": true,
+      "path": "C:\\Users\\amine\\Documents\\EURLEX-1008\\ekb rpc\\tests_manual\\test_p2_05s3a_canonical_stage3_run\\STAGE3_JSON_SHA256SUMS.txt"
+    },
+    "S3A evidence": {
+      "actual_sha256": "2918683860a748e40c7fa8f754fdeb81be5f9c5eeb6f2a16ed1f30188fe8dc47",
+      "expected_sha256": "2918683860a748e40c7fa8f754fdeb81be5f9c5eeb6f2a16ed1f30188fe8dc47",
+      "pass": true,
+      "path": "C:\\Users\\amine\\Documents\\EURLEX-1008\\ekb rpc\\tests_manual\\test_p2_05s3a_canonical_stage3_run\\p2_05s3a_canonical_stage3_run.json"
+    },
+    "S3B evidence": {
+      "actual_sha256": "8d7cb697a5ce2fd27cf33ff0359e367008bc40affb14b1be94200ebd7cab6228",
+      "expected_sha256": "8d7cb697a5ce2fd27cf33ff0359e367008bc40affb14b1be94200ebd7cab6228",
+      "pass": true,
+      "path": "C:\\Users\\amine\\Documents\\EURLEX-1008\\ekb rpc\\tests_manual\\test_p2_05s3b_stage3_semantic_differential\\p2_05s3b_stage3_semantic_differential.json"
+    },
+    "S3C-v1 evidence": {
+      "actual_sha256": "c1729711b2522033504ab0f052d67603d4f2059db24a429631b8b7fab9ec2e86",
+      "expected_sha256": "c1729711b2522033504ab0f052d67603d4f2059db24a429631b8b7fab9ec2e86",
+      "pass": true,
+      "path": "C:\\Users\\amine\\Documents\\EURLEX-1008\\ekb rpc\\tests_manual\\test_p2_05s3c_raw_formex_oracle\\p2_05s3c_raw_formex_oracle.json"
+    },
+    "S3C-v2 evidence": {
+      "actual_sha256": "6fe2fc27b5a7d22bb5bc368f81225dd5c71e3ca84735973fcd89405e100db7ea",
+      "expected_sha256": "6fe2fc27b5a7d22bb5bc368f81225dd5c71e3ca84735973fcd89405e100db7ea",
+      "pass": true,
+      "path": "C:\\Users\\amine\\Documents\\EURLEX-1008\\ekb rpc\\tests_manual\\test_p2_05s3c_v2_formex_stack_oracle\\p2_05s3c_v2_formex_stack_oracle.json"
+    },
+    "xml_parser": {
+      "actual_sha256": "b518da829419b4588ff24e96efe993e9f3473a965654062163c46847beb1ca6f",
+      "expected_sha256": "b518da829419b4588ff24e96efe993e9f3473a965654062163c46847beb1ca6f",
+      "pass": true,
+      "path": "C:\\Users\\amine\\Documents\\EURLEX-1008\\ekb rpc\\modules\\xml_parser.py"
+    }
+  },
+  "green": true,
+  "network_used": false,
+  "phase": "P2-05S3D",
+  "production_modified": false,
+  "run_at_local": "2026-08-18T23:14:25.415800+02:00",
+  "stage3_corpus": {
+    "content_types": {
+      "annex": 338,
+      "article": 4579,
+      "preamble": 256
+    },
+    "crr_identity_present": true,
+    "document_dirs": 256,
+    "duplicate_metadata_id_count": 0,
+    "duplicate_metadata_ids": {},
+    "empty_by_type": {
+      "preamble": 61
+    },
+    "invalid_json": [],
+    "json_file_count": 256,
+    "manifest_extra": [],
+    "manifest_hash_failures": [],
+    "manifest_missing": [],
+    "manifest_row_count": 256,
+    "metadata_id_count": 5173,
+    "non_list_json": [],
+    "total_objects": 5173,
+    "unlisted_json": []
+  },
+  "stage3_corpus_modified": false,
+  "stage3_final_recertified": true,
+  "stage3_rerun": false,
+  "stage4_authorized": true,
+  "stage4_invoked": false
+}

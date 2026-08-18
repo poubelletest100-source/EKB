@@ -1,0 +1,208 @@
+{
+  "acquisition_invoked": false,
+  "article_16_rows": [
+    {
+      "deleted_frame_count": 1,
+      "deleted_frames": [
+        {
+          "action": "DELETED",
+          "active_doc": "32025R0878",
+          "active_loc": "AR:1;PT:4",
+          "close_id": "C001001M005000",
+          "command": "EXPLICIT",
+          "level": "STRUCTURE",
+          "mod_level": "1",
+          "open_id": "O001001M005000",
+          "open_raw": "CLG.MDFO ID=\"O001001M005000\" IDREF=\"C001001M005000\" ACTION=\"DELETED\" LEVEL=\"STRUCTURE\" COMMAND=\"EXPLICIT\" ACTIVE.DOC=\"32025R0878\" ACTIVE.LOC=\"AR:1;PT:4\" MOD.LEVEL=\"1\"?"
+        }
+      ],
+      "identifier": "016",
+      "nested_article": false,
+      "open_frame_count": 1,
+      "open_frames": [
+        {
+          "action": "DELETED",
+          "active_doc": "32025R0878",
+          "active_loc": "AR:1;PT:4",
+          "close_id": "C001001M005000",
+          "command": "EXPLICIT",
+          "level": "STRUCTURE",
+          "mod_level": "1",
+          "open_id": "O001001M005000",
+          "open_raw": "CLG.MDFO ID=\"O001001M005000\" IDREF=\"C001001M005000\" ACTION=\"DELETED\" LEVEL=\"STRUCTURE\" COMMAND=\"EXPLICIT\" ACTIVE.DOC=\"32025R0878\" ACTIVE.LOC=\"AR:1;PT:4\" MOD.LEVEL=\"1\"?"
+        }
+      ],
+      "state": "DELETED",
+      "title": "Article 16 : Calculation of the own funds requirements for market risk under the alternative internal model approach for institutions having trading desks"
+    }
+  ],
+  "checks": {
+    "acquisition_not_invoked": true,
+    "all_robust_active_articles_present_in_direct_parser": true,
+    "article_16_absent_from_direct_and_persisted_parser": true,
+    "article_16_current_division_excludes": true,
+    "article_16_raw_exactly_one": true,
+    "article_16_robust_deleted": true,
+    "direct_parser_has_no_extra_vs_robust_active": true,
+    "head_unchanged": true,
+    "interpretation_is_s3c_v1_false_negative": true,
+    "modified_set_unchanged": true,
+    "network_not_used": true,
+    "raw_formex_stack_balanced": true,
+    "s3a_green_frozen": true,
+    "s3b_localized_green_frozen": true,
+    "s3c_v1_five_preambles_source_proven": true,
+    "stage3_corpus_not_rerun": true,
+    "stage4_not_invoked": true,
+    "staged_unchanged": true,
+    "tag_unchanged": true
+  },
+  "classification": "P2_05S3C_V2_FORMEX_STACK_RECONCILED_GREEN",
+  "current_division_simulation": {
+    "local_timeline": [
+      {
+        "attrs": {
+          "ACTION": "DELETED",
+          "ACTIVE.DOC": "32025R0878",
+          "ACTIVE.LOC": "AR:1;PT:4",
+          "COMMAND": "EXPLICIT",
+          "ID": "O001001M005000",
+          "IDREF": "C001001M005000",
+          "LEVEL": "STRUCTURE",
+          "MOD.LEVEL": "1"
+        },
+        "event": "PI",
+        "index": 1,
+        "is_to_delete_after": true,
+        "is_to_delete_before": false,
+        "raw": "CLG.MDFO ID=\"O001001M005000\" IDREF=\"C001001M005000\" ACTION=\"DELETED\" LEVEL=\"STRUCTURE\" COMMAND=\"EXPLICIT\" ACTIVE.DOC=\"32025R0878\" ACTIVE.LOC=\"AR:1;PT:4\" MOD.LEVEL=\"1\"?",
+        "target": "CLG.MDFO"
+      },
+      {
+        "event": "ARTICLE",
+        "identifier": "016",
+        "included_by_current_Division": false,
+        "index": 2,
+        "is_to_delete_before": true
+      },
+      {
+        "attrs": {
+          "ID": "C001001M005000",
+          "IDREF": "O001001M005000"
+        },
+        "event": "PI",
+        "index": 3,
+        "is_to_delete_after": false,
+        "is_to_delete_before": true,
+        "raw": "CLG.MDFC ID=\"C001001M005000\" IDREF=\"O001001M005000\"?",
+        "target": "CLG.MDFC"
+      },
+      {
+        "event": "ARTICLE",
+        "identifier": "017",
+        "included_by_current_Division": true,
+        "index": 4,
+        "is_to_delete_before": false
+      }
+    ],
+    "target_decision": {
+      "identifier": "016",
+      "included_by_current_Division": false,
+      "index": 2,
+      "is_to_delete_before": true
+    }
+  },
+  "direct_regdocument": {
+    "active_missing_from_direct": [],
+    "article_16_present": false,
+    "article_count": 16,
+    "direct_extra_vs_active": [],
+    "raw_missing_from_direct": [
+      "016"
+    ]
+  },
+  "green": true,
+  "interpretation": "S3C_V1_FALSE_NEGATIVE_ARTICLE_16_PROPERLY_DELETED_BY_FORMEX",
+  "network_used": false,
+  "persisted_stage3": {
+    "article_16_present": false,
+    "article_count": 16
+  },
+  "phase": "P2-05S3C-v2",
+  "production_modified": false,
+  "robust_stack": {
+    "action_counts": {
+      "DELETED": 1,
+      "INSERTED": 1,
+      "REPLACED": 3
+    },
+    "final_stack": [],
+    "max_deleted_depth": 1,
+    "max_depth": 1,
+    "mdfc_count": 5,
+    "mdfo_count": 5,
+    "state_counts": {
+      "ACTIVE": 16,
+      "DELETED": 1
+    },
+    "unmatched_closes": []
+  },
+  "sibling_context": {
+    "context": [
+      {
+        "index": 0,
+        "is_target_article": false,
+        "kind": "TAG",
+        "name": "title"
+      },
+      {
+        "attrs": {
+          "ACTION": "DELETED",
+          "ACTIVE.DOC": "32025R0878",
+          "ACTIVE.LOC": "AR:1;PT:4",
+          "COMMAND": "EXPLICIT",
+          "ID": "O001001M005000",
+          "IDREF": "C001001M005000",
+          "LEVEL": "STRUCTURE",
+          "MOD.LEVEL": "1"
+        },
+        "index": 1,
+        "is_target_article": false,
+        "kind": "PI",
+        "raw": "CLG.MDFO ID=\"O001001M005000\" IDREF=\"C001001M005000\" ACTION=\"DELETED\" LEVEL=\"STRUCTURE\" COMMAND=\"EXPLICIT\" ACTIVE.DOC=\"32025R0878\" ACTIVE.LOC=\"AR:1;PT:4\" MOD.LEVEL=\"1\"?",
+        "target": "CLG.MDFO"
+      },
+      {
+        "identifier": "016",
+        "index": 2,
+        "is_target_article": true,
+        "kind": "ARTICLE"
+      },
+      {
+        "attrs": {
+          "ID": "C001001M005000",
+          "IDREF": "O001001M005000"
+        },
+        "index": 3,
+        "is_target_article": false,
+        "kind": "PI",
+        "raw": "CLG.MDFC ID=\"C001001M005000\" IDREF=\"O001001M005000\"?",
+        "target": "CLG.MDFC"
+      },
+      {
+        "identifier": "017",
+        "index": 4,
+        "is_target_article": false,
+        "kind": "ARTICLE"
+      }
+    ],
+    "parent_name": "division",
+    "target_child_index": 2
+  },
+  "source_xml": "C:\\Users\\amine\\Documents\\EURLEX-1008\\ekb rpc\\tests_manual\\test_p2_05s3a_canonical_stage3_run\\worktree_documents\\02022R2059-20250528\\xml\\CL2022R2059EN0010010.0001.xml",
+  "source_xml_sha256": "6effa26498f1a8b52296ab23cf9dfef5b6c21deacf2a292cca80673ee8bc33be",
+  "stage3_corpus_rerun": false,
+  "stage3_semantic_seal_authorized": true,
+  "stage4_authorized": false,
+  "stage4_invoked": false
+}

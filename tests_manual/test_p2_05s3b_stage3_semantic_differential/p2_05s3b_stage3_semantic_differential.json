@@ -1,0 +1,2575 @@
+{
+  "acquisition_invoked": false,
+  "aggregate": {
+    "article_delta": -1,
+    "current_articles": 4579,
+    "current_empty_preambles": 61,
+    "current_total_objects": 5173,
+    "empty_preamble_delta": 5,
+    "historical_articles": 4580,
+    "historical_empty_preambles": 56,
+    "historical_total_objects": 5174,
+    "json_byte_changed_documents": 6,
+    "object_delta": -1,
+    "selected_identity_changed_documents": 6
+  },
+  "article_delta_documents": [
+    {
+      "annex_delta": 0,
+      "article_delta": -1,
+      "base_celex": "32022R2059",
+      "common_metadata_id_text_change_count": 0,
+      "empty_preamble_delta": 1,
+      "json_byte_identical": false,
+      "new_folder": "02022R2059-20250528",
+      "new_object_count": 17,
+      "object_delta": -1,
+      "old_folder": "32022R2059",
+      "old_object_count": 18,
+      "only_new_article_identity_count": 1,
+      "only_new_metadata_id_count": 17,
+      "only_old_article_identity_count": 2,
+      "only_old_metadata_id_count": 18,
+      "preamble_delta": 0,
+      "selected_identity_changed": true
+    }
+  ],
+  "checks": {
+    "aggregate_article_delta_exact_minus_1": true,
+    "aggregate_empty_preamble_delta_exact_plus_5": true,
+    "aggregate_object_delta_exact_minus_1": true,
+    "article_delta_localized": true,
+    "base_sets_exact": true,
+    "current_256": true,
+    "current_articles_4579": true,
+    "current_empty_preambles_61": true,
+    "current_total_5173": true,
+    "empty_preamble_delta_localized": true,
+    "head_unchanged": true,
+    "historical_256": true,
+    "historical_articles_4580": true,
+    "historical_empty_preambles_56": true,
+    "historical_total_5174": true,
+    "modified_set_unchanged": true,
+    "no_acquisition": true,
+    "no_network": true,
+    "no_stage3_rerun": true,
+    "no_stage4": true,
+    "s3a_green_frozen": true,
+    "staged_unchanged": true,
+    "tag_unchanged": true
+  },
+  "classification": "P2_05S3B_STAGE3_DIFFERENTIAL_LOCALIZED_GREEN",
+  "details": {
+    "32016R0100": {
+      "annex_delta": 0,
+      "article_delta": 0,
+      "base_celex": "32016R0100",
+      "common_metadata_id_text_change_count": 0,
+      "common_metadata_id_text_changes": [],
+      "empty_preamble_delta": 1,
+      "json_byte_identical": false,
+      "new_empty": {
+        "preamble": 1
+      },
+      "new_folder": "02016R0100-20251211",
+      "new_json_sha256": "c20bd5f76bcc74ca9900c213a95e108bbb7af8eb56829db5243d5a15650e2d09",
+      "new_object_count": 15,
+      "new_types": {
+        "article": 14,
+        "preamble": 1
+      },
+      "object_delta": 0,
+      "old_empty": {},
+      "old_folder": "32016R0100",
+      "old_json_sha256": "de8804fc5c4e9f8c3633b4d7ac79ecd650230c3105342c5bb0cb160f8033f96d",
+      "old_object_count": 15,
+      "old_types": {
+        "article": 14,
+        "preamble": 1
+      },
+      "only_new_article_identities": [],
+      "only_new_article_identity_count": 0,
+      "only_new_metadata_id_count": 15,
+      "only_new_metadata_ids": [
+        [
+          {
+            "Article_Title": "Article 10 : Decision process in the absence of joint decision",
+            "Article_number": "010",
+            "base_celex": "32016R0100",
+            "celex": "32016R0100",
+            "content_type": "article",
+            "folder": "02016R0100-20251211",
+            "index": 10,
+            "metadata_id": "CL2016R0100EN0010010.0001.xml > 2016/100 > 32016R0100 > 021 > CHAPTER IIIDISAGREEMENTS AND DECISIONS TAKEN IN THE ABSENCE OF A JOINT DECISION > Article 10 > 010",
+            "source": "CL2016R0100EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 1631,
+            "text_preview": "## Article 10 : Decision process in the absence of joint decision\r\n\n1. Where no agreement is reached within the time period referred in point a of Article 20(2) of Regulation (EU) No 575/2013, the consolidating supervisor shall at the request of any of the relevant competent authorities consult the European Banking Authority (EBA). The consolidating supervisor may consult the EBA on its own initiative\n\n\n2. Where no joint decision is reached within the time period referred to in point a of Articl",
+            "text_sha256": "423e5e433ee8b9bc5b51931972c28aa6b1f6426edc7642f840d6e89999cac143"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 11 : Drafting of the decisions taken in the absence of a joint decision",
+            "Article_number": "011",
+            "base_celex": "32016R0100",
+            "celex": "32016R0100",
+            "content_type": "article",
+            "folder": "02016R0100-20251211",
+            "index": 11,
+            "metadata_id": "CL2016R0100EN0010010.0001.xml > 2016/100 > 32016R0100 > 021 > CHAPTER IIIDISAGREEMENTS AND DECISIONS TAKEN IN THE ABSENCE OF A JOINT DECISION > Article 11 > 011",
+            "source": "CL2016R0100EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 239,
+            "text_preview": "## Article 11 : Drafting of the decisions taken in the absence of a joint decision\r\nThe decision taken by the consolidating supervisor in the absence of a joint decision shall include all the items listed in Article 7(3), as appropriate.\n\n",
+            "text_sha256": "5a387b04337d33ec185d0e91fe2b50ff7fb359658afd2d3bbb8ad8ad82fc77df"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 12 : Communication of the decisions taken in the absence of joint decision",
+            "Article_number": "012",
+            "base_celex": "32016R0100",
+            "celex": "32016R0100",
+            "content_type": "article",
+            "folder": "02016R0100-20251211",
+            "index": 12,
+            "metadata_id": "CL2016R0100EN0010010.0001.xml > 2016/100 > 32016R0100 > 021 > CHAPTER IIIDISAGREEMENTS AND DECISIONS TAKEN IN THE ABSENCE OF A JOINT DECISION > Article 12 > 012",
+            "source": "CL2016R0100EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 312,
+            "text_preview": "## Article 12 : Communication of the decisions taken in the absence of joint decision\r\nThe consolidating supervisor shall communicate its decision to the applicant and to the relevant competent authorities without delay in accordance with the third subparagraph of Article 20(4) of Regulation (EU) No 575/2013.\n\n",
+            "text_sha256": "8c05c86146c60bb367df0fef5207a39d60e85f598245b99ae4496f1be08192bf"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 3 : Involvement of third country supervisory authorities in the assessment process",
+            "Article_number": "003",
+            "base_celex": "32016R0100",
+            "celex": "32016R0100",
+            "content_type": "article",
+            "folder": "02016R0100-20251211",
+            "index": 3,
+            "metadata_id": "CL2016R0100EN0010010.0001.xml > 2016/100 > 32016R0100 > 021 > CHAPTER IIJOINT DECISION PROCESS > Article 3 > 003",
+            "source": "CL2016R0100EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 1757,
+            "text_preview": "## Article 3 : Involvement of third country supervisory authorities in the assessment process\r\n\n1. The consolidating supervisor may decide to involve third country supervisory authorities which participate in the supervisory college pursuant to Article 3(3) of Commission Delegated Regulation (EU) 2025/791 in the assessment of applications submitted pursuant to Article 20(1), point (a), of Regulation (EU) No 575/2013 where the applicant operates in that third country and intends to apply the meth",
+            "text_sha256": "dbe5c4cc4cb7bfcf83335e1d259da94e6b1ce5a73bb69603863be41c836c0ee4"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 4 : Assessment of the completeness of the application",
+            "Article_number": "004",
+            "base_celex": "32016R0100",
+            "celex": "32016R0100",
+            "content_type": "article",
+            "folder": "02016R0100-20251211",
+            "index": 4,
+            "metadata_id": "CL2016R0100EN0010010.0001.xml > 2016/100 > 32016R0100 > 021 > CHAPTER IIJOINT DECISION PROCESS > Article 4 > 004",
+            "source": "CL2016R0100EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 3324,
+            "text_preview": "## Article 4 : Assessment of the completeness of the application\r\n\n1. Upon receipt of an application for a permission as referred to in Article 143(1), Article 151(9), Article 283, and Article 325az, or Article 363 in the version in force on 8 July 2024, of Regulation (EU) No 575/2013, the consolidating supervisor shall forward the application to the relevant competent authorities without undue delay, and in any case within 10 days.\n\n\n2. The consolidating supervisor and the relevant competent au",
+            "text_sha256": "75c3931a2c6bb3beaba371dfdca6a2af0beaee0fe115e75dccb4a992954e54f9"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 5 : Planning of the steps of the joint decision process",
+            "Article_number": "005",
+            "base_celex": "32016R0100",
+            "celex": "32016R0100",
+            "content_type": "article",
+            "folder": "02016R0100-20251211",
+            "index": 5,
+            "metadata_id": "CL2016R0100EN0010010.0001.xml > 2016/100 > 32016R0100 > 021 > CHAPTER IIJOINT DECISION PROCESS > Article 5 > 005",
+            "source": "CL2016R0100EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 4497,
+            "text_preview": "## Article 5 : Planning of the steps of the joint decision process\r\n\n1. Prior to the start of the joint decision process, the consolidating supervisor and the relevant competent authorities shall agree on a timetable of steps to be followed in the joint decision process and on the division of work. In case of disagreement, the consolidating supervisor shall set the timetable after considering the views and reservations expressed by the relevant competent authorities. The timetable shall be set w",
+            "text_sha256": "35c8bacf7c480e86104b2dfd0d965be434877481772d78237675f0ac92ded447"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 6 : Preparation of the assessment reports",
+            "Article_number": "006",
+            "base_celex": "32016R0100",
+            "celex": "32016R0100",
+            "content_type": "article",
+            "folder": "02016R0100-20251211",
+            "index": 6,
+            "metadata_id": "CL2016R0100EN0010010.0001.xml > 2016/100 > 32016R0100 > 021 > CHAPTER IIJOINT DECISION PROCESS > Article 6 > 006",
+            "source": "CL2016R0100EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 1442,
+            "text_preview": "## Article 6 : Preparation of the assessment reports\r\n\n1. The relevant competent authorities and the consolidating supervisor shall assess the application based on the division of work established in accordance with Article 5(1). Those assessments shall take a form of assessment reports.\n\n\n2. Each relevant competent authority shall provide its assessment report to the consolidating supervisor by the date specified in the timetable pursuant to point (d) of Article 5(2).\n\n\n3. Each assessment repor",
+            "text_sha256": "2404b1f5ff921e70fb38d753ef118e5e110002bfd1407dda67c5c371397b3b50"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 7 : Preparation of the draft joint decision",
+            "Article_number": "007",
+            "base_celex": "32016R0100",
+            "celex": "32016R0100",
+            "content_type": "article",
+            "folder": "02016R0100-20251211",
+            "index": 7,
+            "metadata_id": "CL2016R0100EN0010010.0001.xml > 2016/100 > 32016R0100 > 021 > CHAPTER IIJOINT DECISION PROCESS > Article 7 > 007",
+            "source": "CL2016R0100EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 2778,
+            "text_preview": "## Article 7 : Preparation of the draft joint decision\r\n\n1. Any assessment report referred to in Article 6 shall be communicated by the consolidating supervisor to a relevant competent authority, where that contribution is relevant to the assessment of that relevant competent authority.\n\n\n2. The consolidating supervisor shall engage in dialogue, as referred to in the timetable pursuant to point (e) of Article 5(2), with the relevant competent authorities, based on the assessment reports prepared",
+            "text_sha256": "10cbc2f8b0ab1757fef8dace088b14d4ca25bfb16f6aa08fb2f801feba83dec9"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 8 : Reaching of the joint decision",
+            "Article_number": "008",
+            "base_celex": "32016R0100",
+            "celex": "32016R0100",
+            "content_type": "article",
+            "folder": "02016R0100-20251211",
+            "index": 8,
+            "metadata_id": "CL2016R0100EN0010010.0001.xml > 2016/100 > 32016R0100 > 021 > CHAPTER IIJOINT DECISION PROCESS > Article 8 > 008",
+            "source": "CL2016R0100EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 1129,
+            "text_preview": "## Article 8 : Reaching of the joint decision\r\n\n1. The consolidating supervisor shall revise the draft joint decision, as necessary, to reflect the conclusions of the dialogue referred to in Article 7(4), and draw up a final draft joint decision.\n\n\n2. The consolidating supervisor shall send the final draft joint decision to the relevant competent authorities without undue delay and by the deadline specified in the timetable pursuant to Article 5(2)(i), setting them a deadline within which they a",
+            "text_sha256": "3f440e884ebd0a80af5aaf1c899d9fa1b7970d9a1c2615569152001ac16e560d"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 9 : Communication of the joint decision",
+            "Article_number": "009",
+            "base_celex": "32016R0100",
+            "celex": "32016R0100",
+            "content_type": "article",
+            "folder": "02016R0100-20251211",
+            "index": 9,
+            "metadata_id": "CL2016R0100EN0010010.0001.xml > 2016/100 > 32016R0100 > 021 > CHAPTER IIJOINT DECISION PROCESS > Article 9 > 009",
+            "source": "CL2016R0100EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 876,
+            "text_preview": "## Article 9 : Communication of the joint decision\r\n\n1. The consolidating supervisor shall communicate the joint decision referred to in Article 8(5) to the applicant in accordance with Article 20(2) of Regulation (EU) No 575/2013, along with information on the implementation of the joint decision into respective national permissions, where appropriate, by the deadline specified in the timetable pursuant to point j of Article 5(2).\n\n\n2. The consolidating supervisor shall confirm to the relevant ",
+            "text_sha256": "6e8c3f9f07132976d3bd17bb688feef1d6428ccd61f8c26e4e0d227557ca486d"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 1 : Subject matter",
+            "Article_number": "001",
+            "base_celex": "32016R0100",
+            "celex": "32016R0100",
+            "content_type": "article",
+            "folder": "02016R0100-20251211",
+            "index": 1,
+            "metadata_id": "CL2016R0100EN0010010.0001.xml > 2016/100 > 32016R0100 > 021 > CHAPTER ISUBJECT MATTER AND DEFINITIONS > Article 1 > 001",
+            "source": "CL2016R0100EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 393,
+            "text_preview": "## Article 1 : Subject matter\r\nThis Regulation specifies the joint decision process referred to in Article 20(1), point (a), of Regulation (EU) No 575/2013 with regard to the applications for the permissions referred to in Article 143(1), Article 151(9), Article 283, and Article 325az, or Article 363 in the version in force on 8 July 2024, of that Regulation to facilitate joint decisions.\n\n",
+            "text_sha256": "14c16ee38537b5b741968f682f5234ec32ca10d2a7b4c218b9072b415c5e278a"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 2 : Definitions",
+            "Article_number": "002",
+            "base_celex": "32016R0100",
+            "celex": "32016R0100",
+            "content_type": "article",
+            "folder": "02016R0100-20251211",
+            "index": 2,
+            "metadata_id": "CL2016R0100EN0010010.0001.xml > 2016/100 > 32016R0100 > 021 > CHAPTER ISUBJECT MATTER AND DEFINITIONS > Article 2 > 002",
+            "source": "CL2016R0100EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 990,
+            "text_preview": "## Article 2 : Definitions\r\nFor the purposes of this Regulation, the following definitions shall apply:\n\n\t\t(1) ‘relevant competent authority’ means a competent authority, other than the consolidating supervisor, which is responsible for the supervision of subsidiaries, which participate in the submission of the joint application, of an EU parent institution or an EU parent financial holding company or an EU parent mixed financial holding company in a Member State and which is required to reach a",
+            "text_sha256": "376fb971f72e2c98a9c542619daf5e7d6561c459cc865c5f258f95fc35c631fd"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 13 : Material model extensions or changes",
+            "Article_number": "013",
+            "base_celex": "32016R0100",
+            "celex": "32016R0100",
+            "content_type": "article",
+            "folder": "02016R0100-20251211",
+            "index": 13,
+            "metadata_id": "CL2016R0100EN0010010.0001.xml > 2016/100 > 32016R0100 > 021 > CHAPTER IVUPDATE OF DECISIONS IN CASE OF MATERIAL MODEL EXTENSIONS OR CHANGES AND ENTRY INTO FORCE > Article 13 > 013",
+            "source": "CL2016R0100EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 1542,
+            "text_preview": "## Article 13 : Material model extensions or changes\r\n\n1. Where an application for permission relates to material model extensions or changes as referred to in Article 143(3), Article 151(9), Article 283, and Article 325az, or Article 363 in the version in force on 8 July 2024, of Regulation (EU) No 575/2013, the consolidating supervisor and the competent authorities responsible for the supervision of institutions that are affected by these material model extensions or changes shall work togethe",
+            "text_sha256": "5ca8078d6b3e4fb17a74a393256d1f62d3cef4cfa0aeac28400e598c790fbe90"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 14 : Entry into force",
+            "Article_number": "014",
+            "base_celex": "32016R0100",
+            "celex": "32016R0100",
+            "content_type": "article",
+            "folder": "02016R0100-20251211",
+            "index": 14,
+            "metadata_id": "CL2016R0100EN0010010.0001.xml > 2016/100 > 32016R0100 > 021 > CHAPTER IVUPDATE OF DECISIONS IN CASE OF MATERIAL MODEL EXTENSIONS OR CHANGES AND ENTRY INTO FORCE > Article 14 > 014",
+            "source": "CL2016R0100EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 176,
+            "text_preview": "## Article 14 : Entry into force\r\nThis Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.\n\n",
+            "text_sha256": "9b2b25aa87ab05ac36779ce2c5719a267d64c49d2ae5cfa2810d96c946929258"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Preamble / Recitals",
+            "Article_number": "PREAMBLE:CL2016R0100EN0010010.0001.xml",
+            "base_celex": "32016R0100",
+            "celex": "32016R0100",
+            "content_type": "preamble",
+            "folder": "02016R0100-20251211",
+            "index": 0,
+            "metadata_id": "CL2016R0100EN0010010.0001.xml > 2016/100 > 32016R0100 > 021 > preamble > Preamble / Recitals > PREAMBLE:CL2016R0100EN0010010.0001.xml",
+            "source": "CL2016R0100EN0010010.0001.xml",
+            "text_empty": true,
+            "text_length": 0,
+            "text_preview": "",
+            "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ]
+      ],
+      "only_old_article_identities": [],
+      "only_old_article_identity_count": 0,
+      "only_old_metadata_id_count": 15,
+      "only_old_metadata_ids": [
+        [
+          {
+            "Article_Title": "Article 10 : Decision process in the absence of joint decision",
+            "Article_number": "010",
+            "base_celex": "32016R0100",
+            "celex": "32016R0100",
+            "content_type": "article",
+            "folder": "32016R0100",
+            "index": 10,
+            "metadata_id": "L_2016021EN.01004501.xml > 2016/100 > 32016R0100 > 021 > CHAPTER IIIDISAGREEMENTS AND DECISIONS TAKEN IN THE ABSENCE OF A JOINT DECISION > Article 10 > 010",
+            "source": "L_2016021EN.01004501.xml",
+            "text_empty": false,
+            "text_length": 1631,
+            "text_preview": "## Article 10 : Decision process in the absence of joint decision\r\n\n1. Where no agreement is reached within the time period referred in point a of Article 20(2) of Regulation (EU) No 575/2013, the consolidating supervisor shall at the request of any of the relevant competent authorities consult the European Banking Authority (EBA). The consolidating supervisor may consult the EBA on its own initiative\n\n\n2. Where no joint decision is reached within the time period referred to in point a of Articl",
+            "text_sha256": "423e5e433ee8b9bc5b51931972c28aa6b1f6426edc7642f840d6e89999cac143"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 11 : Drafting of the decisions taken in the absence of a joint decision",
+            "Article_number": "011",
+            "base_celex": "32016R0100",
+            "celex": "32016R0100",
+            "content_type": "article",
+            "folder": "32016R0100",
+            "index": 11,
+            "metadata_id": "L_2016021EN.01004501.xml > 2016/100 > 32016R0100 > 021 > CHAPTER IIIDISAGREEMENTS AND DECISIONS TAKEN IN THE ABSENCE OF A JOINT DECISION > Article 11 > 011",
+            "source": "L_2016021EN.01004501.xml",
+            "text_empty": false,
+            "text_length": 239,
+            "text_preview": "## Article 11 : Drafting of the decisions taken in the absence of a joint decision\r\nThe decision taken by the consolidating supervisor in the absence of a joint decision shall include all the items listed in Article 7(3), as appropriate.\n\n",
+            "text_sha256": "5a387b04337d33ec185d0e91fe2b50ff7fb359658afd2d3bbb8ad8ad82fc77df"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 12 : Communication of the decisions taken in the absence of joint decision",
+            "Article_number": "012",
+            "base_celex": "32016R0100",
+            "celex": "32016R0100",
+            "content_type": "article",
+            "folder": "32016R0100",
+            "index": 12,
+            "metadata_id": "L_2016021EN.01004501.xml > 2016/100 > 32016R0100 > 021 > CHAPTER IIIDISAGREEMENTS AND DECISIONS TAKEN IN THE ABSENCE OF A JOINT DECISION > Article 12 > 012",
+            "source": "L_2016021EN.01004501.xml",
+            "text_empty": false,
+            "text_length": 312,
+            "text_preview": "## Article 12 : Communication of the decisions taken in the absence of joint decision\r\nThe consolidating supervisor shall communicate its decision to the applicant and to the relevant competent authorities without delay in accordance with the third subparagraph of Article 20(4) of Regulation (EU) No 575/2013.\n\n",
+            "text_sha256": "8c05c86146c60bb367df0fef5207a39d60e85f598245b99ae4496f1be08192bf"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 3 : Involvement of third country supervisory authorities in the assessment process",
+            "Article_number": "003",
+            "base_celex": "32016R0100",
+            "celex": "32016R0100",
+            "content_type": "article",
+            "folder": "32016R0100",
+            "index": 3,
+            "metadata_id": "L_2016021EN.01004501.xml > 2016/100 > 32016R0100 > 021 > CHAPTER IIJOINT DECISION PROCESS > Article 3 > 003",
+            "source": "L_2016021EN.01004501.xml",
+            "text_empty": false,
+            "text_length": 1683,
+            "text_preview": "## Article 3 : Involvement of third country supervisory authorities in the assessment process\r\n\n1. The consolidating supervisor may decide to involve third country supervisory authorities which participate in the supervisory college pursuant to Article 3(3) of Commission Delegated Regulation (EU) 2016/98 in the assessment of applications submitted pursuant to Article 20(1)(a) of Regulation (EU) No 575/2013 where the applicant operates in that third country and intends to apply the methodologies ",
+            "text_sha256": "ee6c454340ac2a886d902d85c51a74be2e989c2bfa06afd644c57ae7b468cc29"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 4 : Assessment of the completeness of the application",
+            "Article_number": "004",
+            "base_celex": "32016R0100",
+            "celex": "32016R0100",
+            "content_type": "article",
+            "folder": "32016R0100",
+            "index": 4,
+            "metadata_id": "L_2016021EN.01004501.xml > 2016/100 > 32016R0100 > 021 > CHAPTER IIJOINT DECISION PROCESS > Article 4 > 004",
+            "source": "L_2016021EN.01004501.xml",
+            "text_empty": false,
+            "text_length": 3304,
+            "text_preview": "## Article 4 : Assessment of the completeness of the application\r\n\n1. Upon receipt of an application for a permission referred to in Article 143(1), Article 151(4) and (9), Article 283, Article 312(2) or Article 363 of Regulation (EU) No 575/2013 submitted by the applicant, the consolidating supervisor shall forward the application to the relevant competent authorities without undue delay, and in any case within 10 days.\n\n\n2. The consolidating supervisor and the relevant competent authorities sh",
+            "text_sha256": "9d0b070e919968f0447f1bcfaf578de4761d94e800ecd9c4d05e3e00e39404d1"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 5 : Planning of the steps of the joint decision process",
+            "Article_number": "005",
+            "base_celex": "32016R0100",
+            "celex": "32016R0100",
+            "content_type": "article",
+            "folder": "32016R0100",
+            "index": 5,
+            "metadata_id": "L_2016021EN.01004501.xml > 2016/100 > 32016R0100 > 021 > CHAPTER IIJOINT DECISION PROCESS > Article 5 > 005",
+            "source": "L_2016021EN.01004501.xml",
+            "text_empty": false,
+            "text_length": 4495,
+            "text_preview": "## Article 5 : Planning of the steps of the joint decision process\r\n\n1. Prior to the start of the joint decision process, the consolidating supervisor and the relevant competent authorities shall agree on a timetable of steps to be followed in the joint decision process and on the division of work. In case of disagreement, the consolidating supervisor shall set the timetable after considering the views and reservations expressed by the relevant competent authorities. The timetable shall be set w",
+            "text_sha256": "887e7e0c42aa80b2957a6dc293d087e3a359b76170f679e172b547b2d21e7a56"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 6 : Preparation of the assessment reports",
+            "Article_number": "006",
+            "base_celex": "32016R0100",
+            "celex": "32016R0100",
+            "content_type": "article",
+            "folder": "32016R0100",
+            "index": 6,
+            "metadata_id": "L_2016021EN.01004501.xml > 2016/100 > 32016R0100 > 021 > CHAPTER IIJOINT DECISION PROCESS > Article 6 > 006",
+            "source": "L_2016021EN.01004501.xml",
+            "text_empty": false,
+            "text_length": 1414,
+            "text_preview": "## Article 6 : Preparation of the assessment reports\r\n\n1. The relevant competent authorities and the consolidating supervisor shall assess the application based on the division of work established in accordance with Article 5(1). Those assessments shall take a form of assessment reports.\n\n\n2. Each relevant competent authority shall provide its assessment report to the consolidating supervisor by the date specified in the timetable pursuant to point (d) of Article 5(2).\n\n\n3. Each assessment repor",
+            "text_sha256": "e1b7ef088d633a0896a510a1ed158d4308e0710fc28144cd04e96db4396a9d73"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 7 : Preparation of the draft joint decision",
+            "Article_number": "007",
+            "base_celex": "32016R0100",
+            "celex": "32016R0100",
+            "content_type": "article",
+            "folder": "32016R0100",
+            "index": 7,
+            "metadata_id": "L_2016021EN.01004501.xml > 2016/100 > 32016R0100 > 021 > CHAPTER IIJOINT DECISION PROCESS > Article 7 > 007",
+            "source": "L_2016021EN.01004501.xml",
+            "text_empty": false,
+            "text_length": 2742,
+            "text_preview": "## Article 7 : Preparation of the draft joint decision\r\n\n1. Any assessment report referred to in Article 6 shall be communicated by the consolidating supervisor to a relevant competent authority, where that contribution is relevant to the assessment of that relevant competent authority.\n\n\n2. The consolidating supervisor shall engage in dialogue, as referred to in the timetable pursuant to point (e) of Article 5(2), with the relevant competent authorities, based on the assessment reports prepared",
+            "text_sha256": "e0a353f05fdd5fd441f4887d1f3c5f3bdf5defbde6685fbae4e92cd322bf41d9"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 8 : Reaching of the joint decision",
+            "Article_number": "008",
+            "base_celex": "32016R0100",
+            "celex": "32016R0100",
+            "content_type": "article",
+            "folder": "32016R0100",
+            "index": 8,
+            "metadata_id": "L_2016021EN.01004501.xml > 2016/100 > 32016R0100 > 021 > CHAPTER IIJOINT DECISION PROCESS > Article 8 > 008",
+            "source": "L_2016021EN.01004501.xml",
+            "text_empty": false,
+            "text_length": 1129,
+            "text_preview": "## Article 8 : Reaching of the joint decision\r\n\n1. The consolidating supervisor shall revise the draft joint decision, as necessary, to reflect the conclusions of the dialogue referred to in Article 7(4), and draw up a final draft joint decision.\n\n\n2. The consolidating supervisor shall send the final draft joint decision to the relevant competent authorities without undue delay and by the deadline specified in the timetable pursuant to Article 5(2)(i), setting them a deadline within which they a",
+            "text_sha256": "3f440e884ebd0a80af5aaf1c899d9fa1b7970d9a1c2615569152001ac16e560d"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 9 : Communication of the joint decision",
+            "Article_number": "009",
+            "base_celex": "32016R0100",
+            "celex": "32016R0100",
+            "content_type": "article",
+            "folder": "32016R0100",
+            "index": 9,
+            "metadata_id": "L_2016021EN.01004501.xml > 2016/100 > 32016R0100 > 021 > CHAPTER IIJOINT DECISION PROCESS > Article 9 > 009",
+            "source": "L_2016021EN.01004501.xml",
+            "text_empty": false,
+            "text_length": 876,
+            "text_preview": "## Article 9 : Communication of the joint decision\r\n\n1. The consolidating supervisor shall communicate the joint decision referred to in Article 8(5) to the applicant in accordance with Article 20(2) of Regulation (EU) No 575/2013, along with information on the implementation of the joint decision into respective national permissions, where appropriate, by the deadline specified in the timetable pursuant to point j of Article 5(2).\n\n\n2. The consolidating supervisor shall confirm to the relevant ",
+            "text_sha256": "6e8c3f9f07132976d3bd17bb688feef1d6428ccd61f8c26e4e0d227557ca486d"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 1 : Subject matter",
+            "Article_number": "001",
+            "base_celex": "32016R0100",
+            "celex": "32016R0100",
+            "content_type": "article",
+            "folder": "32016R0100",
+            "index": 1,
+            "metadata_id": "L_2016021EN.01004501.xml > 2016/100 > 32016R0100 > 021 > CHAPTER ISUBJECT MATTER AND DEFINITIONS > Article 1 > 001",
+            "source": "L_2016021EN.01004501.xml",
+            "text_empty": false,
+            "text_length": 374,
+            "text_preview": "## Article 1 : Subject matter\r\nThis Regulation specifies the joint decision process referred to in point (a) of Article 20(1) of Regulation (EU) No 575/2013 with regard to the applications for the permissions referred to in Article 143(1), Article 151(4) and (9), Article 283, Article 312(2), and Article 363 of that Regulation with a view to facilitating joint decisions.\n\n",
+            "text_sha256": "d9495856389a581304b3a6499ee07f6197c1487cb25701fcb252030f2837f68f"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 2 : Definitions",
+            "Article_number": "002",
+            "base_celex": "32016R0100",
+            "celex": "32016R0100",
+            "content_type": "article",
+            "folder": "32016R0100",
+            "index": 2,
+            "metadata_id": "L_2016021EN.01004501.xml > 2016/100 > 32016R0100 > 021 > CHAPTER ISUBJECT MATTER AND DEFINITIONS > Article 2 > 002",
+            "source": "L_2016021EN.01004501.xml",
+            "text_empty": false,
+            "text_length": 990,
+            "text_preview": "## Article 2 : Definitions\r\nFor the purposes of this Regulation, the following definitions shall apply:\n\n\t\t(1) ‘relevant competent authority’ means a competent authority, other than the consolidating supervisor, which is responsible for the supervision of subsidiaries, which participate in the submission of the joint application, of an EU parent institution or an EU parent financial holding company or an EU parent mixed financial holding company in a Member State and which is required to reach a",
+            "text_sha256": "376fb971f72e2c98a9c542619daf5e7d6561c459cc865c5f258f95fc35c631fd"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 13 : Material model extensions or changes",
+            "Article_number": "013",
+            "base_celex": "32016R0100",
+            "celex": "32016R0100",
+            "content_type": "article",
+            "folder": "32016R0100",
+            "index": 13,
+            "metadata_id": "L_2016021EN.01004501.xml > 2016/100 > 32016R0100 > 021 > CHAPTER IVUPDATE OF DECISIONS IN CASE OF MATERIAL MODEL EXTENSIONS OR CHANGES AND ENTRY INTO FORCE > Article 13 > 013",
+            "source": "L_2016021EN.01004501.xml",
+            "text_empty": false,
+            "text_length": 1506,
+            "text_preview": "## Article 13 : Material model extensions or changes\r\n\n1. Where an application for permission relates to material model extensions or changes in accordance with Article 143(3), Article 151(4) or (9), Article 283, Article 312(2) or Article 363 of Regulation (EU) No 575/2013, the consolidating supervisor and the competent authorities responsible for the supervision of institutions that are affected by these material model extensions or changes shall work together, in full consultation, to decide w",
+            "text_sha256": "b096beec7f8cb9312ee5a6d3e6a4a2cbeb7e9c285ac8555afeff83fc4c098d7c"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 14 : Entry into force",
+            "Article_number": "014",
+            "base_celex": "32016R0100",
+            "celex": "32016R0100",
+            "content_type": "article",
+            "folder": "32016R0100",
+            "index": 14,
+            "metadata_id": "L_2016021EN.01004501.xml > 2016/100 > 32016R0100 > 021 > CHAPTER IVUPDATE OF DECISIONS IN CASE OF MATERIAL MODEL EXTENSIONS OR CHANGES AND ENTRY INTO FORCE > Article 14 > 014",
+            "source": "L_2016021EN.01004501.xml",
+            "text_empty": false,
+            "text_length": 176,
+            "text_preview": "## Article 14 : Entry into force\r\nThis Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.\n\n",
+            "text_sha256": "9b2b25aa87ab05ac36779ce2c5719a267d64c49d2ae5cfa2810d96c946929258"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Preamble / Recitals",
+            "Article_number": "PREAMBLE:L_2016021EN.01004501.xml",
+            "base_celex": "32016R0100",
+            "celex": "32016R0100",
+            "content_type": "preamble",
+            "folder": "32016R0100",
+            "index": 0,
+            "metadata_id": "L_2016021EN.01004501.xml > 2016/100 > 32016R0100 > 021 > preamble > Preamble / Recitals > PREAMBLE:L_2016021EN.01004501.xml",
+            "source": "L_2016021EN.01004501.xml",
+            "text_empty": false,
+            "text_length": 6203,
+            "text_preview": "THE EUROPEAN COMMISSION,\nHaving regard to the Treaty on the Functioning of the European Union,\nHaving regard to Regulation (EU) No 575/2013 of the European Parliament and of the Council of\n26 June 2013\non prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012\nOJ L 176, 27.6.2013, p. 1\n.\n, and in particular Article 20(8) thereof,\nWhereas:\n(1)\nWhen assessing the completeness of the application for certain prudential permissions, before decidin",
+            "text_sha256": "9f26227c1ad58cb4cce7499cd31f9670049b7430c5225b97b1fac8f7a73f074f"
+          }
+        ]
+      ],
+      "preamble_delta": 0,
+      "preamble_transition": {
+        "new_empty": true,
+        "new_length": 0,
+        "new_preview": "",
+        "new_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "old_empty": false,
+        "old_length": 6203,
+        "old_preview": "THE EUROPEAN COMMISSION,\nHaving regard to the Treaty on the Functioning of the European Union,\nHaving regard to Regulation (EU) No 575/2013 of the European Parliament and of the Council of\n26 June 2013\non prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012\nOJ L 176, 27.6.2013, p. 1\n.\n, and in particular Article 20(8) thereof,\nWhereas:\n(1)\nWhen assessing the completeness of the application for certain prudential permissions, before decidin",
+        "old_sha256": "9f26227c1ad58cb4cce7499cd31f9670049b7430c5225b97b1fac8f7a73f074f"
+      },
+      "selected_identity_changed": true
+    },
+    "32021R0931": {
+      "annex_delta": 0,
+      "article_delta": 0,
+      "base_celex": "32021R0931",
+      "common_metadata_id_text_change_count": 0,
+      "common_metadata_id_text_changes": [],
+      "empty_preamble_delta": 1,
+      "json_byte_identical": false,
+      "new_empty": {
+        "preamble": 1
+      },
+      "new_folder": "02021R0931-20250525",
+      "new_json_sha256": "8fbe81b25357c834043916bee73bfbb215a10d58d8e36603f5e68f6feb4fa0e2",
+      "new_object_count": 8,
+      "new_types": {
+        "article": 7,
+        "preamble": 1
+      },
+      "object_delta": 0,
+      "old_empty": {},
+      "old_folder": "32021R0931",
+      "old_json_sha256": "a02c0a60ecc9745ec8942d27a310032f337939b9840123490be06f9f403e332b",
+      "old_object_count": 8,
+      "old_types": {
+        "article": 7,
+        "preamble": 1
+      },
+      "only_new_article_identities": [],
+      "only_new_article_identity_count": 0,
+      "only_new_metadata_id_count": 8,
+      "only_new_metadata_ids": [
+        [
+          {
+            "Article_Title": "Article 1 : Method for identifying the risk drivers of a derivative transaction",
+            "Article_number": "001",
+            "base_celex": "32021R0931",
+            "celex": "32021R0931",
+            "content_type": "article",
+            "folder": "02021R0931-20250525",
+            "index": 1,
+            "metadata_id": "CL2021R0931EN0010010.0001.xml > 2021/931 > 32021R0931 > 204 > CHAPTER 1Method for identifying transactions with only one material risk driver, transactions with more than one material risk driver and for identifying the most material of those risk drivers > Article 1 > 001",
+            "source": "CL2021R0931EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 773,
+            "text_preview": "## Article 1 : Method for identifying the risk drivers of a derivative transaction\r\n\n1. For the purpose of identifying transactions with only one material risk driver and transactions with more than one material risk driver, institutions shall, at inception of each transaction, identify all the risk drivers of the transaction by determining the risk factors on which the cash flows of that transaction depend, having regard to at least the risk factors referred to in Articles 325l to 325q of Regul",
+            "text_sha256": "638346262a0de994e4365b5f0cd90ba583fde536ecb14cad6f20936adbf310e5"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 2 : Method for identifying transactions with only one material risk driver",
+            "Article_number": "002",
+            "base_celex": "32021R0931",
+            "celex": "32021R0931",
+            "content_type": "article",
+            "folder": "02021R0931-20250525",
+            "index": 2,
+            "metadata_id": "CL2021R0931EN0010010.0001.xml > 2021/931 > 32021R0931 > 204 > CHAPTER 1Method for identifying transactions with only one material risk driver, transactions with more than one material risk driver and for identifying the most material of those risk drivers > Article 2 > 002",
+            "source": "CL2021R0931EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 1261,
+            "text_preview": "## Article 2 : Method for identifying transactions with only one material risk driver\r\n\n1. After the identification of all the risk drivers of a transaction in accordance with Article 1, institutions shall, at inception of each transaction, identify transactions with only one material risk driver by applying the following:\n\n\t\t(a) where the cash flows of the transaction depend exclusively on one risk driver that belongs to one of the risk categories referred to in Article 277(1) of Regulation (EU",
+            "text_sha256": "d05b42da5efcd6d846d9b520887ad44000f050b46402a0f606289c17b9c49c45"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 3 : Method for identifying transactions with more than one material risk driver",
+            "Article_number": "003",
+            "base_celex": "32021R0931",
+            "celex": "32021R0931",
+            "content_type": "article",
+            "folder": "02021R0931-20250525",
+            "index": 3,
+            "metadata_id": "CL2021R0931EN0010010.0001.xml > 2021/931 > 32021R0931 > 204 > CHAPTER 1Method for identifying transactions with only one material risk driver, transactions with more than one material risk driver and for identifying the most material of those risk drivers > Article 3 > 003",
+            "source": "CL2021R0931EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 304,
+            "text_preview": "## Article 3 : Method for identifying transactions with more than one material risk driver\r\nFor the purposes of Article 277(3) of Regulation (EU) No 575/2013, institutions shall identify all transactions other than those referred to in Article 2 as transactions with more than one material risk driver.\n\n",
+            "text_sha256": "4f710c02954692a262970f6e920600e5c4e86485252aa9e09854477f63d9573c"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 4 : Method for identifying the material risk drivers and the most material of those risk drivers",
+            "Article_number": "004",
+            "base_celex": "32021R0931",
+            "celex": "32021R0931",
+            "content_type": "article",
+            "folder": "02021R0931-20250525",
+            "index": 4,
+            "metadata_id": "CL2021R0931EN0010010.0001.xml > 2021/931 > 32021R0931 > 204 > CHAPTER 1Method for identifying transactions with only one material risk driver, transactions with more than one material risk driver and for identifying the most material of those risk drivers > Article 4 > 004",
+            "source": "CL2021R0931EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 5134,
+            "text_preview": "## Article 4 : Method for identifying the material risk drivers and the most material of those risk drivers\r\n\n1. After identification of all the risk drivers of a transaction in accordance with Article 1 and where the cash flows of the transaction depend on more than one risk driver, institutions shall identify the material risk drivers and the most material of those risk drivers by applying one of the methods laid down in paragraphs 2, 3 and 4, as appropriate.\n\n\n2. Institutions shall apply the ",
+            "text_sha256": "2acafc8031ed4288497cb213f8d78e8c028112859a5735ef57cee05138b6d657"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 5 : Formula to calculate the supervisory delta of call and put options mapped to the interest rate risk category and supervisory volatility suitable for such formula",
+            "Article_number": "005",
+            "base_celex": "32021R0931",
+            "celex": "32021R0931",
+            "content_type": "article",
+            "folder": "02021R0931-20250525",
+            "index": 5,
+            "metadata_id": "CL2021R0931EN0010010.0001.xml > 2021/931 > 32021R0931 > 204 > CHAPTER 2Formula to be used to calculate the supervisory delta of call and put options mapped to the interest rate risk category and supervisory volatility suitable for that formula and method for determining whether a transaction is a long or short position in the primary risk driver or in the most material risk driver in a given risk category > Article 5 > 005",
+            "source": "CL2021R0931EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 2088,
+            "text_preview": "## Article 5 : Formula to calculate the supervisory delta of call and put options mapped to the interest rate risk category and supervisory volatility suitable for such formula\r\n\n1. Institutions shall calculate the supervisory delta (δ) of call and put options, when mapped to the interest rate risk or the commodity risk categories, that is compatible with market conditions in which interest rates or commodity prices may be negative, as follows:\n\nwhere:\n\n\n\n\nN(x) = the cumulative distribution func",
+            "text_sha256": "8550e86d75da59cc7512548114af02d8ab1feced9064d17c7117d77145d9611e"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 6 : Methods for determining whether a transaction is a long or short position in the primary risk driver or in the most material risk driver in a given risk category",
+            "Article_number": "006",
+            "base_celex": "32021R0931",
+            "celex": "32021R0931",
+            "content_type": "article",
+            "folder": "02021R0931-20250525",
+            "index": 6,
+            "metadata_id": "CL2021R0931EN0010010.0001.xml > 2021/931 > 32021R0931 > 204 > CHAPTER 2Formula to be used to calculate the supervisory delta of call and put options mapped to the interest rate risk category and supervisory volatility suitable for that formula and method for determining whether a transaction is a long or short position in the primary risk driver or in the most material risk driver in a given risk category > Article 6 > 006",
+            "source": "CL2021R0931EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 1020,
+            "text_preview": "## Article 6 : Methods for determining whether a transaction is a long or short position in the primary risk driver or in the most material risk driver in a given risk category\r\nInstitutions shall determine whether a transaction is a long or short position in the primary risk driver or in the most material risk driver in a given risk category by applying either of the following methods:\n\n\t\t(a) they shall calculate the delta risk sensitivities of those risk drivers in accordance with Article 325r",
+            "text_sha256": "5e2d902e85ef377b75e94781710dc83b845d7f10cffb646d3e389c8fe231af90"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 7 : Entry into force",
+            "Article_number": "007",
+            "base_celex": "32021R0931",
+            "celex": "32021R0931",
+            "content_type": "article",
+            "folder": "02021R0931-20250525",
+            "index": 7,
+            "metadata_id": "CL2021R0931EN0010010.0001.xml > 2021/931 > 32021R0931 > 204 > CHAPTER 2Formula to be used to calculate the supervisory delta of call and put options mapped to the interest rate risk category and supervisory volatility suitable for that formula and method for determining whether a transaction is a long or short position in the primary risk driver or in the most material risk driver in a given risk category > Article 7 > 007",
+            "source": "CL2021R0931EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 175,
+            "text_preview": "## Article 7 : Entry into force\r\nThis Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.\n\n",
+            "text_sha256": "851d76385c1d4c5abf85a893d5ac4d43bbd9ef517aa2d47dcbceafc40cd1be79"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Preamble / Recitals",
+            "Article_number": "PREAMBLE:CL2021R0931EN0010010.0001.xml",
+            "base_celex": "32021R0931",
+            "celex": "32021R0931",
+            "content_type": "preamble",
+            "folder": "02021R0931-20250525",
+            "index": 0,
+            "metadata_id": "CL2021R0931EN0010010.0001.xml > 2021/931 > 32021R0931 > 204 > preamble > Preamble / Recitals > PREAMBLE:CL2021R0931EN0010010.0001.xml",
+            "source": "CL2021R0931EN0010010.0001.xml",
+            "text_empty": true,
+            "text_length": 0,
+            "text_preview": "",
+            "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ]
+      ],
+      "only_old_article_identities": [],
+      "only_old_article_identity_count": 0,
+      "only_old_metadata_id_count": 8,
+      "only_old_metadata_ids": [
+        [
+          {
+            "Article_Title": "Article 1 : Method for identifying the risk drivers of a derivative transaction",
+            "Article_number": "001",
+            "base_celex": "32021R0931",
+            "celex": "32021R0931",
+            "content_type": "article",
+            "folder": "32021R0931",
+            "index": 1,
+            "metadata_id": "L_2021204EN.01000701.xml > 2021/931 > 32021R0931 > 204 > CHAPTER 1Method for identifying transactions with only one material risk driver, transactions with more than one material risk driver and for identifying the most material of those risk drivers > Article 1 > 001",
+            "source": "L_2021204EN.01000701.xml",
+            "text_empty": false,
+            "text_length": 773,
+            "text_preview": "## Article 1 : Method for identifying the risk drivers of a derivative transaction\r\n\n1. For the purpose of identifying transactions with only one material risk driver and transactions with more than one material risk driver, institutions shall, at inception of each transaction, identify all the risk drivers of the transaction by determining the risk factors on which the cash flows of that transaction depend, having regard to at least the risk factors referred to in Articles 325l to 325q of Regul",
+            "text_sha256": "638346262a0de994e4365b5f0cd90ba583fde536ecb14cad6f20936adbf310e5"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 2 : Method for identifying transactions with only one material risk driver",
+            "Article_number": "002",
+            "base_celex": "32021R0931",
+            "celex": "32021R0931",
+            "content_type": "article",
+            "folder": "32021R0931",
+            "index": 2,
+            "metadata_id": "L_2021204EN.01000701.xml > 2021/931 > 32021R0931 > 204 > CHAPTER 1Method for identifying transactions with only one material risk driver, transactions with more than one material risk driver and for identifying the most material of those risk drivers > Article 2 > 002",
+            "source": "L_2021204EN.01000701.xml",
+            "text_empty": false,
+            "text_length": 1261,
+            "text_preview": "## Article 2 : Method for identifying transactions with only one material risk driver\r\n\n1. After the identification of all the risk drivers of a transaction in accordance with Article 1, institutions shall, at inception of each transaction, identify transactions with only one material risk driver by applying the following:\n\n\t\t(a) where the cash flows of the transaction depend exclusively on one risk driver that belongs to one of the risk categories referred to in Article 277(1) of Regulation (EU",
+            "text_sha256": "d05b42da5efcd6d846d9b520887ad44000f050b46402a0f606289c17b9c49c45"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 3 : Method for identifying transactions with more than one material risk driver",
+            "Article_number": "003",
+            "base_celex": "32021R0931",
+            "celex": "32021R0931",
+            "content_type": "article",
+            "folder": "32021R0931",
+            "index": 3,
+            "metadata_id": "L_2021204EN.01000701.xml > 2021/931 > 32021R0931 > 204 > CHAPTER 1Method for identifying transactions with only one material risk driver, transactions with more than one material risk driver and for identifying the most material of those risk drivers > Article 3 > 003",
+            "source": "L_2021204EN.01000701.xml",
+            "text_empty": false,
+            "text_length": 304,
+            "text_preview": "## Article 3 : Method for identifying transactions with more than one material risk driver\r\nFor the purposes of Article 277(3) of Regulation (EU) No 575/2013, institutions shall identify all transactions other than those referred to in Article 2 as transactions with more than one material risk driver.\n\n",
+            "text_sha256": "4f710c02954692a262970f6e920600e5c4e86485252aa9e09854477f63d9573c"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 4 : Method for identifying the material risk drivers and the most material of those risk drivers",
+            "Article_number": "004",
+            "base_celex": "32021R0931",
+            "celex": "32021R0931",
+            "content_type": "article",
+            "folder": "32021R0931",
+            "index": 4,
+            "metadata_id": "L_2021204EN.01000701.xml > 2021/931 > 32021R0931 > 204 > CHAPTER 1Method for identifying transactions with only one material risk driver, transactions with more than one material risk driver and for identifying the most material of those risk drivers > Article 4 > 004",
+            "source": "L_2021204EN.01000701.xml",
+            "text_empty": false,
+            "text_length": 5166,
+            "text_preview": "## Article 4 : Method for identifying the material risk drivers and the most material of those risk drivers\r\n\n1. After identification of all the risk drivers of a transaction in accordance with Article 1 and where the cash flows of the transaction depend on more than one risk driver, institutions shall identify the material risk drivers and the most material of those risk drivers by applying one of the methods laid down in paragraphs 2, 3 and 4, as appropriate.\n\n\n2. Institutions shall apply the ",
+            "text_sha256": "5fb251e90a455fb7b5b20f5e65a3999bd395b738141e764f6bd91905a28d81f4"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 5 : Formula to calculate the supervisory delta of call and put options mapped to the interest rate risk category and supervisory volatility suitable for such formula",
+            "Article_number": "005",
+            "base_celex": "32021R0931",
+            "celex": "32021R0931",
+            "content_type": "article",
+            "folder": "32021R0931",
+            "index": 5,
+            "metadata_id": "L_2021204EN.01000701.xml > 2021/931 > 32021R0931 > 204 > CHAPTER 2Formula to be used to calculate the supervisory delta of call and put options mapped to the interest rate risk category and supervisory volatility suitable for that formula and method for determining whether a transaction is a long or short position in the primary risk driver or in the most material risk driver in a given risk category > Article 5 > 005",
+            "source": "L_2021204EN.01000701.xml",
+            "text_empty": false,
+            "text_length": 1692,
+            "text_preview": "## Article 5 : Formula to calculate the supervisory delta of call and put options mapped to the interest rate risk category and supervisory volatility suitable for such formula\r\n\n1. Institutions shall calculate the supervisory delta (δ) of call and put options, when mapped to the interest rate risk category, that is compatible with market conditions in which interest rates may be negative as follows:\n\nwhere:\n\n\n\n\nN(x) = the cumulative distribution function for a standard normal random variable wh",
+            "text_sha256": "e26f40924c8b1036fb534b7ebbed5f345a9dc5e5154769d1c2aa076defd3d998"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 6 : Methods for determining whether a transaction is a long or short position in the primary risk driver or in the most material risk driver in a given risk category",
+            "Article_number": "006",
+            "base_celex": "32021R0931",
+            "celex": "32021R0931",
+            "content_type": "article",
+            "folder": "32021R0931",
+            "index": 6,
+            "metadata_id": "L_2021204EN.01000701.xml > 2021/931 > 32021R0931 > 204 > CHAPTER 2Formula to be used to calculate the supervisory delta of call and put options mapped to the interest rate risk category and supervisory volatility suitable for that formula and method for determining whether a transaction is a long or short position in the primary risk driver or in the most material risk driver in a given risk category > Article 6 > 006",
+            "source": "L_2021204EN.01000701.xml",
+            "text_empty": false,
+            "text_length": 1020,
+            "text_preview": "## Article 6 : Methods for determining whether a transaction is a long or short position in the primary risk driver or in the most material risk driver in a given risk category\r\nInstitutions shall determine whether a transaction is a long or short position in the primary risk driver or in the most material risk driver in a given risk category by applying either of the following methods:\n\n\t\t(a) they shall calculate the delta risk sensitivities of those risk drivers in accordance with Article 325r",
+            "text_sha256": "5e2d902e85ef377b75e94781710dc83b845d7f10cffb646d3e389c8fe231af90"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 7 : Entry into force",
+            "Article_number": "007",
+            "base_celex": "32021R0931",
+            "celex": "32021R0931",
+            "content_type": "article",
+            "folder": "32021R0931",
+            "index": 7,
+            "metadata_id": "L_2021204EN.01000701.xml > 2021/931 > 32021R0931 > 204 > CHAPTER 2Formula to be used to calculate the supervisory delta of call and put options mapped to the interest rate risk category and supervisory volatility suitable for that formula and method for determining whether a transaction is a long or short position in the primary risk driver or in the most material risk driver in a given risk category > Article 7 > 007",
+            "source": "L_2021204EN.01000701.xml",
+            "text_empty": false,
+            "text_length": 175,
+            "text_preview": "## Article 7 : Entry into force\r\nThis Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.\n\n",
+            "text_sha256": "851d76385c1d4c5abf85a893d5ac4d43bbd9ef517aa2d47dcbceafc40cd1be79"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Preamble / Recitals",
+            "Article_number": "PREAMBLE:L_2021204EN.01000701.xml",
+            "base_celex": "32021R0931",
+            "celex": "32021R0931",
+            "content_type": "preamble",
+            "folder": "32021R0931",
+            "index": 0,
+            "metadata_id": "L_2021204EN.01000701.xml > 2021/931 > 32021R0931 > 204 > preamble > Preamble / Recitals > PREAMBLE:L_2021204EN.01000701.xml",
+            "source": "L_2021204EN.01000701.xml",
+            "text_empty": false,
+            "text_length": 7425,
+            "text_preview": "THE EUROPEAN COMMISSION,\nHaving regard to the Treaty on the Functioning of the European Union,\nHaving regard to Regulation (EU) No 575/2013 of the European Parliament and of the Council of\n26 June 2013\non prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012\nOJ L 176, 27.6.2013, p. 1\n.\n, and in particular the third subparagraph of Article 277(5) and the third subparagraph of Article 279a(3) thereof,\nWhereas:\n(1)\nInstitutions should identify",
+            "text_sha256": "f242e55d643a4fb9ed8bc9e12c2923678cc7ba4aef39883b4d0084e6c999b999"
+          }
+        ]
+      ],
+      "preamble_delta": 0,
+      "preamble_transition": {
+        "new_empty": true,
+        "new_length": 0,
+        "new_preview": "",
+        "new_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "old_empty": false,
+        "old_length": 7425,
+        "old_preview": "THE EUROPEAN COMMISSION,\nHaving regard to the Treaty on the Functioning of the European Union,\nHaving regard to Regulation (EU) No 575/2013 of the European Parliament and of the Council of\n26 June 2013\non prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012\nOJ L 176, 27.6.2013, p. 1\n.\n, and in particular the third subparagraph of Article 277(5) and the third subparagraph of Article 279a(3) thereof,\nWhereas:\n(1)\nInstitutions should identify",
+        "old_sha256": "f242e55d643a4fb9ed8bc9e12c2923678cc7ba4aef39883b4d0084e6c999b999"
+      },
+      "selected_identity_changed": true
+    },
+    "32022R2059": {
+      "annex_delta": 0,
+      "article_delta": -1,
+      "base_celex": "32022R2059",
+      "common_metadata_id_text_change_count": 0,
+      "common_metadata_id_text_changes": [],
+      "empty_preamble_delta": 1,
+      "json_byte_identical": false,
+      "new_empty": {
+        "preamble": 1
+      },
+      "new_folder": "02022R2059-20250528",
+      "new_json_sha256": "b7873d196de65033b79fdd67d1bc8656de888d448294709e9f17042d32bb6b4f",
+      "new_object_count": 17,
+      "new_types": {
+        "article": 16,
+        "preamble": 1
+      },
+      "object_delta": -1,
+      "old_empty": {},
+      "old_folder": "32022R2059",
+      "old_json_sha256": "8cd434f2e2af55229f840276005c31e5537839dd854b1dee5b779b9e4b661e0f",
+      "old_object_count": 18,
+      "old_types": {
+        "article": 17,
+        "preamble": 1
+      },
+      "only_new_article_identities": [
+        {
+          "key": [
+            "article",
+            "010",
+            "Article 10 : Calculation of the additional own funds requirement referred to in Article 325bg(2) of Regulation (EU) No 575/2013"
+          ],
+          "rows": [
+            {
+              "Article_Title": "Article 10 : Calculation of the additional own funds requirement referred to in Article 325bg(2) of Regulation (EU) No 575/2013",
+              "Article_number": "010",
+              "base_celex": "32022R2059",
+              "celex": "32022R2059",
+              "content_type": "article",
+              "folder": "02022R2059-20250528",
+              "index": 10,
+              "metadata_id": "CL2022R2059EN0010010.0001.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 2TECHNICAL SPECIFICATION OF THE PROFIT AND LOSS ATTRIBUTION REQUIREMENT > Section 1Criteria necessary to ensure that the theoretical changes and the hypothetical changes in the value of a trading desk portfolio are sufficiently close and consequences for trading desks that do not meet that condition > Article 10 > 010",
+              "source": "CL2022R2059EN0010010.0001.xml",
+              "text_empty": false,
+              "text_length": 1529,
+              "text_preview": "### Article 10 : Calculation of the additional own funds requirement referred to in Article 325bg(2) of Regulation (EU) No 575/2013\r\n\n1. The additional own funds requirement referred to in Article 325bg(2) shall be equal to:\nPLAaddonk •max ASAaima – AIMA; 0\n\nWhere:\nPLAaddon PLAaddon as defined in Article 325ba(3) of Regulation (EU) No 575/2013;\nk as specified in paragraph 2;\nASAaima ASAaima as defined in Article 325ba(3) of Regulation (EU) No 575/2013;\nAIMA AIMA as defined in Article 325ba(3) of",
+              "text_sha256": "ba6d76ae5df6c1fbf50e1af80322e8237a3f3ff2a976ef61fa267beca466f8a4"
+            }
+          ]
+        }
+      ],
+      "only_new_article_identity_count": 1,
+      "only_new_metadata_id_count": 17,
+      "only_new_metadata_ids": [
+        [
+          {
+            "Article_Title": "Article 1 : Technical elements to be included in the actual changes in a trading desk portfolio’s value for the back-testing requirements performed at trading desk level",
+            "Article_number": "001",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "article",
+            "folder": "02022R2059-20250528",
+            "index": 1,
+            "metadata_id": "CL2022R2059EN0010010.0001.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 1TECHNICAL ELEMENTS TO BE INCLUDED IN THE ACTUAL AND HYPOTHETICAL CHANGES IN A PORTFOLIO’S VALUE FOR THE PURPOSES OF THE BACK-TESTING REQUIREMENTS > Section 1Technical elements to be included in the actual changes in a portfolio’s value > Article 1 > 001",
+            "source": "CL2022R2059EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 3004,
+            "text_preview": "### Article 1 : Technical elements to be included in the actual changes in a trading desk portfolio’s value for the back-testing requirements performed at trading desk level\r\n\n1. For the purposes of the trading desk back-testing referred to in Article 325bf(3) of Regulation (EU) No 575/2013, institutions shall calculate the actual changes in a trading desk portfolio’s value by using the same techniques, including the same pricing methods, model parametrisations and market data, as those used in ",
+            "text_sha256": "3fb4b20f73efd01d8bbb7bb971ef2d7a8fc7b2aefa16b11cf24da1c9546fb433"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 2 : Technical elements to be included in the actual changes in the portfolio’s value for the back-testing requirements performed at institution level",
+            "Article_number": "002",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "article",
+            "folder": "02022R2059-20250528",
+            "index": 2,
+            "metadata_id": "CL2022R2059EN0010010.0001.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 1TECHNICAL ELEMENTS TO BE INCLUDED IN THE ACTUAL AND HYPOTHETICAL CHANGES IN A PORTFOLIO’S VALUE FOR THE PURPOSES OF THE BACK-TESTING REQUIREMENTS > Section 1Technical elements to be included in the actual changes in a portfolio’s value > Article 2 > 002",
+            "source": "CL2022R2059EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 2168,
+            "text_preview": "### Article 2 : Technical elements to be included in the actual changes in the portfolio’s value for the back-testing requirements performed at institution level\r\n\n1. For the purposes of the back-testing referred to in Article 325bf(6) of Regulation (EU) No 575/2013, institutions shall calculate the actual changes in a portfolio’s value by using the same techniques, including the same pricing methods, model parametrisations and market data, as those used in the end-of-day valuation process, incl",
+            "text_sha256": "0404a1283270c01e598a962fcfd8dc318a791208e8700dab2a65c3c3866c422b"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 3 : Technical elements to be included in the hypothetical changes in a trading desk portfolio’s value for the back-testing requirements performed at trading desk level",
+            "Article_number": "003",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "article",
+            "folder": "02022R2059-20250528",
+            "index": 3,
+            "metadata_id": "CL2022R2059EN0010010.0001.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 1TECHNICAL ELEMENTS TO BE INCLUDED IN THE ACTUAL AND HYPOTHETICAL CHANGES IN A PORTFOLIO’S VALUE FOR THE PURPOSES OF THE BACK-TESTING REQUIREMENTS > Section 2Technical elements to be included in the hypothetical changes in a portfolio’s value requirements > Article 3 > 003",
+            "source": "CL2022R2059EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 3427,
+            "text_preview": "### Article 3 : Technical elements to be included in the hypothetical changes in a trading desk portfolio’s value for the back-testing requirements performed at trading desk level\r\n\n1. For the purposes of the trading desk back-testing referred to in Article 325bf(3) of Regulation (EU) No 575/2013, institutions shall calculate the hypothetical changes in a trading desk portfolio’s value by using the same techniques, including the same pricing methods, model parametrisations and market data, as th",
+            "text_sha256": "3616e60a35a75118986c30b040a6e40a5dd2e97f86e265d6874208fb7b41d206"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 4 : Technical elements to be included in the hypothetical changes in the portfolio’s value for the back-testing requirements performed at institution level",
+            "Article_number": "004",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "article",
+            "folder": "02022R2059-20250528",
+            "index": 4,
+            "metadata_id": "CL2022R2059EN0010010.0001.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 1TECHNICAL ELEMENTS TO BE INCLUDED IN THE ACTUAL AND HYPOTHETICAL CHANGES IN A PORTFOLIO’S VALUE FOR THE PURPOSES OF THE BACK-TESTING REQUIREMENTS > Section 2Technical elements to be included in the hypothetical changes in a portfolio’s value requirements > Article 4 > 004",
+            "source": "CL2022R2059EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 2392,
+            "text_preview": "### Article 4 : Technical elements to be included in the hypothetical changes in the portfolio’s value for the back-testing requirements performed at institution level\r\n\n1. For the purposes of the back-testing referred to in Article 325bf(6) of Regulation (EU) No 575/2013, institutions shall calculate the hypothetical changes in the portfolio’s value by using the same techniques, including the same pricing methods, model parametrisations and market data, as those used in the end-of-day valuation",
+            "text_sha256": "c843a38e34b4226eb8f7e5048fa79c4e68cd98f06931310818f479cff9d056f1"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 5 : Documentation requirements",
+            "Article_number": "005",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "article",
+            "folder": "02022R2059-20250528",
+            "index": 5,
+            "metadata_id": "CL2022R2059EN0010010.0001.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 1TECHNICAL ELEMENTS TO BE INCLUDED IN THE ACTUAL AND HYPOTHETICAL CHANGES IN A PORTFOLIO’S VALUE FOR THE PURPOSES OF THE BACK-TESTING REQUIREMENTS > Section 2Technical elements to be included in the hypothetical changes in a portfolio’s value requirements > Article 5 > 005",
+            "source": "CL2022R2059EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 2139,
+            "text_preview": "### Article 5 : Documentation requirements\r\nInstitutions shall have policies and procedures in place setting out how they calculate the actual and hypothetical changes in a trading desk portfolio’s value or in a portfolio’s value in accordance with Articles 1 to 4 of this Regulation. Those policies and procedures shall contain all of the following elements:\n\n\t\t\t(a) when describing how the actual changes in value of the portfolio concerned are calculated, an outline of the differences between the",
+            "text_sha256": "00fa5115213fbfda043e44ecac3cd8d4eda42aa76cdbb0544c6401b48c1d78c4"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 10 : Calculation of the additional own funds requirement referred to in Article 325bg(2) of Regulation (EU) No 575/2013",
+            "Article_number": "010",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "article",
+            "folder": "02022R2059-20250528",
+            "index": 10,
+            "metadata_id": "CL2022R2059EN0010010.0001.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 2TECHNICAL SPECIFICATION OF THE PROFIT AND LOSS ATTRIBUTION REQUIREMENT > Section 1Criteria necessary to ensure that the theoretical changes and the hypothetical changes in the value of a trading desk portfolio are sufficiently close and consequences for trading desks that do not meet that condition > Article 10 > 010",
+            "source": "CL2022R2059EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 1529,
+            "text_preview": "### Article 10 : Calculation of the additional own funds requirement referred to in Article 325bg(2) of Regulation (EU) No 575/2013\r\n\n1. The additional own funds requirement referred to in Article 325bg(2) shall be equal to:\nPLAaddonk •max ASAaima – AIMA; 0\n\nWhere:\nPLAaddon PLAaddon as defined in Article 325ba(3) of Regulation (EU) No 575/2013;\nk as specified in paragraph 2;\nASAaima ASAaima as defined in Article 325ba(3) of Regulation (EU) No 575/2013;\nAIMA AIMA as defined in Article 325ba(3) of",
+            "text_sha256": "ba6d76ae5df6c1fbf50e1af80322e8237a3f3ff2a976ef61fa267beca466f8a4"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 11 : Frequency of the assessment of compliance with the profit and loss attribution requirement",
+            "Article_number": "011",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "article",
+            "folder": "02022R2059-20250528",
+            "index": 11,
+            "metadata_id": "CL2022R2059EN0010010.0001.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 2TECHNICAL SPECIFICATION OF THE PROFIT AND LOSS ATTRIBUTION REQUIREMENT > Section 1Criteria necessary to ensure that the theoretical changes and the hypothetical changes in the value of a trading desk portfolio are sufficiently close and consequences for trading desks that do not meet that condition > Article 11 > 011",
+            "source": "CL2022R2059EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 414,
+            "text_preview": "### Article 11 : Frequency of the assessment of compliance with the profit and loss attribution requirement\r\nInstitutions shall assess compliance with the profit and loss attribution requirement on a quarterly basis for all trading desks for which those institutions have the permission referred to in Article 325az(2) of Regulation (EU) No 575/2013 to calculate the own funds requirements using internal models.\n\n",
+            "text_sha256": "9bd997521b53b172e4bd160f0db62c6645ad779925db801f8da049feb3684af5"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 6 : General requirements",
+            "Article_number": "006",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "article",
+            "folder": "02022R2059-20250528",
+            "index": 6,
+            "metadata_id": "CL2022R2059EN0010010.0001.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 2TECHNICAL SPECIFICATION OF THE PROFIT AND LOSS ATTRIBUTION REQUIREMENT > Section 1Criteria necessary to ensure that the theoretical changes and the hypothetical changes in the value of a trading desk portfolio are sufficiently close and consequences for trading desks that do not meet that condition > Article 6 > 006",
+            "source": "CL2022R2059EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 718,
+            "text_preview": "### Article 6 : General requirements\r\n\n1. For the purposes of Article 325bg of Regulation (EU) No 575/2013, institutions shall calculate, for a given trading desk’s portfolio, the Spearman correlation coefficient laid down in Article 7 of this Regulation, the Kolmogorov-Smirnov test metric laid down in Article 8 of this Regulation and, based on the results of those calculations, apply the criteria referred to in Article 9 of this Regulation.\n\n\n2. For the purposes of paragraph 1, institutions may",
+            "text_sha256": "bd7a260743247e711cb59e17c3e17e668166db33eb9baacce95185d5c6ee6ede"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 7 : Calculation of the Spearman correlation coefficient",
+            "Article_number": "007",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "article",
+            "folder": "02022R2059-20250528",
+            "index": 7,
+            "metadata_id": "CL2022R2059EN0010010.0001.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 2TECHNICAL SPECIFICATION OF THE PROFIT AND LOSS ATTRIBUTION REQUIREMENT > Section 1Criteria necessary to ensure that the theoretical changes and the hypothetical changes in the value of a trading desk portfolio are sufficiently close and consequences for trading desks that do not meet that condition > Article 7 > 007",
+            "source": "CL2022R2059EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 3201,
+            "text_preview": "### Article 7 : Calculation of the Spearman correlation coefficient\r\n\n1. Institutions shall calculate the Spearman correlation coefficient referred to in Article 6(1) of this Regulation by performing the following steps in the following order:\n\n\t\t\t(a) they shall determine the time series of observations of the hypothetical and theoretical changes in the trading desk portfolio’s value for the most recent 250 business days;\n\t\t\t(b) from the time series of the hypothetical and theoretical changes re",
+            "text_sha256": "b2460bbd1cc93acc90ca83f761b57d05ad999847c07b6ee1d9ec73f2511956ce"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 8 : Calculation of the Kolmogorov-Smirnov test metric",
+            "Article_number": "008",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "article",
+            "folder": "02022R2059-20250528",
+            "index": 8,
+            "metadata_id": "CL2022R2059EN0010010.0001.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 2TECHNICAL SPECIFICATION OF THE PROFIT AND LOSS ATTRIBUTION REQUIREMENT > Section 1Criteria necessary to ensure that the theoretical changes and the hypothetical changes in the value of a trading desk portfolio are sufficiently close and consequences for trading desks that do not meet that condition > Article 8 > 008",
+            "source": "CL2022R2059EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 1446,
+            "text_preview": "### Article 8 : Calculation of the Kolmogorov-Smirnov test metric\r\n\n1. Institutions shall calculate the Kolmogorov-Smirnov test metric referred to in Article 6(1) of this Regulation by performing the following steps in the following order:\n\n\t\t\t(a) they shall determine the time series of the most recent 250 business days of observations of the hypothetical and theoretical changes in the trading desk portfolio’s value;\n\t\t\t(b) they shall calculate the empirical cumulative distribution function of t",
+            "text_sha256": "738147e67e0f416eaf7a4ccb446e3f43897d510fbe9cea47fe289be627fd5047"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 9 : Specification of criteria necessary to ensure that the theoretical changes and the hypothetical changes in the value of a trading desk portfolio are sufficiently close",
+            "Article_number": "009",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "article",
+            "folder": "02022R2059-20250528",
+            "index": 9,
+            "metadata_id": "CL2022R2059EN0010010.0001.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 2TECHNICAL SPECIFICATION OF THE PROFIT AND LOSS ATTRIBUTION REQUIREMENT > Section 1Criteria necessary to ensure that the theoretical changes and the hypothetical changes in the value of a trading desk portfolio are sufficiently close and consequences for trading desks that do not meet that condition > Article 9 > 009",
+            "source": "CL2022R2059EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 2781,
+            "text_preview": "### Article 9 : Specification of criteria necessary to ensure that the theoretical changes and the hypothetical changes in the value of a trading desk portfolio are sufficiently close\r\n\n1. For the purposes of Article 325bg(1) of Regulation (EU) No 575/2013, institutions shall classify each of the trading desks as a green, orange, yellow or red zone desk in accordance with paragraphs 2 to 5.\n\n\n2. A trading desk shall be classified as a ‘green zone desk’ where all of the following conditions are m",
+            "text_sha256": "49922ac9540977c1d3bbc458f4c6af71b49f67701c09f4d8d50cc6807c58147e"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 12 : Technical elements to be included in the theoretical changes in the trading desk portfolio’s value",
+            "Article_number": "012",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "article",
+            "folder": "02022R2059-20250528",
+            "index": 12,
+            "metadata_id": "CL2022R2059EN0010010.0001.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 2TECHNICAL SPECIFICATION OF THE PROFIT AND LOSS ATTRIBUTION REQUIREMENT > Section 2Technical elements to be included in the theoretical and hypothetical changes in a trading desk portfolio’s value for the purposes of the profit and loss attribution requirement > Article 12 > 012",
+            "source": "CL2022R2059EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 924,
+            "text_preview": "### Article 12 : Technical elements to be included in the theoretical changes in the trading desk portfolio’s value\r\n\n1. For the purposes of Article 325bg of Regulation (EU) No 575/2013, institutions shall calculate the theoretical changes in a trading desk portfolio value based on a comparison between the portfolio’s end-of-day value and, assuming unchanged positions in the trading desk portfolio, the value of that portfolio at the end of the subsequent day.\n\n\n2. Institutions shall calculate th",
+            "text_sha256": "b4f4bb10fca349b0d7bca0e58533602e52364b2c9bc38b21ab77fd87b4ab8eb8"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 13 : Technical elements to be included in the hypothetical changes in a trading desk portfolio’s value for the profit and loss attribution requirement",
+            "Article_number": "013",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "article",
+            "folder": "02022R2059-20250528",
+            "index": 13,
+            "metadata_id": "CL2022R2059EN0010010.0001.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 2TECHNICAL SPECIFICATION OF THE PROFIT AND LOSS ATTRIBUTION REQUIREMENT > Section 2Technical elements to be included in the theoretical and hypothetical changes in a trading desk portfolio’s value for the purposes of the profit and loss attribution requirement > Article 13 > 013",
+            "source": "CL2022R2059EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 366,
+            "text_preview": "### Article 13 : Technical elements to be included in the hypothetical changes in a trading desk portfolio’s value for the profit and loss attribution requirement\r\nFor the purposes of Article 325bg of Regulation (EU) No 575/2013, institutions shall calculate hypothetical changes in a trading desk portfolio’s value in accordance with Article 3 of this Regulation.\n\n",
+            "text_sha256": "5f7b93d6eccceebaea566c25fb39732faf2f60582671665ab963c3d2832fd98d"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 14 : Alignment of data for the profit and loss attribution requirements",
+            "Article_number": "014",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "article",
+            "folder": "02022R2059-20250528",
+            "index": 14,
+            "metadata_id": "CL2022R2059EN0010010.0001.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 2TECHNICAL SPECIFICATION OF THE PROFIT AND LOSS ATTRIBUTION REQUIREMENT > Section 2Technical elements to be included in the theoretical and hypothetical changes in a trading desk portfolio’s value for the purposes of the profit and loss attribution requirement > Article 14 > 014",
+            "source": "CL2022R2059EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 1852,
+            "text_preview": "### Article 14 : Alignment of data for the profit and loss attribution requirements\r\n\n1. For the purposes of Article 325bg of Regulation (EU) No 575/2013, institutions may replace the value of input data for a given risk factor used in the calculation of the theoretical changes in the trading desk portfolio’s value with the value of the input data of the same nature for the same risk factor used in the calculation of the hypothetical changes in the trading desk portfolio’s value, provided either",
+            "text_sha256": "05764a0c6db327d0d966da60a65d8775423fa0f1f00069531c6847897d49f568"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 15 : Documentation requirements",
+            "Article_number": "015",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "article",
+            "folder": "02022R2059-20250528",
+            "index": 15,
+            "metadata_id": "CL2022R2059EN0010010.0001.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 2TECHNICAL SPECIFICATION OF THE PROFIT AND LOSS ATTRIBUTION REQUIREMENT > Section 2Technical elements to be included in the theoretical and hypothetical changes in a trading desk portfolio’s value for the purposes of the profit and loss attribution requirement > Article 15 > 015",
+            "source": "CL2022R2059EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 1392,
+            "text_preview": "### Article 15 : Documentation requirements\r\n\n1. Institutions shall have in place policies and procedures setting out how they calculate the theoretical changes in accordance with Articles 12 and 14 of this Regulation, which shall contain an explanation of how the theoretical changes in the trading desk portfolio’s value are calculated for modellable and non-modellable risk factors.\n\n\n2. When designing the procedures for aligning the data as referred to in Article 14 of this Regulation, institut",
+            "text_sha256": "ca4e57b355da9f70469d1c74d411ad590d130997830ff2e07e588d6b91032914"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 17 : Entry into force",
+            "Article_number": "017",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "article",
+            "folder": "02022R2059-20250528",
+            "index": 16,
+            "metadata_id": "CL2022R2059EN0010010.0001.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 2TECHNICAL SPECIFICATION OF THE PROFIT AND LOSS ATTRIBUTION REQUIREMENT > Section 3Own funds requirements calculated in accordance with the alternative internal model approach > Article 17 > 017",
+            "source": "CL2022R2059EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 177,
+            "text_preview": "### Article 17 : Entry into force\r\nThis Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.\n\n",
+            "text_sha256": "1bcd1f5b08d2d1ce2bf3c338433c7c612b0c185b9a8fb45248303578dda5e9a3"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Preamble / Recitals",
+            "Article_number": "PREAMBLE:CL2022R2059EN0010010.0001.xml",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "preamble",
+            "folder": "02022R2059-20250528",
+            "index": 0,
+            "metadata_id": "CL2022R2059EN0010010.0001.xml > 2022/2059 > 32022R2059 > 276 > preamble > Preamble / Recitals > PREAMBLE:CL2022R2059EN0010010.0001.xml",
+            "source": "CL2022R2059EN0010010.0001.xml",
+            "text_empty": true,
+            "text_length": 0,
+            "text_preview": "",
+            "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ]
+      ],
+      "only_old_article_identities": [
+        {
+          "key": [
+            "article",
+            "010",
+            "Article 10 : Consequences for trading desks that are classified as yellow, orange or red zone desks"
+          ],
+          "rows": [
+            {
+              "Article_Title": "Article 10 : Consequences for trading desks that are classified as yellow, orange or red zone desks",
+              "Article_number": "010",
+              "base_celex": "32022R2059",
+              "celex": "32022R2059",
+              "content_type": "article",
+              "folder": "32022R2059",
+              "index": 10,
+              "metadata_id": "L_2022276EN.01004701.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 2TECHNICAL SPECIFICATION OF THE PROFIT AND LOSS ATTRIBUTION REQUIREMENT > Section 1Criteria necessary to ensure that the theoretical changes and the hypothetical changes in the value of a trading desk portfolio are sufficiently close and consequences for trading desks that do not meet that condition > Article 10 > 010",
+              "source": "L_2022276EN.01004701.xml",
+              "text_empty": false,
+              "text_length": 3052,
+              "text_preview": "### Article 10 : Consequences for trading desks that are classified as yellow, orange or red zone desks\r\n\n1. Institutions calculating the own funds requirements in accordance with the alternative internal model approach set out in Part Three, Title IV, Chapter 1b of Regulation (EU) No 575/2013 for positions assigned to trading desks that have been classified as red, orange or yellow zone desks in accordance with Article 9 of this Regulation shall calculate, in relation to those positions, a capi",
+              "text_sha256": "850d02655e298abce9554285b405ada321c5afd85d76e82d4dd30a34536bee6f"
+            }
+          ]
+        },
+        {
+          "key": [
+            "article",
+            "016",
+            "Article 16 : Calculation of the own funds requirements for market risk under the alternative internal model approach for institutions having trading desks"
+          ],
+          "rows": [
+            {
+              "Article_Title": "Article 16 : Calculation of the own funds requirements for market risk under the alternative internal model approach for institutions having trading desks",
+              "Article_number": "016",
+              "base_celex": "32022R2059",
+              "celex": "32022R2059",
+              "content_type": "article",
+              "folder": "32022R2059",
+              "index": 16,
+              "metadata_id": "L_2022276EN.01004701.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 2TECHNICAL SPECIFICATION OF THE PROFIT AND LOSS ATTRIBUTION REQUIREMENT > Section 3Own funds requirements calculated in accordance with the alternative internal model approach > Article 16 > 016",
+              "source": "L_2022276EN.01004701.xml",
+              "text_empty": false,
+              "text_length": 1679,
+              "text_preview": "### Article 16 : Calculation of the own funds requirements for market risk under the alternative internal model approach for institutions having trading desks\r\nInstitutions calculating the own funds requirements for market risks in accordance with the alternative internal model approach set out in Part Three, Title IV, Chapter 1b of Regulation (EU) No 575/2013 for the positions assigned to some of their trading desks shall calculate the own funds requirements for all their trading book positions",
+              "text_sha256": "b8b80645af8ddaee9185dfb0c889def98d5d58a9c269172a2cb334ad3a26009d"
+            }
+          ]
+        }
+      ],
+      "only_old_article_identity_count": 2,
+      "only_old_metadata_id_count": 18,
+      "only_old_metadata_ids": [
+        [
+          {
+            "Article_Title": "Article 1 : Technical elements to be included in the actual changes in a trading desk portfolio’s value for the back-testing requirements performed at trading desk level",
+            "Article_number": "001",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "article",
+            "folder": "32022R2059",
+            "index": 1,
+            "metadata_id": "L_2022276EN.01004701.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 1TECHNICAL ELEMENTS TO BE INCLUDED IN THE ACTUAL AND HYPOTHETICAL CHANGES IN A PORTFOLIO’S VALUE FOR THE PURPOSES OF THE BACK-TESTING REQUIREMENTS > Section 1Technical elements to be included in the actual changes in a portfolio’s value > Article 1 > 001",
+            "source": "L_2022276EN.01004701.xml",
+            "text_empty": false,
+            "text_length": 3004,
+            "text_preview": "### Article 1 : Technical elements to be included in the actual changes in a trading desk portfolio’s value for the back-testing requirements performed at trading desk level\r\n\n1. For the purposes of the trading desk back-testing referred to in Article 325bf(3) of Regulation (EU) No 575/2013, institutions shall calculate the actual changes in a trading desk portfolio’s value by using the same techniques, including the same pricing methods, model parametrisations and market data, as those used in ",
+            "text_sha256": "3fb4b20f73efd01d8bbb7bb971ef2d7a8fc7b2aefa16b11cf24da1c9546fb433"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 2 : Technical elements to be included in the actual changes in the portfolio’s value for the back-testing requirements performed at institution level",
+            "Article_number": "002",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "article",
+            "folder": "32022R2059",
+            "index": 2,
+            "metadata_id": "L_2022276EN.01004701.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 1TECHNICAL ELEMENTS TO BE INCLUDED IN THE ACTUAL AND HYPOTHETICAL CHANGES IN A PORTFOLIO’S VALUE FOR THE PURPOSES OF THE BACK-TESTING REQUIREMENTS > Section 1Technical elements to be included in the actual changes in a portfolio’s value > Article 2 > 002",
+            "source": "L_2022276EN.01004701.xml",
+            "text_empty": false,
+            "text_length": 2168,
+            "text_preview": "### Article 2 : Technical elements to be included in the actual changes in the portfolio’s value for the back-testing requirements performed at institution level\r\n\n1. For the purposes of the back-testing referred to in Article 325bf(6) of Regulation (EU) No 575/2013, institutions shall calculate the actual changes in a portfolio’s value by using the same techniques, including the same pricing methods, model parametrisations and market data, as those used in the end-of-day valuation process, incl",
+            "text_sha256": "0404a1283270c01e598a962fcfd8dc318a791208e8700dab2a65c3c3866c422b"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 3 : Technical elements to be included in the hypothetical changes in a trading desk portfolio’s value for the back-testing requirements performed at trading desk level",
+            "Article_number": "003",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "article",
+            "folder": "32022R2059",
+            "index": 3,
+            "metadata_id": "L_2022276EN.01004701.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 1TECHNICAL ELEMENTS TO BE INCLUDED IN THE ACTUAL AND HYPOTHETICAL CHANGES IN A PORTFOLIO’S VALUE FOR THE PURPOSES OF THE BACK-TESTING REQUIREMENTS > Section 2Technical elements to be included in the hypothetical changes in a portfolio’s value requirements > Article 3 > 003",
+            "source": "L_2022276EN.01004701.xml",
+            "text_empty": false,
+            "text_length": 3427,
+            "text_preview": "### Article 3 : Technical elements to be included in the hypothetical changes in a trading desk portfolio’s value for the back-testing requirements performed at trading desk level\r\n\n1. For the purposes of the trading desk back-testing referred to in Article 325bf(3) of Regulation (EU) No 575/2013, institutions shall calculate the hypothetical changes in a trading desk portfolio’s value by using the same techniques, including the same pricing methods, model parametrisations and market data, as th",
+            "text_sha256": "3616e60a35a75118986c30b040a6e40a5dd2e97f86e265d6874208fb7b41d206"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 4 : Technical elements to be included in the hypothetical changes in the portfolio’s value for the back-testing requirements performed at institution level",
+            "Article_number": "004",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "article",
+            "folder": "32022R2059",
+            "index": 4,
+            "metadata_id": "L_2022276EN.01004701.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 1TECHNICAL ELEMENTS TO BE INCLUDED IN THE ACTUAL AND HYPOTHETICAL CHANGES IN A PORTFOLIO’S VALUE FOR THE PURPOSES OF THE BACK-TESTING REQUIREMENTS > Section 2Technical elements to be included in the hypothetical changes in a portfolio’s value requirements > Article 4 > 004",
+            "source": "L_2022276EN.01004701.xml",
+            "text_empty": false,
+            "text_length": 2392,
+            "text_preview": "### Article 4 : Technical elements to be included in the hypothetical changes in the portfolio’s value for the back-testing requirements performed at institution level\r\n\n1. For the purposes of the back-testing referred to in Article 325bf(6) of Regulation (EU) No 575/2013, institutions shall calculate the hypothetical changes in the portfolio’s value by using the same techniques, including the same pricing methods, model parametrisations and market data, as those used in the end-of-day valuation",
+            "text_sha256": "c843a38e34b4226eb8f7e5048fa79c4e68cd98f06931310818f479cff9d056f1"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 5 : Documentation requirements",
+            "Article_number": "005",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "article",
+            "folder": "32022R2059",
+            "index": 5,
+            "metadata_id": "L_2022276EN.01004701.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 1TECHNICAL ELEMENTS TO BE INCLUDED IN THE ACTUAL AND HYPOTHETICAL CHANGES IN A PORTFOLIO’S VALUE FOR THE PURPOSES OF THE BACK-TESTING REQUIREMENTS > Section 2Technical elements to be included in the hypothetical changes in a portfolio’s value requirements > Article 5 > 005",
+            "source": "L_2022276EN.01004701.xml",
+            "text_empty": false,
+            "text_length": 2139,
+            "text_preview": "### Article 5 : Documentation requirements\r\nInstitutions shall have policies and procedures in place setting out how they calculate the actual and hypothetical changes in a trading desk portfolio’s value or in a portfolio’s value in accordance with Articles 1 to 4 of this Regulation. Those policies and procedures shall contain all of the following elements:\n\n\t\t\t(a) when describing how the actual changes in value of the portfolio concerned are calculated, an outline of the differences between the",
+            "text_sha256": "00fa5115213fbfda043e44ecac3cd8d4eda42aa76cdbb0544c6401b48c1d78c4"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 10 : Consequences for trading desks that are classified as yellow, orange or red zone desks",
+            "Article_number": "010",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "article",
+            "folder": "32022R2059",
+            "index": 10,
+            "metadata_id": "L_2022276EN.01004701.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 2TECHNICAL SPECIFICATION OF THE PROFIT AND LOSS ATTRIBUTION REQUIREMENT > Section 1Criteria necessary to ensure that the theoretical changes and the hypothetical changes in the value of a trading desk portfolio are sufficiently close and consequences for trading desks that do not meet that condition > Article 10 > 010",
+            "source": "L_2022276EN.01004701.xml",
+            "text_empty": false,
+            "text_length": 3052,
+            "text_preview": "### Article 10 : Consequences for trading desks that are classified as yellow, orange or red zone desks\r\n\n1. Institutions calculating the own funds requirements in accordance with the alternative internal model approach set out in Part Three, Title IV, Chapter 1b of Regulation (EU) No 575/2013 for positions assigned to trading desks that have been classified as red, orange or yellow zone desks in accordance with Article 9 of this Regulation shall calculate, in relation to those positions, a capi",
+            "text_sha256": "850d02655e298abce9554285b405ada321c5afd85d76e82d4dd30a34536bee6f"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 11 : Frequency of the assessment of compliance with the profit and loss attribution requirement",
+            "Article_number": "011",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "article",
+            "folder": "32022R2059",
+            "index": 11,
+            "metadata_id": "L_2022276EN.01004701.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 2TECHNICAL SPECIFICATION OF THE PROFIT AND LOSS ATTRIBUTION REQUIREMENT > Section 1Criteria necessary to ensure that the theoretical changes and the hypothetical changes in the value of a trading desk portfolio are sufficiently close and consequences for trading desks that do not meet that condition > Article 11 > 011",
+            "source": "L_2022276EN.01004701.xml",
+            "text_empty": false,
+            "text_length": 414,
+            "text_preview": "### Article 11 : Frequency of the assessment of compliance with the profit and loss attribution requirement\r\nInstitutions shall assess compliance with the profit and loss attribution requirement on a quarterly basis for all trading desks for which those institutions have the permission referred to in Article 325az(2) of Regulation (EU) No 575/2013 to calculate the own funds requirements using internal models.\n\n",
+            "text_sha256": "9bd997521b53b172e4bd160f0db62c6645ad779925db801f8da049feb3684af5"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 6 : General requirements",
+            "Article_number": "006",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "article",
+            "folder": "32022R2059",
+            "index": 6,
+            "metadata_id": "L_2022276EN.01004701.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 2TECHNICAL SPECIFICATION OF THE PROFIT AND LOSS ATTRIBUTION REQUIREMENT > Section 1Criteria necessary to ensure that the theoretical changes and the hypothetical changes in the value of a trading desk portfolio are sufficiently close and consequences for trading desks that do not meet that condition > Article 6 > 006",
+            "source": "L_2022276EN.01004701.xml",
+            "text_empty": false,
+            "text_length": 974,
+            "text_preview": "### Article 6 : General requirements\r\n\n1. For the purposes of Article 325bg(2) of Regulation (EU) No 575/2013, institutions shall calculate, for a given trading desk’s portfolio, the Spearman correlation coefficient laid down in Article 7 of this Regulation, and the Kolmogorov-Smirnov test metric laid down in Article 8 of this Regulation and, based on the results of those calculations, apply the criteria referred to in Article 9 of this Regulation. Where, according to those criteria, the theoret",
+            "text_sha256": "e0cfbf0156e0652a351fe7b2091115faeebbd081591d6ede4d852814409782f6"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 7 : Calculation of the Spearman correlation coefficient",
+            "Article_number": "007",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "article",
+            "folder": "32022R2059",
+            "index": 7,
+            "metadata_id": "L_2022276EN.01004701.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 2TECHNICAL SPECIFICATION OF THE PROFIT AND LOSS ATTRIBUTION REQUIREMENT > Section 1Criteria necessary to ensure that the theoretical changes and the hypothetical changes in the value of a trading desk portfolio are sufficiently close and consequences for trading desks that do not meet that condition > Article 7 > 007",
+            "source": "L_2022276EN.01004701.xml",
+            "text_empty": false,
+            "text_length": 3201,
+            "text_preview": "### Article 7 : Calculation of the Spearman correlation coefficient\r\n\n1. Institutions shall calculate the Spearman correlation coefficient referred to in Article 6(1) of this Regulation by performing the following steps in the following order:\n\n\t\t\t(a) they shall determine the time series of observations of the hypothetical and theoretical changes in the trading desk portfolio’s value for the most recent 250 business days;\n\t\t\t(b) from the time series of the hypothetical and theoretical changes re",
+            "text_sha256": "b2460bbd1cc93acc90ca83f761b57d05ad999847c07b6ee1d9ec73f2511956ce"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 8 : Calculation of the Kolmogorov-Smirnov test metric",
+            "Article_number": "008",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "article",
+            "folder": "32022R2059",
+            "index": 8,
+            "metadata_id": "L_2022276EN.01004701.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 2TECHNICAL SPECIFICATION OF THE PROFIT AND LOSS ATTRIBUTION REQUIREMENT > Section 1Criteria necessary to ensure that the theoretical changes and the hypothetical changes in the value of a trading desk portfolio are sufficiently close and consequences for trading desks that do not meet that condition > Article 8 > 008",
+            "source": "L_2022276EN.01004701.xml",
+            "text_empty": false,
+            "text_length": 1446,
+            "text_preview": "### Article 8 : Calculation of the Kolmogorov-Smirnov test metric\r\n\n1. Institutions shall calculate the Kolmogorov-Smirnov test metric referred to in Article 6(1) of this Regulation by performing the following steps in the following order:\n\n\t\t\t(a) they shall determine the time series of the most recent 250 business days of observations of the hypothetical and theoretical changes in the trading desk portfolio’s value;\n\t\t\t(b) they shall calculate the empirical cumulative distribution function of t",
+            "text_sha256": "738147e67e0f416eaf7a4ccb446e3f43897d510fbe9cea47fe289be627fd5047"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 9 : Specification of criteria necessary to ensure that the theoretical changes and the hypothetical changes in the value of a trading desk portfolio are sufficiently close",
+            "Article_number": "009",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "article",
+            "folder": "32022R2059",
+            "index": 9,
+            "metadata_id": "L_2022276EN.01004701.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 2TECHNICAL SPECIFICATION OF THE PROFIT AND LOSS ATTRIBUTION REQUIREMENT > Section 1Criteria necessary to ensure that the theoretical changes and the hypothetical changes in the value of a trading desk portfolio are sufficiently close and consequences for trading desks that do not meet that condition > Article 9 > 009",
+            "source": "L_2022276EN.01004701.xml",
+            "text_empty": false,
+            "text_length": 2173,
+            "text_preview": "### Article 9 : Specification of criteria necessary to ensure that the theoretical changes and the hypothetical changes in the value of a trading desk portfolio are sufficiently close\r\n\n1. For the purposes of Article 325bg(2) of Regulation (EU) No 575/2013, institutions shall classify each of the trading desks as a green, orange, yellow or red zone desk in accordance with paragraphs 2 to 5.\nWhere a trading desk is classified as a green zone desk, theoretical changes and the hypothetical changes ",
+            "text_sha256": "886dd40edaf12980d6b32b69f0a3f56ca9f9ae2efe6c8ccaf9eae9ec0a650550"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 12 : Technical elements to be included in the theoretical changes in the trading desk portfolio’s value",
+            "Article_number": "012",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "article",
+            "folder": "32022R2059",
+            "index": 12,
+            "metadata_id": "L_2022276EN.01004701.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 2TECHNICAL SPECIFICATION OF THE PROFIT AND LOSS ATTRIBUTION REQUIREMENT > Section 2Technical elements to be included in the theoretical and hypothetical changes in a trading desk portfolio’s value for the purposes of the profit and loss attribution requirement > Article 12 > 012",
+            "source": "L_2022276EN.01004701.xml",
+            "text_empty": false,
+            "text_length": 924,
+            "text_preview": "### Article 12 : Technical elements to be included in the theoretical changes in the trading desk portfolio’s value\r\n\n1. For the purposes of Article 325bg of Regulation (EU) No 575/2013, institutions shall calculate the theoretical changes in a trading desk portfolio value based on a comparison between the portfolio’s end-of-day value and, assuming unchanged positions in the trading desk portfolio, the value of that portfolio at the end of the subsequent day.\n\n\n2. Institutions shall calculate th",
+            "text_sha256": "b4f4bb10fca349b0d7bca0e58533602e52364b2c9bc38b21ab77fd87b4ab8eb8"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 13 : Technical elements to be included in the hypothetical changes in a trading desk portfolio’s value for the profit and loss attribution requirement",
+            "Article_number": "013",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "article",
+            "folder": "32022R2059",
+            "index": 13,
+            "metadata_id": "L_2022276EN.01004701.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 2TECHNICAL SPECIFICATION OF THE PROFIT AND LOSS ATTRIBUTION REQUIREMENT > Section 2Technical elements to be included in the theoretical and hypothetical changes in a trading desk portfolio’s value for the purposes of the profit and loss attribution requirement > Article 13 > 013",
+            "source": "L_2022276EN.01004701.xml",
+            "text_empty": false,
+            "text_length": 366,
+            "text_preview": "### Article 13 : Technical elements to be included in the hypothetical changes in a trading desk portfolio’s value for the profit and loss attribution requirement\r\nFor the purposes of Article 325bg of Regulation (EU) No 575/2013, institutions shall calculate hypothetical changes in a trading desk portfolio’s value in accordance with Article 3 of this Regulation.\n\n",
+            "text_sha256": "5f7b93d6eccceebaea566c25fb39732faf2f60582671665ab963c3d2832fd98d"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 14 : Alignment of data for the profit and loss attribution requirements",
+            "Article_number": "014",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "article",
+            "folder": "32022R2059",
+            "index": 14,
+            "metadata_id": "L_2022276EN.01004701.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 2TECHNICAL SPECIFICATION OF THE PROFIT AND LOSS ATTRIBUTION REQUIREMENT > Section 2Technical elements to be included in the theoretical and hypothetical changes in a trading desk portfolio’s value for the purposes of the profit and loss attribution requirement > Article 14 > 014",
+            "source": "L_2022276EN.01004701.xml",
+            "text_empty": false,
+            "text_length": 1852,
+            "text_preview": "### Article 14 : Alignment of data for the profit and loss attribution requirements\r\n\n1. For the purposes of Article 325bg of Regulation (EU) No 575/2013, institutions may replace the value of input data for a given risk factor used in the calculation of the theoretical changes in the trading desk portfolio’s value with the value of the input data of the same nature for the same risk factor used in the calculation of the hypothetical changes in the trading desk portfolio’s value, provided either",
+            "text_sha256": "05764a0c6db327d0d966da60a65d8775423fa0f1f00069531c6847897d49f568"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 15 : Documentation requirements",
+            "Article_number": "015",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "article",
+            "folder": "32022R2059",
+            "index": 15,
+            "metadata_id": "L_2022276EN.01004701.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 2TECHNICAL SPECIFICATION OF THE PROFIT AND LOSS ATTRIBUTION REQUIREMENT > Section 2Technical elements to be included in the theoretical and hypothetical changes in a trading desk portfolio’s value for the purposes of the profit and loss attribution requirement > Article 15 > 015",
+            "source": "L_2022276EN.01004701.xml",
+            "text_empty": false,
+            "text_length": 1392,
+            "text_preview": "### Article 15 : Documentation requirements\r\n\n1. Institutions shall have in place policies and procedures setting out how they calculate the theoretical changes in accordance with Articles 12 and 14 of this Regulation, which shall contain an explanation of how the theoretical changes in the trading desk portfolio’s value are calculated for modellable and non-modellable risk factors.\n\n\n2. When designing the procedures for aligning the data as referred to in Article 14 of this Regulation, institut",
+            "text_sha256": "ca4e57b355da9f70469d1c74d411ad590d130997830ff2e07e588d6b91032914"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 16 : Calculation of the own funds requirements for market risk under the alternative internal model approach for institutions having trading desks",
+            "Article_number": "016",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "article",
+            "folder": "32022R2059",
+            "index": 16,
+            "metadata_id": "L_2022276EN.01004701.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 2TECHNICAL SPECIFICATION OF THE PROFIT AND LOSS ATTRIBUTION REQUIREMENT > Section 3Own funds requirements calculated in accordance with the alternative internal model approach > Article 16 > 016",
+            "source": "L_2022276EN.01004701.xml",
+            "text_empty": false,
+            "text_length": 1679,
+            "text_preview": "### Article 16 : Calculation of the own funds requirements for market risk under the alternative internal model approach for institutions having trading desks\r\nInstitutions calculating the own funds requirements for market risks in accordance with the alternative internal model approach set out in Part Three, Title IV, Chapter 1b of Regulation (EU) No 575/2013 for the positions assigned to some of their trading desks shall calculate the own funds requirements for all their trading book positions",
+            "text_sha256": "b8b80645af8ddaee9185dfb0c889def98d5d58a9c269172a2cb334ad3a26009d"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 17 : Entry into force",
+            "Article_number": "017",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "article",
+            "folder": "32022R2059",
+            "index": 17,
+            "metadata_id": "L_2022276EN.01004701.xml > 2022/2059 > 32022R2059 > 276 > CHAPTER 2TECHNICAL SPECIFICATION OF THE PROFIT AND LOSS ATTRIBUTION REQUIREMENT > Section 3Own funds requirements calculated in accordance with the alternative internal model approach > Article 17 > 017",
+            "source": "L_2022276EN.01004701.xml",
+            "text_empty": false,
+            "text_length": 177,
+            "text_preview": "### Article 17 : Entry into force\r\nThis Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.\n\n",
+            "text_sha256": "1bcd1f5b08d2d1ce2bf3c338433c7c612b0c185b9a8fb45248303578dda5e9a3"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Preamble / Recitals",
+            "Article_number": "PREAMBLE:L_2022276EN.01004701.xml",
+            "base_celex": "32022R2059",
+            "celex": "32022R2059",
+            "content_type": "preamble",
+            "folder": "32022R2059",
+            "index": 0,
+            "metadata_id": "L_2022276EN.01004701.xml > 2022/2059 > 32022R2059 > 276 > preamble > Preamble / Recitals > PREAMBLE:L_2022276EN.01004701.xml",
+            "source": "L_2022276EN.01004701.xml",
+            "text_empty": false,
+            "text_length": 9180,
+            "text_preview": "THE EUROPEAN COMMISSION,\nHaving regard to the Treaty on the Functioning of the European Union,\nHaving regard to Regulation (EU) No 575/2013 of\n26 June 2013\nof the European Parliament and of the Council on prudential requirements for credit institutions and amending Regulation (EU) No 648/2012\nOJ L 176, 27.6.2013, p. 1\n.\n, and in particular Article 325bf(9), third subparagraph, and Article 325bg(4), third subparagraph, thereof,\nWhereas:\n(1)\nArticle 325bf(2) of Regulation (EU) No 575/2013 requires",
+            "text_sha256": "828635af1d24e7277f5dd76f50441a42caffa283f0712bb73bf2b510764ba416"
+          }
+        ]
+      ],
+      "preamble_delta": 0,
+      "preamble_transition": {
+        "new_empty": true,
+        "new_length": 0,
+        "new_preview": "",
+        "new_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "old_empty": false,
+        "old_length": 9180,
+        "old_preview": "THE EUROPEAN COMMISSION,\nHaving regard to the Treaty on the Functioning of the European Union,\nHaving regard to Regulation (EU) No 575/2013 of\n26 June 2013\nof the European Parliament and of the Council on prudential requirements for credit institutions and amending Regulation (EU) No 648/2012\nOJ L 176, 27.6.2013, p. 1\n.\n, and in particular Article 325bf(9), third subparagraph, and Article 325bg(4), third subparagraph, thereof,\nWhereas:\n(1)\nArticle 325bf(2) of Regulation (EU) No 575/2013 requires",
+        "old_sha256": "828635af1d24e7277f5dd76f50441a42caffa283f0712bb73bf2b510764ba416"
+      },
+      "selected_identity_changed": true
+    },
+    "32022R2060": {
+      "annex_delta": 0,
+      "article_delta": 0,
+      "base_celex": "32022R2060",
+      "common_metadata_id_text_change_count": 0,
+      "common_metadata_id_text_changes": [],
+      "empty_preamble_delta": 1,
+      "json_byte_identical": false,
+      "new_empty": {
+        "preamble": 1
+      },
+      "new_folder": "02022R2060-20250528",
+      "new_json_sha256": "01f494605f8e80e24b18f8709384d5736a9a6a95ef2fc14f59009ac32588e60f",
+      "new_object_count": 9,
+      "new_types": {
+        "article": 8,
+        "preamble": 1
+      },
+      "object_delta": 0,
+      "old_empty": {},
+      "old_folder": "32022R2060",
+      "old_json_sha256": "395664003cebfd84fb92fa6e2ecc2742b8f15b495de4af10221009b938c87c03",
+      "old_object_count": 9,
+      "old_types": {
+        "article": 8,
+        "preamble": 1
+      },
+      "only_new_article_identities": [],
+      "only_new_article_identity_count": 0,
+      "only_new_metadata_id_count": 9,
+      "only_new_metadata_ids": [
+        [
+          {
+            "Article_Title": "Article 1 : Criteria for the assessment of the modellability of risk factors that do not belong to a curve, a surface or a cube",
+            "Article_number": "001",
+            "base_celex": "32022R2060",
+            "celex": "32022R2060",
+            "content_type": "article",
+            "folder": "02022R2060-20250528",
+            "index": 1,
+            "metadata_id": "CL2022R2060EN0010010.0001.xml > 2022/2060 > 32022R2060 > 276 > Article 1 > 001",
+            "source": "CL2022R2060EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 2077,
+            "text_preview": "# Article 1 : Criteria for the assessment of the modellability of risk factors that do not belong to a curve, a surface or a cube\r\n\n1. Risk factors of the positions referred to in Article 325be(1) of Regulation (EU) No 575/2013 that do not belong to a curve, a surface or a cube shall be assessed as modellable where either of the following criteria is met:\n\n\t(a) over an observation period of 12 months ending at the previous reporting reference date referred to in Article 2(1), point (b), of Commi",
+            "text_sha256": "dc7bd2fbef77e009ab60fcd6cd2bf882f92cbc549b387175720e7a60d06951ed"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 2 : Verifiable prices",
+            "Article_number": "002",
+            "base_celex": "32022R2060",
+            "celex": "32022R2060",
+            "content_type": "article",
+            "folder": "02022R2060-20250528",
+            "index": 2,
+            "metadata_id": "CL2022R2060EN0010010.0001.xml > 2022/2060 > 32022R2060 > 276 > Article 2 > 002",
+            "source": "CL2022R2060EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 4752,
+            "text_preview": "# Article 2 : Verifiable prices\r\n\n1. A price shall be considered verifiable where any of the following conditions are met:\n\n\t(a) the price is obtained from a transaction to which the institution was one of the parties and which was entered into at arm’s length;\n\t(b) the price is obtained from a transaction which was entered into by third parties at arm’s length and that meets all the conditions set out in paragraph 5;\n\t(c) the price is obtained from actual bona fide competitive bid and offer quo",
+            "text_sha256": "90011303c99650fab59042fb1300e48a6d57b63a642e9af9ff1d5c688a0cc223"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 3 : Representativeness of verifiable prices for risk factors",
+            "Article_number": "003",
+            "base_celex": "32022R2060",
+            "celex": "32022R2060",
+            "content_type": "article",
+            "folder": "02022R2060-20250528",
+            "index": 3,
+            "metadata_id": "CL2022R2060EN0010010.0001.xml > 2022/2060 > 32022R2060 > 276 > Article 3 > 003",
+            "source": "CL2022R2060EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 1215,
+            "text_preview": "# Article 3 : Representativeness of verifiable prices for risk factors\r\n\n1. A verifiable price shall be considered representative of a risk factor as of its observation date where all of the following conditions are met:\n\n\t(a) there is a close relationship between the risk factor and the verifiable price;\n\t(b) the institution has specified a conceptually sound methodology to extract the value of the risk factor from the value of the verifiable price.\nFor the purposes of point (b), any input data",
+            "text_sha256": "3f297720f377567023453a7acbc539885d21b08b8bdfd03a6730a782f6ba6c1f"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 4 : Criteria for the assessment of the modellability of risk factors that belong to a curve, a surface or a cube",
+            "Article_number": "004",
+            "base_celex": "32022R2060",
+            "celex": "32022R2060",
+            "content_type": "article",
+            "folder": "02022R2060-20250528",
+            "index": 4,
+            "metadata_id": "CL2022R2060EN0010010.0001.xml > 2022/2060 > 32022R2060 > 276 > Article 4 > 004",
+            "source": "CL2022R2060EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 2806,
+            "text_preview": "# Article 4 : Criteria for the assessment of the modellability of risk factors that belong to a curve, a surface or a cube\r\n\n1. Risk factors for the positions referred to in Article 325be(1) of Regulation (EU) No 575/2013 that belong to a curve, surface or cube shall be assessed as modellable by applying the following steps in the following order:\n\n\t(a) for each curve, surface or cube, the institution determines the relevant buckets of risk factors in accordance with Article 5 of this Regulation",
+            "text_sha256": "6b5dde72003c54e47308e0235fe801320c3aeb8d82cbf4c805c6225d42cbf886"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 5 : Bucketing approaches for risk factors belonging to curves, surfaces or cubes",
+            "Article_number": "005",
+            "base_celex": "32022R2060",
+            "celex": "32022R2060",
+            "content_type": "article",
+            "folder": "02022R2060-20250528",
+            "index": 5,
+            "metadata_id": "CL2022R2060EN0010010.0001.xml > 2022/2060 > 32022R2060 > 276 > Article 5 > 005",
+            "source": "CL2022R2060EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 6046,
+            "text_preview": "# Article 5 : Bucketing approaches for risk factors belonging to curves, surfaces or cubes\r\n\n1. For each curve, surface or cube to which a risk factor belongs, institutions shall determine the buckets of that curve, surface or cube using either the standard pre-defined buckets referred to in paragraph 2, or buckets defined by the institutions themselves provided that those institutions meet the requirements of paragraph 3.\n\n\n2. For the purposes of paragraph 1, the standard pre-defined buckets sh",
+            "text_sha256": "744e5ca05ee775afa93ec2eeeb1b07287ece5757b36dbccd664c04f4abab76b2"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 6 : Criteria for the assessment of the modellability of risk factors representing function parameters of a parametric curve, a surface or a cube",
+            "Article_number": "006",
+            "base_celex": "32022R2060",
+            "celex": "32022R2060",
+            "content_type": "article",
+            "folder": "02022R2060-20250528",
+            "index": 6,
+            "metadata_id": "CL2022R2060EN0010010.0001.xml > 2022/2060 > 32022R2060 > 276 > Article 6 > 006",
+            "source": "CL2022R2060EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 1539,
+            "text_preview": "# Article 6 : Criteria for the assessment of the modellability of risk factors representing function parameters of a parametric curve, a surface or a cube\r\n\n1. Institutions that use one or more parametric functions to represent a curve, a surface or a cube and incorporate the function parameters as risk factors in their internal risk-measurement models shall assess the modellability of those function parameters by applying for each parametric function the following steps in the following order:\n",
+            "text_sha256": "70d98800018c9ce843f707e29f9fa3457421d2c254ae8f59912d009cb2d22132"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 7 : Documentation",
+            "Article_number": "007",
+            "base_celex": "32022R2060",
+            "celex": "32022R2060",
+            "content_type": "article",
+            "folder": "02022R2060-20250528",
+            "index": 7,
+            "metadata_id": "CL2022R2060EN0010010.0001.xml > 2022/2060 > 32022R2060 > 276 > Article 7 > 007",
+            "source": "CL2022R2060EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 2139,
+            "text_preview": "# Article 7 : Documentation\r\n\n1. Institutions shall document in their internal policies all of the following:\n\n\t(a) the set and description of the risk factors in their internal risk-measurement model subject to the modellability assessment;\n\t(b) the sources of verifiable price information used to assess the modellability of risk factors;\n\t(c) the criteria for a price to be considered verifiable in accordance with Article 2, including an outline of how the institution assesses whether the volume",
+            "text_sha256": "35bccc6293e2f11670ad17656177bf5f572b237fd58a76fb58eb8c4c2f9967eb"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 8 : Entry into force",
+            "Article_number": "008",
+            "base_celex": "32022R2060",
+            "celex": "32022R2060",
+            "content_type": "article",
+            "folder": "02022R2060-20250528",
+            "index": 8,
+            "metadata_id": "CL2022R2060EN0010010.0001.xml > 2022/2060 > 32022R2060 > 276 > Article 8 > 008",
+            "source": "CL2022R2060EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 174,
+            "text_preview": "# Article 8 : Entry into force\r\nThis Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.\n\n",
+            "text_sha256": "d16a7fda1b7e381c2dfa8c8239996819dffa1ed44deee4e496eedb6777b58d3b"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Preamble / Recitals",
+            "Article_number": "PREAMBLE:CL2022R2060EN0010010.0001.xml",
+            "base_celex": "32022R2060",
+            "celex": "32022R2060",
+            "content_type": "preamble",
+            "folder": "02022R2060-20250528",
+            "index": 0,
+            "metadata_id": "CL2022R2060EN0010010.0001.xml > 2022/2060 > 32022R2060 > 276 > preamble > Preamble / Recitals > PREAMBLE:CL2022R2060EN0010010.0001.xml",
+            "source": "CL2022R2060EN0010010.0001.xml",
+            "text_empty": true,
+            "text_length": 0,
+            "text_preview": "",
+            "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ]
+      ],
+      "only_old_article_identities": [],
+      "only_old_article_identity_count": 0,
+      "only_old_metadata_id_count": 9,
+      "only_old_metadata_ids": [
+        [
+          {
+            "Article_Title": "Article 1 : Criteria for the assessment of the modellability of risk factors that do not belong to a curve, a surface or a cube",
+            "Article_number": "001",
+            "base_celex": "32022R2060",
+            "celex": "32022R2060",
+            "content_type": "article",
+            "folder": "32022R2060",
+            "index": 1,
+            "metadata_id": "L_2022276EN.01006001.xml > 2022/2060 > 32022R2060 > 276 > Article 1 > 001",
+            "source": "L_2022276EN.01006001.xml",
+            "text_empty": false,
+            "text_length": 2077,
+            "text_preview": "# Article 1 : Criteria for the assessment of the modellability of risk factors that do not belong to a curve, a surface or a cube\r\n\n1. Risk factors of the positions referred to in Article 325be(1) of Regulation (EU) No 575/2013 that do not belong to a curve, a surface or a cube shall be assessed as modellable where either of the following criteria is met:\n\n\t(a) over an observation period of 12 months ending at the previous reporting reference date referred to in Article 2(1), point (b), of Commi",
+            "text_sha256": "dc7bd2fbef77e009ab60fcd6cd2bf882f92cbc549b387175720e7a60d06951ed"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 2 : Verifiable prices",
+            "Article_number": "002",
+            "base_celex": "32022R2060",
+            "celex": "32022R2060",
+            "content_type": "article",
+            "folder": "32022R2060",
+            "index": 2,
+            "metadata_id": "L_2022276EN.01006001.xml > 2022/2060 > 32022R2060 > 276 > Article 2 > 002",
+            "source": "L_2022276EN.01006001.xml",
+            "text_empty": false,
+            "text_length": 5248,
+            "text_preview": "# Article 2 : Verifiable prices\r\n\n1. A price shall be considered verifiable where any of the following conditions are met:\n\n\t(a) the price is obtained from a transaction to which the institution was one of the parties and which was entered into at arm’s length;\n\t(b) the price is obtained from a transaction which was entered into by third parties at arm’s length and that meets all the conditions set out in paragraph 5;\n\t(c) the price is obtained from actual bona fide competitive bid and offer quo",
+            "text_sha256": "4420198cd8732a6961096c174720e77dd3550b51814fe1456c0c3029388bbaad"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 3 : Representativeness of verifiable prices for risk factors",
+            "Article_number": "003",
+            "base_celex": "32022R2060",
+            "celex": "32022R2060",
+            "content_type": "article",
+            "folder": "32022R2060",
+            "index": 3,
+            "metadata_id": "L_2022276EN.01006001.xml > 2022/2060 > 32022R2060 > 276 > Article 3 > 003",
+            "source": "L_2022276EN.01006001.xml",
+            "text_empty": false,
+            "text_length": 1215,
+            "text_preview": "# Article 3 : Representativeness of verifiable prices for risk factors\r\n\n1. A verifiable price shall be considered representative of a risk factor as of its observation date where all of the following conditions are met:\n\n\t(a) there is a close relationship between the risk factor and the verifiable price;\n\t(b) the institution has specified a conceptually sound methodology to extract the value of the risk factor from the value of the verifiable price.\nFor the purposes of point (b), any input data",
+            "text_sha256": "3f297720f377567023453a7acbc539885d21b08b8bdfd03a6730a782f6ba6c1f"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 4 : Criteria for the assessment of the modellability of risk factors that belong to a curve, a surface or a cube",
+            "Article_number": "004",
+            "base_celex": "32022R2060",
+            "celex": "32022R2060",
+            "content_type": "article",
+            "folder": "32022R2060",
+            "index": 4,
+            "metadata_id": "L_2022276EN.01006001.xml > 2022/2060 > 32022R2060 > 276 > Article 4 > 004",
+            "source": "L_2022276EN.01006001.xml",
+            "text_empty": false,
+            "text_length": 2806,
+            "text_preview": "# Article 4 : Criteria for the assessment of the modellability of risk factors that belong to a curve, a surface or a cube\r\n\n1. Risk factors for the positions referred to in Article 325be(1) of Regulation (EU) No 575/2013 that belong to a curve, surface or cube shall be assessed as modellable by applying the following steps in the following order:\n\n\t(a) for each curve, surface or cube, the institution determines the relevant buckets of risk factors in accordance with Article 5 of this Regulation",
+            "text_sha256": "6b5dde72003c54e47308e0235fe801320c3aeb8d82cbf4c805c6225d42cbf886"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 5 : Bucketing approaches for risk factors belonging to curves, surfaces or cubes",
+            "Article_number": "005",
+            "base_celex": "32022R2060",
+            "celex": "32022R2060",
+            "content_type": "article",
+            "folder": "32022R2060",
+            "index": 5,
+            "metadata_id": "L_2022276EN.01006001.xml > 2022/2060 > 32022R2060 > 276 > Article 5 > 005",
+            "source": "L_2022276EN.01006001.xml",
+            "text_empty": false,
+            "text_length": 6046,
+            "text_preview": "# Article 5 : Bucketing approaches for risk factors belonging to curves, surfaces or cubes\r\n\n1. For each curve, surface or cube to which a risk factor belongs, institutions shall determine the buckets of that curve, surface or cube using either the standard pre-defined buckets referred to in paragraph 2, or buckets defined by the institutions themselves provided that those institutions meet the requirements of paragraph 3.\n\n\n2. For the purposes of paragraph 1, the standard pre-defined buckets sh",
+            "text_sha256": "744e5ca05ee775afa93ec2eeeb1b07287ece5757b36dbccd664c04f4abab76b2"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 6 : Criteria for the assessment of the modellability of risk factors representing function parameters of a parametric curve, a surface or a cube",
+            "Article_number": "006",
+            "base_celex": "32022R2060",
+            "celex": "32022R2060",
+            "content_type": "article",
+            "folder": "32022R2060",
+            "index": 6,
+            "metadata_id": "L_2022276EN.01006001.xml > 2022/2060 > 32022R2060 > 276 > Article 6 > 006",
+            "source": "L_2022276EN.01006001.xml",
+            "text_empty": false,
+            "text_length": 1539,
+            "text_preview": "# Article 6 : Criteria for the assessment of the modellability of risk factors representing function parameters of a parametric curve, a surface or a cube\r\n\n1. Institutions that use one or more parametric functions to represent a curve, a surface or a cube and incorporate the function parameters as risk factors in their internal risk-measurement models shall assess the modellability of those function parameters by applying for each parametric function the following steps in the following order:\n",
+            "text_sha256": "70d98800018c9ce843f707e29f9fa3457421d2c254ae8f59912d009cb2d22132"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 7 : Documentation",
+            "Article_number": "007",
+            "base_celex": "32022R2060",
+            "celex": "32022R2060",
+            "content_type": "article",
+            "folder": "32022R2060",
+            "index": 7,
+            "metadata_id": "L_2022276EN.01006001.xml > 2022/2060 > 32022R2060 > 276 > Article 7 > 007",
+            "source": "L_2022276EN.01006001.xml",
+            "text_empty": false,
+            "text_length": 1731,
+            "text_preview": "# Article 7 : Documentation\r\n\n1. Institutions shall document in their internal policies all of the following:\n\n\t(a) the set and description of the risk factors in their internal risk-measurement model subject to the modellability assessment;\n\t(b) the sources of verifiable price information used to assess the modellability of risk factors;\n\t(c) the criteria for a price to be considered verifiable in accordance with Article 2, including an outline of how the institution assesses whether the volume",
+            "text_sha256": "01da4bc89744c8a68480be87619f6f447b2a98037c1ddf5e6f63165818ab94a8"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 8 : Entry into force",
+            "Article_number": "008",
+            "base_celex": "32022R2060",
+            "celex": "32022R2060",
+            "content_type": "article",
+            "folder": "32022R2060",
+            "index": 8,
+            "metadata_id": "L_2022276EN.01006001.xml > 2022/2060 > 32022R2060 > 276 > Article 8 > 008",
+            "source": "L_2022276EN.01006001.xml",
+            "text_empty": false,
+            "text_length": 174,
+            "text_preview": "# Article 8 : Entry into force\r\nThis Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.\n\n",
+            "text_sha256": "d16a7fda1b7e381c2dfa8c8239996819dffa1ed44deee4e496eedb6777b58d3b"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Preamble / Recitals",
+            "Article_number": "PREAMBLE:L_2022276EN.01006001.xml",
+            "base_celex": "32022R2060",
+            "celex": "32022R2060",
+            "content_type": "preamble",
+            "folder": "32022R2060",
+            "index": 0,
+            "metadata_id": "L_2022276EN.01006001.xml > 2022/2060 > 32022R2060 > 276 > preamble > Preamble / Recitals > PREAMBLE:L_2022276EN.01006001.xml",
+            "source": "L_2022276EN.01006001.xml",
+            "text_empty": false,
+            "text_length": 6070,
+            "text_preview": "THE EUROPEAN COMMISSION,\nHaving regard to the Treaty on the Functioning of the European Union,\nHaving regard to Regulation (EU) No 575/2013 of the European Parliament and of the Council of\n26 June 2013\non prudential requirements for credit institutions and amending Regulation (EU) No 648/2012\nOJ L 176 27.6.2013, p. 1\n.\n, and in particular Article 325be(3) thereof,\nWhereas:\n(1)\nThe assessment of the modellability of risk factors referred to in Article 325be(1) of Regulation (EU) No 575/2013 shoul",
+            "text_sha256": "9d73472c629507f26837c412e1feeb13a5a6e1724d880990ca8d1544a7f69c2a"
+          }
+        ]
+      ],
+      "preamble_delta": 0,
+      "preamble_transition": {
+        "new_empty": true,
+        "new_length": 0,
+        "new_preview": "",
+        "new_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "old_empty": false,
+        "old_length": 6070,
+        "old_preview": "THE EUROPEAN COMMISSION,\nHaving regard to the Treaty on the Functioning of the European Union,\nHaving regard to Regulation (EU) No 575/2013 of the European Parliament and of the Council of\n26 June 2013\non prudential requirements for credit institutions and amending Regulation (EU) No 648/2012\nOJ L 176 27.6.2013, p. 1\n.\n, and in particular Article 325be(3) thereof,\nWhereas:\n(1)\nThe assessment of the modellability of risk factors referred to in Article 325be(1) of Regulation (EU) No 575/2013 shoul",
+        "old_sha256": "9d73472c629507f26837c412e1feeb13a5a6e1724d880990ca8d1544a7f69c2a"
+      },
+      "selected_identity_changed": true
+    },
+    "32023R0206": {
+      "annex_delta": 0,
+      "article_delta": 0,
+      "base_celex": "32023R0206",
+      "common_metadata_id_text_change_count": 0,
+      "common_metadata_id_text_changes": [],
+      "empty_preamble_delta": 1,
+      "json_byte_identical": false,
+      "new_empty": {
+        "preamble": 1
+      },
+      "new_folder": "02023R0206-20260727",
+      "new_json_sha256": "55adee1059ffc7d5d18ce7b2edeadfd2cfd84df4982a69781ff9a6840d36bd01",
+      "new_object_count": 6,
+      "new_types": {
+        "article": 5,
+        "preamble": 1
+      },
+      "object_delta": 0,
+      "old_empty": {},
+      "old_folder": "32023R0206",
+      "old_json_sha256": "95929664dd556cce7525c8643a1c9b6ec1df8458b32d7234eea31f72ba5d8335",
+      "old_object_count": 6,
+      "old_types": {
+        "article": 5,
+        "preamble": 1
+      },
+      "only_new_article_identities": [
+        {
+          "key": [
+            "article",
+            "002",
+            "Article 2 : Conditions to be taken into account for the assessment of the appropriateness of the LGD input floor values for retail exposures secured by immovable property"
+          ],
+          "rows": [
+            {
+              "Article_Title": "Article 2 : Conditions to be taken into account for the assessment of the appropriateness of the LGD input floor values for retail exposures secured by immovable property",
+              "Article_number": "002",
+              "base_celex": "32023R0206",
+              "celex": "32023R0206",
+              "content_type": "article",
+              "folder": "02023R0206-20260727",
+              "index": 2,
+              "metadata_id": "CL2023R0206EN0010010.0001.xml > 2023/206 > 32023R0206 > 029 > Article 2 > 002",
+              "source": "CL2023R0206EN0010010.0001.xml",
+              "text_empty": false,
+              "text_length": 2919,
+              "text_preview": "# Article 2 : Conditions to be taken into account for the assessment of the appropriateness of the LGD input floor values for retail exposures secured by immovable property\r\n\n1. When assessing the appropriateness of the LGD input floor values in accordance with Article 164(6) of Regulation (EU) No 575/2013, the authorities designated in accordance with paragraph 5 of that Article shall, when performing the systemic risk assessment on the basis of macroeconomic imbalances affecting LGD estimates ",
+              "text_sha256": "55c526b4bb519e18c8a773a61c523f657462754fb8e25f208c4e7563adfd9add"
+            }
+          ]
+        }
+      ],
+      "only_new_article_identity_count": 1,
+      "only_new_metadata_id_count": 6,
+      "only_new_metadata_ids": [
+        [
+          {
+            "Article_Title": "Article 1 : Types of factors to be considered for the assessment of the appropriateness of risk weights for exposures secured by immovable property",
+            "Article_number": "001",
+            "base_celex": "32023R0206",
+            "celex": "32023R0206",
+            "content_type": "article",
+            "folder": "02023R0206-20260727",
+            "index": 1,
+            "metadata_id": "CL2023R0206EN0010010.0001.xml > 2023/206 > 32023R0206 > 029 > Article 1 > 001",
+            "source": "CL2023R0206EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 5894,
+            "text_preview": "# Article 1 : Types of factors to be considered for the assessment of the appropriateness of risk weights for exposures secured by immovable property\r\n\n1. When assessing the appropriateness of the risk weights referred to in Article 124(9), first subparagraph, of Regulation (EU) No 575/2013, the authorities designated in accordance with Article 124(8) of that Regulation shall determine all of the following:\n\n\t(a) the loss experience as the ratio of the following:\n\t\t(i) in the case of exposures s",
+            "text_sha256": "c130282b2cec10b1117aaa9e0cf234ac577a9399ec9d1aa28f6c17728c7250e2"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 2 : Conditions to be taken into account for the assessment of the appropriateness of the LGD input floor values for retail exposures secured by immovable property",
+            "Article_number": "002",
+            "base_celex": "32023R0206",
+            "celex": "32023R0206",
+            "content_type": "article",
+            "folder": "02023R0206-20260727",
+            "index": 2,
+            "metadata_id": "CL2023R0206EN0010010.0001.xml > 2023/206 > 32023R0206 > 029 > Article 2 > 002",
+            "source": "CL2023R0206EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 2919,
+            "text_preview": "# Article 2 : Conditions to be taken into account for the assessment of the appropriateness of the LGD input floor values for retail exposures secured by immovable property\r\n\n1. When assessing the appropriateness of the LGD input floor values in accordance with Article 164(6) of Regulation (EU) No 575/2013, the authorities designated in accordance with paragraph 5 of that Article shall, when performing the systemic risk assessment on the basis of macroeconomic imbalances affecting LGD estimates ",
+            "text_sha256": "55c526b4bb519e18c8a773a61c523f657462754fb8e25f208c4e7563adfd9add"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 3 : Assessments for property segments or specific parts of the territory of a Member State",
+            "Article_number": "003",
+            "base_celex": "32023R0206",
+            "celex": "32023R0206",
+            "content_type": "article",
+            "folder": "02023R0206-20260727",
+            "index": 3,
+            "metadata_id": "CL2023R0206EN0010010.0001.xml > 2023/206 > 32023R0206 > 029 > Article 3 > 003",
+            "source": "CL2023R0206EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 444,
+            "text_preview": "# Article 3 : Assessments for property segments or specific parts of the territory of a Member State\r\nAn authority designated in accordance with Article 124(8) or Article 164(5) of Regulation (EU) No 575/2013 may consider the factors set out in Article 1 of this Regulation, or take into account the conditions set out in Article 2 of this Regulation, for one or more property segments or one or more parts of the territory of a Member State.\n\n",
+            "text_sha256": "2e4e43012500fed5a16707718f83a278ccc4d719a49ed76d35fa4ccfff698836"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 4 : Use of other sources of data",
+            "Article_number": "004",
+            "base_celex": "32023R0206",
+            "celex": "32023R0206",
+            "content_type": "article",
+            "folder": "02023R0206-20260727",
+            "index": 4,
+            "metadata_id": "CL2023R0206EN0010010.0001.xml > 2023/206 > 32023R0206 > 029 > Article 4 > 004",
+            "source": "CL2023R0206EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 735,
+            "text_preview": "# Article 4 : Use of other sources of data\r\nAuthorities designated in accordance with Article 124(8) or Article 164(5) of Regulation (EU) No 575/2013 that determine the loss experience in accordance with Article 1(1), point (a), of this Regulation, or that assess the appropriateness of the LGD input floor values in accordance with Article 2 of this Regulation for a property segment or a part of the territory of a Member State, may use other sources of data, including national ad hoc reporting an",
+            "text_sha256": "f48895411701ad1506a0221e80f1b2ff25901e14c1c78f129b2ad9f878e26203"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 5 : Entry into force",
+            "Article_number": "005",
+            "base_celex": "32023R0206",
+            "celex": "32023R0206",
+            "content_type": "article",
+            "folder": "02023R0206-20260727",
+            "index": 5,
+            "metadata_id": "CL2023R0206EN0010010.0001.xml > 2023/206 > 32023R0206 > 029 > Article 5 > 005",
+            "source": "CL2023R0206EN0010010.0001.xml",
+            "text_empty": false,
+            "text_length": 174,
+            "text_preview": "# Article 5 : Entry into force\r\nThis Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.\n\n",
+            "text_sha256": "6c2478d9aed36ff247225e524d7828802f237d0aa90bd00a3f54203cd8e67ddd"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Preamble / Recitals",
+            "Article_number": "PREAMBLE:CL2023R0206EN0010010.0001.xml",
+            "base_celex": "32023R0206",
+            "celex": "32023R0206",
+            "content_type": "preamble",
+            "folder": "02023R0206-20260727",
+            "index": 0,
+            "metadata_id": "CL2023R0206EN0010010.0001.xml > 2023/206 > 32023R0206 > 029 > preamble > Preamble / Recitals > PREAMBLE:CL2023R0206EN0010010.0001.xml",
+            "source": "CL2023R0206EN0010010.0001.xml",
+            "text_empty": true,
+            "text_length": 0,
+            "text_preview": "",
+            "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ]
+      ],
+      "only_old_article_identities": [
+        {
+          "key": [
+            "article",
+            "002",
+            "Article 2 : Conditions to be taken into account for the assessment of the appropriateness of the minimum LGD values for exposures secured by immovable property"
+          ],
+          "rows": [
+            {
+              "Article_Title": "Article 2 : Conditions to be taken into account for the assessment of the appropriateness of the minimum LGD values for exposures secured by immovable property",
+              "Article_number": "002",
+              "base_celex": "32023R0206",
+              "celex": "32023R0206",
+              "content_type": "article",
+              "folder": "32023R0206",
+              "index": 2,
+              "metadata_id": "L_2023029EN.01000101.xml > 2023/206 > 32023R0206 > 029 > Article 2 > 002",
+              "source": "L_2023029EN.01000101.xml",
+              "text_empty": false,
+              "text_length": 2896,
+              "text_preview": "# Article 2 : Conditions to be taken into account for the assessment of the appropriateness of the minimum LGD values for exposures secured by immovable property\r\n\n1. When assessing the appropriateness of the minimum LGD values in accordance with Article 164(6) of Regulation (EU) No 575/2013, the authorities designated in accordance with paragraph 5 of that Article shall, when performing the systemic risk assessment on the basis of macroeconomic imbalances affecting LGD estimates beyond the econ",
+              "text_sha256": "22a04a02ba377b5c19346ff6c2ca2fdd0cb2c78c19c937f6b96b90db25cdce76"
+            }
+          ]
+        }
+      ],
+      "only_old_article_identity_count": 1,
+      "only_old_metadata_id_count": 6,
+      "only_old_metadata_ids": [
+        [
+          {
+            "Article_Title": "Article 1 : Types of factors to be considered for the assessment of the appropriateness of risk weights for exposures secured by immovable property",
+            "Article_number": "001",
+            "base_celex": "32023R0206",
+            "celex": "32023R0206",
+            "content_type": "article",
+            "folder": "32023R0206",
+            "index": 1,
+            "metadata_id": "L_2023029EN.01000101.xml > 2023/206 > 32023R0206 > 029 > Article 1 > 001",
+            "source": "L_2023029EN.01000101.xml",
+            "text_empty": false,
+            "text_length": 5834,
+            "text_preview": "# Article 1 : Types of factors to be considered for the assessment of the appropriateness of risk weights for exposures secured by immovable property\r\n\n1. When assessing the appropriateness of the risk weights referred to in Article 124(2), first subparagraph, of Regulation (EU) No 575/2013, the authorities designated in accordance with Article 124(1a) of that Regulation shall determine all of the following:\n\n\t(a) the loss experience as the ratio of the following:\n\t\t(i) in the case of exposures ",
+            "text_sha256": "fc3c51743a2daa00bbbb3993a028a292bdc15b593007b7c5b49d6815e6d1a841"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 2 : Conditions to be taken into account for the assessment of the appropriateness of the minimum LGD values for exposures secured by immovable property",
+            "Article_number": "002",
+            "base_celex": "32023R0206",
+            "celex": "32023R0206",
+            "content_type": "article",
+            "folder": "32023R0206",
+            "index": 2,
+            "metadata_id": "L_2023029EN.01000101.xml > 2023/206 > 32023R0206 > 029 > Article 2 > 002",
+            "source": "L_2023029EN.01000101.xml",
+            "text_empty": false,
+            "text_length": 2896,
+            "text_preview": "# Article 2 : Conditions to be taken into account for the assessment of the appropriateness of the minimum LGD values for exposures secured by immovable property\r\n\n1. When assessing the appropriateness of the minimum LGD values in accordance with Article 164(6) of Regulation (EU) No 575/2013, the authorities designated in accordance with paragraph 5 of that Article shall, when performing the systemic risk assessment on the basis of macroeconomic imbalances affecting LGD estimates beyond the econ",
+            "text_sha256": "22a04a02ba377b5c19346ff6c2ca2fdd0cb2c78c19c937f6b96b90db25cdce76"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 3 : Assessments for property segments or specific parts of the territory of a Member State",
+            "Article_number": "003",
+            "base_celex": "32023R0206",
+            "celex": "32023R0206",
+            "content_type": "article",
+            "folder": "32023R0206",
+            "index": 3,
+            "metadata_id": "L_2023029EN.01000101.xml > 2023/206 > 32023R0206 > 029 > Article 3 > 003",
+            "source": "L_2023029EN.01000101.xml",
+            "text_empty": false,
+            "text_length": 445,
+            "text_preview": "# Article 3 : Assessments for property segments or specific parts of the territory of a Member State\r\nAn authority designated in accordance with Article 124(1a) or Article 164(5) of Regulation (EU) No 575/2013 may consider the factors set out in Article 1 of this Regulation, or take into account the conditions set out in Article 2 of this Regulation, for one or more property segments or one or more parts of the territory of a Member State.\n\n",
+            "text_sha256": "3f14b07667a72b91aa53c872f6bc8fa561042332fcdebd71811104a81836b1cf"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 4 : Use of other sources of data",
+            "Article_number": "004",
+            "base_celex": "32023R0206",
+            "celex": "32023R0206",
+            "content_type": "article",
+            "folder": "32023R0206",
+            "index": 4,
+            "metadata_id": "L_2023029EN.01000101.xml > 2023/206 > 32023R0206 > 029 > Article 4 > 004",
+            "source": "L_2023029EN.01000101.xml",
+            "text_empty": false,
+            "text_length": 733,
+            "text_preview": "# Article 4 : Use of other sources of data\r\nAuthorities designated in accordance with Article 124(1a) or Article 164(5), of Regulation (EU) No 575/2013 that determine the loss experience in accordance with Article 1(1), point (a), of this Regulation, or that assess the appropriateness of the minimum LGD values in accordance with Article 2 of this Regulation for a property segment or a part of the territory of a Member State, may use other sources of data, including national ad-hoc reporting and ",
+            "text_sha256": "30f06b46bfe8ef264961e14371edd6c08e9ddee18b41c4ad797038a67cc129fa"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Article 5 : Entry into force",
+            "Article_number": "005",
+            "base_celex": "32023R0206",
+            "celex": "32023R0206",
+            "content_type": "article",
+            "folder": "32023R0206",
+            "index": 5,
+            "metadata_id": "L_2023029EN.01000101.xml > 2023/206 > 32023R0206 > 029 > Article 5 > 005",
+            "source": "L_2023029EN.01000101.xml",
+            "text_empty": false,
+            "text_length": 174,
+            "text_preview": "# Article 5 : Entry into force\r\nThis Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.\n\n",
+            "text_sha256": "6c2478d9aed36ff247225e524d7828802f237d0aa90bd00a3f54203cd8e67ddd"
+          }
+        ],
+        [
+          {
+            "Article_Title": "Preamble / Recitals",
+            "Article_number": "PREAMBLE:L_2023029EN.01000101.xml",
+            "base_celex": "32023R0206",
+            "celex": "32023R0206",
+            "content_type": "preamble",
+            "folder": "32023R0206",
+            "index": 0,
+            "metadata_id": "L_2023029EN.01000101.xml > 2023/206 > 32023R0206 > 029 > preamble > Preamble / Recitals > PREAMBLE:L_2023029EN.01000101.xml",
+            "source": "L_2023029EN.01000101.xml",
+            "text_empty": false,
+            "text_length": 5477,
+            "text_preview": "THE EUROPEAN COMMISSION,\nHaving regard to the Treaty on the Functioning of the European Union,\nHaving regard to Regulation (EU) No 575/2013 of the European Parliament and of the Council of\n26 June 2013\non prudential requirements for credit institutions and amending Regulation (EU) No 648/2012\nOJ L 176, 27.6.2013, p. 1\n.\n, and in particular Article 124(4), third subparagraph, and Article 164(8), third subparagraph thereof,\nWhereas:\n(1)\nArticle 124(2) of Regulation (EU) No 575/2013, on the one han",
+            "text_sha256": "97551832b910dc1cc633bb817fae62827983731d6d856f4a61220bb5c2e73187"
+          }
+        ]
+      ],
+      "preamble_delta": 0,
+      "preamble_transition": {
+        "new_empty": true,
+        "new_length": 0,
+        "new_preview": "",
+        "new_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "old_empty": false,
+        "old_length": 5477,
+        "old_preview": "THE EUROPEAN COMMISSION,\nHaving regard to the Treaty on the Functioning of the European Union,\nHaving regard to Regulation (EU) No 575/2013 of the European Parliament and of the Council of\n26 June 2013\non prudential requirements for credit institutions and amending Regulation (EU) No 648/2012\nOJ L 176, 27.6.2013, p. 1\n.\n, and in particular Article 124(4), third subparagraph, and Article 164(8), third subparagraph thereof,\nWhereas:\n(1)\nArticle 124(2) of Regulation (EU) No 575/2013, on the one han",
+        "old_sha256": "97551832b910dc1cc633bb817fae62827983731d6d856f4a61220bb5c2e73187"
+      },
+      "selected_identity_changed": true
+    }
+  },
+  "diagnostic_green": true,
+  "empty_preamble_delta_documents": [
+    {
+      "annex_delta": 0,
+      "article_delta": 0,
+      "base_celex": "32016R0100",
+      "common_metadata_id_text_change_count": 0,
+      "empty_preamble_delta": 1,
+      "json_byte_identical": false,
+      "new_folder": "02016R0100-20251211",
+      "new_object_count": 15,
+      "object_delta": 0,
+      "old_folder": "32016R0100",
+      "old_object_count": 15,
+      "only_new_article_identity_count": 0,
+      "only_new_metadata_id_count": 15,
+      "only_old_article_identity_count": 0,
+      "only_old_metadata_id_count": 15,
+      "preamble_delta": 0,
+      "selected_identity_changed": true
+    },
+    {
+      "annex_delta": 0,
+      "article_delta": 0,
+      "base_celex": "32021R0931",
+      "common_metadata_id_text_change_count": 0,
+      "empty_preamble_delta": 1,
+      "json_byte_identical": false,
+      "new_folder": "02021R0931-20250525",
+      "new_object_count": 8,
+      "object_delta": 0,
+      "old_folder": "32021R0931",
+      "old_object_count": 8,
+      "only_new_article_identity_count": 0,
+      "only_new_metadata_id_count": 8,
+      "only_old_article_identity_count": 0,
+      "only_old_metadata_id_count": 8,
+      "preamble_delta": 0,
+      "selected_identity_changed": true
+    },
+    {
+      "annex_delta": 0,
+      "article_delta": -1,
+      "base_celex": "32022R2059",
+      "common_metadata_id_text_change_count": 0,
+      "empty_preamble_delta": 1,
+      "json_byte_identical": false,
+      "new_folder": "02022R2059-20250528",
+      "new_object_count": 17,
+      "object_delta": -1,
+      "old_folder": "32022R2059",
+      "old_object_count": 18,
+      "only_new_article_identity_count": 1,
+      "only_new_metadata_id_count": 17,
+      "only_old_article_identity_count": 2,
+      "only_old_metadata_id_count": 18,
+      "preamble_delta": 0,
+      "selected_identity_changed": true
+    },
+    {
+      "annex_delta": 0,
+      "article_delta": 0,
+      "base_celex": "32022R2060",
+      "common_metadata_id_text_change_count": 0,
+      "empty_preamble_delta": 1,
+      "json_byte_identical": false,
+      "new_folder": "02022R2060-20250528",
+      "new_object_count": 9,
+      "object_delta": 0,
+      "old_folder": "32022R2060",
+      "old_object_count": 9,
+      "only_new_article_identity_count": 0,
+      "only_new_metadata_id_count": 9,
+      "only_old_article_identity_count": 0,
+      "only_old_metadata_id_count": 9,
+      "preamble_delta": 0,
+      "selected_identity_changed": true
+    },
+    {
+      "annex_delta": 0,
+      "article_delta": 0,
+      "base_celex": "32023R0206",
+      "common_metadata_id_text_change_count": 0,
+      "empty_preamble_delta": 1,
+      "json_byte_identical": false,
+      "new_folder": "02023R0206-20260727",
+      "new_object_count": 6,
+      "object_delta": 0,
+      "old_folder": "32023R0206",
+      "old_object_count": 6,
+      "only_new_article_identity_count": 1,
+      "only_new_metadata_id_count": 6,
+      "only_old_article_identity_count": 1,
+      "only_old_metadata_id_count": 6,
+      "preamble_delta": 0,
+      "selected_identity_changed": true
+    }
+  ],
+  "frozen": {
+    "historical_b3c_sums_sha256": "82bdb1d97006036d5b67a53c9e63cce8274eaf3faf7f6e7b459a00bb892aca02",
+    "s3a_evidence_sha256": "2918683860a748e40c7fa8f754fdeb81be5f9c5eeb6f2a16ed1f30188fe8dc47",
+    "s3a_json_sums_sha256": "ad96c04a3e3e239e46c1a4933f962dc634b5ff7e8ab75759c9c1368ebc97c03c",
+    "xml_parser_sha256": "b518da829419b4588ff24e96efe993e9f3473a965654062163c46847beb1ca6f"
+  },
+  "identity_changed_documents": [
+    {
+      "annex_delta": 0,
+      "article_delta": 0,
+      "base_celex": "32016R0100",
+      "common_metadata_id_text_change_count": 0,
+      "empty_preamble_delta": 1,
+      "json_byte_identical": false,
+      "new_folder": "02016R0100-20251211",
+      "new_object_count": 15,
+      "object_delta": 0,
+      "old_folder": "32016R0100",
+      "old_object_count": 15,
+      "only_new_article_identity_count": 0,
+      "only_new_metadata_id_count": 15,
+      "only_old_article_identity_count": 0,
+      "only_old_metadata_id_count": 15,
+      "preamble_delta": 0,
+      "selected_identity_changed": true
+    },
+    {
+      "annex_delta": 0,
+      "article_delta": 0,
+      "base_celex": "32017R0391",
+      "common_metadata_id_text_change_count": 0,
+      "empty_preamble_delta": 0,
+      "json_byte_identical": false,
+      "new_folder": "02017R0391-20180517",
+      "new_object_count": 4,
+      "object_delta": 0,
+      "old_folder": "32017R0391",
+      "old_object_count": 4,
+      "only_new_article_identity_count": 0,
+      "only_new_metadata_id_count": 4,
+      "only_old_article_identity_count": 0,
+      "only_old_metadata_id_count": 4,
+      "preamble_delta": 0,
+      "selected_identity_changed": true
+    },
+    {
+      "annex_delta": 0,
+      "article_delta": 0,
+      "base_celex": "32021R0931",
+      "common_metadata_id_text_change_count": 0,
+      "empty_preamble_delta": 1,
+      "json_byte_identical": false,
+      "new_folder": "02021R0931-20250525",
+      "new_object_count": 8,
+      "object_delta": 0,
+      "old_folder": "32021R0931",
+      "old_object_count": 8,
+      "only_new_article_identity_count": 0,
+      "only_new_metadata_id_count": 8,
+      "only_old_article_identity_count": 0,
+      "only_old_metadata_id_count": 8,
+      "preamble_delta": 0,
+      "selected_identity_changed": true
+    },
+    {
+      "annex_delta": 0,
+      "article_delta": -1,
+      "base_celex": "32022R2059",
+      "common_metadata_id_text_change_count": 0,
+      "empty_preamble_delta": 1,
+      "json_byte_identical": false,
+      "new_folder": "02022R2059-20250528",
+      "new_object_count": 17,
+      "object_delta": -1,
+      "old_folder": "32022R2059",
+      "old_object_count": 18,
+      "only_new_article_identity_count": 1,
+      "only_new_metadata_id_count": 17,
+      "only_old_article_identity_count": 2,
+      "only_old_metadata_id_count": 18,
+      "preamble_delta": 0,
+      "selected_identity_changed": true
+    },
+    {
+      "annex_delta": 0,
+      "article_delta": 0,
+      "base_celex": "32022R2060",
+      "common_metadata_id_text_change_count": 0,
+      "empty_preamble_delta": 1,
+      "json_byte_identical": false,
+      "new_folder": "02022R2060-20250528",
+      "new_object_count": 9,
+      "object_delta": 0,
+      "old_folder": "32022R2060",
+      "old_object_count": 9,
+      "only_new_article_identity_count": 0,
+      "only_new_metadata_id_count": 9,
+      "only_old_article_identity_count": 0,
+      "only_old_metadata_id_count": 9,
+      "preamble_delta": 0,
+      "selected_identity_changed": true
+    },
+    {
+      "annex_delta": 0,
+      "article_delta": 0,
+      "base_celex": "32023R0206",
+      "common_metadata_id_text_change_count": 0,
+      "empty_preamble_delta": 1,
+      "json_byte_identical": false,
+      "new_folder": "02023R0206-20260727",
+      "new_object_count": 6,
+      "object_delta": 0,
+      "old_folder": "32023R0206",
+      "old_object_count": 6,
+      "only_new_article_identity_count": 1,
+      "only_new_metadata_id_count": 6,
+      "only_old_article_identity_count": 1,
+      "only_old_metadata_id_count": 6,
+      "preamble_delta": 0,
+      "selected_identity_changed": true
+    }
+  ],
+  "network_used": false,
+  "object_delta_documents": [
+    {
+      "annex_delta": 0,
+      "article_delta": -1,
+      "base_celex": "32022R2059",
+      "common_metadata_id_text_change_count": 0,
+      "empty_preamble_delta": 1,
+      "json_byte_identical": false,
+      "new_folder": "02022R2059-20250528",
+      "new_object_count": 17,
+      "object_delta": -1,
+      "old_folder": "32022R2059",
+      "old_object_count": 18,
+      "only_new_article_identity_count": 1,
+      "only_new_metadata_id_count": 17,
+      "only_old_article_identity_count": 2,
+      "only_old_metadata_id_count": 18,
+      "preamble_delta": 0,
+      "selected_identity_changed": true
+    }
+  ],
+  "phase": "P2-05S3B",
+  "production_modified": false,
+  "stage3_differential_interpretation_authorized": true,
+  "stage3_rerun": false,
+  "stage3_semantic_seal_authorized": false,
+  "stage4_authorized": false,
+  "stage4_invoked": false
+}

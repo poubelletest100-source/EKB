@@ -1,0 +1,2354 @@
+{
+  "acquisition_invoked": false,
+  "canonical_audit_sha256": "4031e31674f2e6083c3d7179476e03f86064158ec2d5f589f380e6d4da819212",
+  "canonical_resume_sha256": "e8074de3dcd915ec89d0f3447af4ca36cc7297d65b130b36cea7239ca29d0359",
+  "canonical_stage2_modified": false,
+  "checks": {
+    "acquisition_not_invoked": true,
+    "canonical_audit_unchanged": true,
+    "canonical_resume_unchanged": true,
+    "canonical_source_map_256": true,
+    "canonical_xml_source_unchanged": true,
+    "crr_selected_identity_exact": true,
+    "head_unchanged": true,
+    "missing_xml_warnings_zero": true,
+    "modified_set_unchanged": true,
+    "network_not_used": true,
+    "parser_error_markers_zero": true,
+    "s2u_stage3_authorized": true,
+    "selected_identities_unique_256": true,
+    "stage3_duplicate_metadata_id_zero": true,
+    "stage3_json_documents_256": true,
+    "stage3_output_surface_green": true,
+    "stage3_summary_256_all_true": true,
+    "stage4_not_invoked": true,
+    "staged_unchanged": true,
+    "tag_unchanged": true,
+    "worktree_document_dirs_256": true
+  },
+  "classification": "P2_05S3A_REAL_CANONICAL_STAGE3_GREEN",
+  "document_rows": {
+    "02002L0087-20240109": {
+      "content_types": {
+        "article": 40,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 41
+    },
+    "02009L0065-20260416": {
+      "content_types": {
+        "article": 132,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 133
+    },
+    "02010L0043-20220801": {
+      "content_types": {
+        "article": 49,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 50
+    },
+    "02010L0044-20100710": {
+      "content_types": {
+        "article": 36,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 37
+    },
+    "02010R0584-20240714": {
+      "content_types": {
+        "article": 9,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 10
+    },
+    "02010R1093-20251231": {
+      "content_types": {
+        "article": 96,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 97
+    },
+    "02011L0061-20260416": {
+      "content_types": {
+        "article": 76,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 77
+    },
+    "02012R0648-20250117": {
+      "content_types": {
+        "article": 137,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 138
+    },
+    "02013L0036-20260711": {
+      "content_types": {
+        "article": 190,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 191
+    },
+    "02013R0231-20240212": {
+      "content_types": {
+        "article": 117,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 118
+    },
+    "02013R0345-20240109": {
+      "content_types": {
+        "article": 34,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 35
+    },
+    "02013R0346-20240109": {
+      "content_types": {
+        "article": 35,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 36
+    },
+    "02013R0575-20260626": {
+      "content_types": {
+        "article": 737,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 738
+    },
+    "02014L0049-20140702": {
+      "content_types": {
+        "article": 23,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 24
+    },
+    "02014L0059-20260511": {
+      "content_types": {
+        "article": 148,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 149
+    },
+    "02014R0183-20220711": {
+      "content_types": {
+        "article": 7,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 8
+    },
+    "02014R0241-20230509": {
+      "content_types": {
+        "article": 69,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 70
+    },
+    "02014R0528-20160602": {
+      "content_types": {
+        "article": 10,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 11
+    },
+    "02014R0529-20150709": {
+      "content_types": {
+        "article": 11,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 12
+    },
+    "02014R0596-20260605": {
+      "content_types": {
+        "article": 41,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 42
+    },
+    "02014R0650-20240328": {
+      "content_types": {
+        "article": 6,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 7
+    },
+    "02014R0909-20260117": {
+      "content_types": {
+        "article": 82,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 83
+    },
+    "02014R0926-20220306": {
+      "content_types": {
+        "article": 14,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 15
+    },
+    "02014R0945-20231017": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 3
+    },
+    "02014R1151-20221229": {
+      "content_types": {
+        "article": 6,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 7
+    },
+    "02014R1222-20211201": {
+      "content_types": {
+        "article": 7,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 8
+    },
+    "02015R0061-20220708": {
+      "content_types": {
+        "article": 40,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 41
+    },
+    "02015R0063-20260606": {
+      "content_types": {
+        "article": 25,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 26
+    },
+    "02015R2197-20231001": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 3
+    },
+    "02016R0100-20251211": {
+      "content_types": {
+        "article": 14,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 15
+    },
+    "02016R0101-20200626": {
+      "content_types": {
+        "article": 20,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 21
+    },
+    "02016R0438-20200401": {
+      "content_types": {
+        "article": 25,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 26
+    },
+    "02016R0522-20210101": {
+      "content_types": {
+        "article": 11,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 12
+    },
+    "02016R0958-20160617": {
+      "content_types": {
+        "article": 11,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 12
+    },
+    "02016R1011-20260101": {
+      "content_types": {
+        "article": 82,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 83
+    },
+    "02016R1075-20160708": {
+      "content_types": {
+        "article": 110,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 111
+    },
+    "02016R1646-20221017": {
+      "content_types": {
+        "article": 3,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 4
+    },
+    "02016R1799-20240725": {
+      "content_types": {
+        "article": 17,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 18
+    },
+    "02016R1801-20221225": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 3
+    },
+    "02016R2070-20250401": {
+      "content_types": {
+        "article": 7,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 8
+    },
+    "02017R0390-20170310": {
+      "content_types": {
+        "article": 42,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 43
+    },
+    "02017R0391-20180517": {
+      "content_types": {
+        "article": 3,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 4
+    },
+    "02017R1129-20260605": {
+      "content_types": {
+        "article": 51,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 52
+    },
+    "02018R1229-20240902": {
+      "content_types": {
+        "article": 43,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 44
+    },
+    "02019R0461-20190322": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 3
+    },
+    "02021R0451-20240901": {
+      "content_types": {
+        "article": 24,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 25
+    },
+    "02021R0453-20210316": {
+      "content_types": {
+        "article": 5,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 6
+    },
+    "02021R0622-20260331": {
+      "content_types": {
+        "article": 7,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 8
+    },
+    "02021R0763-20241227": {
+      "content_types": {
+        "article": 17,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 18
+    },
+    "02021R0931-20250525": {
+      "content_types": {
+        "article": 7,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 8
+    },
+    "02022R1622-20220921": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 3
+    },
+    "02022R2059-20250528": {
+      "content_types": {
+        "article": 16,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 17
+    },
+    "02022R2060-20250528": {
+      "content_types": {
+        "article": 8,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 9
+    },
+    "02022R2580-20221229": {
+      "content_types": {
+        "article": 13,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 14
+    },
+    "02022R2581-20221229": {
+      "content_types": {
+        "article": 4,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 5
+    },
+    "02023R0206-20260727": {
+      "content_types": {
+        "article": 5,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 6
+    },
+    "02023R1577-20250528": {
+      "content_types": {
+        "article": 6,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 7
+    },
+    "02023R2631-20240109": {
+      "content_types": {
+        "article": 73,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 74
+    },
+    "02024R0857-20250717": {
+      "content_types": {
+        "article": 27,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 28
+    },
+    "02024R1774-20240625": {
+      "content_types": {
+        "article": 42,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 43
+    },
+    "02024R2956-20241202": {
+      "content_types": {
+        "article": 7,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 8
+    },
+    "02024R3117-20251229": {
+      "content_types": {
+        "article": 26,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 27
+    },
+    "02024R3172-20260416": {
+      "content_types": {
+        "article": 32,
+        "preamble": 1
+      },
+      "empty_by_type": {
+        "preamble": 1
+      },
+      "object_count": 33
+    },
+    "32010R0583": {
+      "content_types": {
+        "annex": 3,
+        "article": 39,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 43
+    },
+    "32013R0447": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32013R0448": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32013R1024": {
+      "content_types": {
+        "article": 34,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 35
+    },
+    "32014R0342": {
+      "content_types": {
+        "annex": 1,
+        "article": 17,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 19
+    },
+    "32014R0468": {
+      "content_types": {
+        "article": 153,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 154
+    },
+    "32014R0523": {
+      "content_types": {
+        "article": 3,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 4
+    },
+    "32014R0524": {
+      "content_types": {
+        "article": 18,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 19
+    },
+    "32014R0525": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32014R0526": {
+      "content_types": {
+        "article": 4,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 5
+    },
+    "32014R0527": {
+      "content_types": {
+        "article": 6,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 7
+    },
+    "32014R0530": {
+      "content_types": {
+        "article": 3,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 4
+    },
+    "32014R0591": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32014R0593": {
+      "content_types": {
+        "annex": 1,
+        "article": 4,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 6
+    },
+    "32014R0594": {
+      "content_types": {
+        "annex": 1,
+        "article": 4,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 6
+    },
+    "32014R0602": {
+      "content_types": {
+        "article": 3,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 4
+    },
+    "32014R0620": {
+      "content_types": {
+        "annex": 2,
+        "article": 8,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 11
+    },
+    "32014R0694": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32014R0710": {
+      "content_types": {
+        "annex": 8,
+        "article": 22,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 31
+    },
+    "32014R1152": {
+      "content_types": {
+        "article": 5,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 6
+    },
+    "32014R1187": {
+      "content_types": {
+        "article": 8,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 9
+    },
+    "32014R1317": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32015L2392": {
+      "content_types": {
+        "article": 15,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 16
+    },
+    "32015R0062": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32015R0233": {
+      "content_types": {
+        "annex": 1,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 4
+    },
+    "32015R0488": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32015R0514": {
+      "content_types": {
+        "article": 15,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 16
+    },
+    "32015R0585": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32015R0850": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32015R0923": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32015R0942": {
+      "content_types": {
+        "annex": 2,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 5
+    },
+    "32015R1556": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32015R2344": {
+      "content_types": {
+        "annex": 1,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 4
+    },
+    "32016R0098": {
+      "content_types": {
+        "article": 38,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 39
+    },
+    "32016R0099": {
+      "content_types": {
+        "annex": 2,
+        "article": 25,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 28
+    },
+    "32016R0378": {
+      "content_types": {
+        "annex": 1,
+        "article": 3,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 5
+    },
+    "32016R0523": {
+      "content_types": {
+        "annex": 1,
+        "article": 3,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 5
+    },
+    "32016R0709": {
+      "content_types": {
+        "article": 8,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 9
+    },
+    "32016R0778": {
+      "content_types": {
+        "article": 8,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 9
+    },
+    "32016R0860": {
+      "content_types": {
+        "article": 10,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 11
+    },
+    "32016R0861": {
+      "content_types": {
+        "article": 3,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 4
+    },
+    "32016R0892": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32016R0908": {
+      "content_types": {
+        "annex": 1,
+        "article": 14,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 16
+    },
+    "32016R0909": {
+      "content_types": {
+        "annex": 1,
+        "article": 3,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 5
+    },
+    "32016R0911": {
+      "content_types": {
+        "article": 3,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 4
+    },
+    "32016R0957": {
+      "content_types": {
+        "annex": 1,
+        "article": 9,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 11
+    },
+    "32016R0959": {
+      "content_types": {
+        "annex": 3,
+        "article": 5,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 9
+    },
+    "32016R0960": {
+      "content_types": {
+        "article": 7,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 8
+    },
+    "32016R0962": {
+      "content_types": {
+        "annex": 2,
+        "article": 5,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 8
+    },
+    "32016R1052": {
+      "content_types": {
+        "article": 9,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 10
+    },
+    "32016R1055": {
+      "content_types": {
+        "article": 6,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 7
+    },
+    "32016R1212": {
+      "content_types": {
+        "annex": 2,
+        "article": 5,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 8
+    },
+    "32016R1400": {
+      "content_types": {
+        "article": 7,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 8
+    },
+    "32016R1401": {
+      "content_types": {
+        "article": 9,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 10
+    },
+    "32016R1434": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32016R1450": {
+      "content_types": {
+        "article": 9,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 10
+    },
+    "32016R1608": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32016R1712": {
+      "content_types": {
+        "annex": 1,
+        "article": 3,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 5
+    },
+    "32016R2227": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32017R0072": {
+      "content_types": {
+        "article": 7,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 8
+    },
+    "32017R0180": {
+      "content_types": {
+        "article": 12,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 13
+    },
+    "32017R0208": {
+      "content_types": {
+        "article": 3,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 4
+    },
+    "32017R0389": {
+      "content_types": {
+        "annex": 1,
+        "article": 9,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 11
+    },
+    "32017R0392": {
+      "content_types": {
+        "annex": 3,
+        "article": 96,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 100
+    },
+    "32017R0393": {
+      "content_types": {
+        "annex": 4,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 7
+    },
+    "32017R0394": {
+      "content_types": {
+        "annex": 6,
+        "article": 17,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 24
+    },
+    "32017R0461": {
+      "content_types": {
+        "annex": 2,
+        "article": 7,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 10
+    },
+    "32017R0867": {
+      "content_types": {
+        "article": 7,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 8
+    },
+    "32017R0954": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32017R1158": {
+      "content_types": {
+        "annex": 2,
+        "article": 6,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 9
+    },
+    "32017R1230": {
+      "content_types": {
+        "article": 5,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 6
+    },
+    "32017R1486": {
+      "content_types": {
+        "annex": 12,
+        "article": 3,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 16
+    },
+    "32017R2188": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32017R2241": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32018R0171": {
+      "content_types": {
+        "article": 7,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 8
+    },
+    "32018R0292": {
+      "content_types": {
+        "annex": 4,
+        "article": 12,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 17
+    },
+    "32018R0344": {
+      "content_types": {
+        "article": 7,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 8
+    },
+    "32018R0345": {
+      "content_types": {
+        "article": 14,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 15
+    },
+    "32018R0634": {
+      "content_types": {
+        "annex": 2,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 5
+    },
+    "32018R0688": {
+      "content_types": {
+        "annex": 11,
+        "article": 3,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 15
+    },
+    "32018R0728": {
+      "content_types": {
+        "article": 3,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 4
+    },
+    "32018R0815": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32018R0959": {
+      "content_types": {
+        "article": 46,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 47
+    },
+    "32018R1580": {
+      "content_types": {
+        "annex": 1,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 4
+    },
+    "32018R1618": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32018R1619": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32018R1620": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32018R1889": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32019R0348": {
+      "content_types": {
+        "annex": 3,
+        "article": 9,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 13
+    },
+    "32019R0439": {
+      "content_types": {
+        "annex": 14,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 17
+    },
+    "32019R0819": {
+      "content_types": {
+        "article": 13,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 14
+    },
+    "32019R0820": {
+      "content_types": {
+        "article": 7,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 8
+    },
+    "32019R0912": {
+      "content_types": {
+        "annex": 4,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 7
+    },
+    "32019R2028": {
+      "content_types": {
+        "annex": 2,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 5
+    },
+    "32019R2091": {
+      "content_types": {
+        "annex": 2,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 5
+    },
+    "32020R0125": {
+      "content_types": {
+        "annex": 2,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 5
+    },
+    "32020R0866": {
+      "content_types": {
+        "annex": 1,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 4
+    },
+    "32020R1212": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32020R1406": {
+      "content_types": {
+        "annex": 4,
+        "article": 13,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 18
+    },
+    "32020R2176": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32021L1270": {
+      "content_types": {
+        "article": 4,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 5
+    },
+    "32021R0070": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32021R0249": {
+      "content_types": {
+        "annex": 2,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 5
+    },
+    "32021R0424": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32021R0539": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32021R0598": {
+      "content_types": {
+        "annex": 4,
+        "article": 7,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 12
+    },
+    "32021R0930": {
+      "content_types": {
+        "article": 5,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 6
+    },
+    "32021R1043": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32021R1118": {
+      "content_types": {
+        "article": 4,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 5
+    },
+    "32021R1255": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32021R1340": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32021R1527": {
+      "content_types": {
+        "article": 4,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 5
+    },
+    "32021R1751": {
+      "content_types": {
+        "annex": 4,
+        "article": 3,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 8
+    },
+    "32021R1783": {
+      "content_types": {
+        "annex": 1,
+        "article": 3,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 5
+    },
+    "32021R1971": {
+      "content_types": {
+        "annex": 14,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 17
+    },
+    "32021R2005": {
+      "content_types": {
+        "annex": 2,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 5
+    },
+    "32021R2017": {
+      "content_types": {
+        "annex": 17,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 20
+    },
+    "32022R0192": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32022R0193": {
+      "content_types": {
+        "annex": 7,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 10
+    },
+    "32022R0439": {
+      "content_types": {
+        "article": 85,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 86
+    },
+    "32022R0676": {
+      "content_types": {
+        "article": 9,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 10
+    },
+    "32022R0786": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32022R0951": {
+      "content_types": {
+        "annex": 18,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 21
+    },
+    "32022R0954": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32022R1011": {
+      "content_types": {
+        "article": 7,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 8
+    },
+    "32022R1210": {
+      "content_types": {
+        "annex": 3,
+        "article": 4,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 8
+    },
+    "32022R1650": {
+      "content_types": {
+        "annex": 2,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 5
+    },
+    "32022R1930": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32022R1959": {
+      "content_types": {
+        "annex": 1,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 4
+    },
+    "32022R1994": {
+      "content_types": {
+        "annex": 24,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 27
+    },
+    "32022R2058": {
+      "content_types": {
+        "annex": 2,
+        "article": 8,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 11
+    },
+    "32022R2257": {
+      "content_types": {
+        "article": 4,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 5
+    },
+    "32022R2328": {
+      "content_types": {
+        "annex": 1,
+        "article": 4,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 6
+    },
+    "32022R2365": {
+      "content_types": {
+        "annex": 2,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 5
+    },
+    "32022R2554": {
+      "content_types": {
+        "article": 64,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 65
+    },
+    "32022R2579": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32023R0313": {
+      "content_types": {
+        "annex": 9,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 12
+    },
+    "32023R0511": {
+      "content_types": {
+        "article": 3,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 4
+    },
+    "32023R0662": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32023R0827": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32023R1578": {
+      "content_types": {
+        "article": 6,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 7
+    },
+    "32023R1626": {
+      "content_types": {
+        "article": 3,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 4
+    },
+    "32023R1718": {
+      "content_types": {
+        "annex": 2,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 5
+    },
+    "32023R2056": {
+      "content_types": {
+        "annex": 2,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 5
+    },
+    "32023R2779": {
+      "content_types": {
+        "annex": 1,
+        "article": 3,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 5
+    },
+    "32024R0348": {
+      "content_types": {
+        "annex": 18,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 21
+    },
+    "32024R0397": {
+      "content_types": {
+        "article": 22,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 23
+    },
+    "32024R0796": {
+      "content_types": {
+        "annex": 4,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 7
+    },
+    "32024R0855": {
+      "content_types": {
+        "annex": 4,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 7
+    },
+    "32024R0856": {
+      "content_types": {
+        "annex": 1,
+        "article": 6,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 8
+    },
+    "32024R0895": {
+      "content_types": {
+        "annex": 2,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 5
+    },
+    "32024R0910": {
+      "content_types": {
+        "annex": 7,
+        "article": 7,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 15
+    },
+    "32024R0911": {
+      "content_types": {
+        "article": 5,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 6
+    },
+    "32024R0912": {
+      "content_types": {
+        "article": 4,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 5
+    },
+    "32024R0913": {
+      "content_types": {
+        "annex": 5,
+        "article": 5,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 11
+    },
+    "32024R1085": {
+      "content_types": {
+        "article": 53,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 54
+    },
+    "32024R1502": {
+      "content_types": {
+        "article": 7,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 8
+    },
+    "32024R1505": {
+      "content_types": {
+        "article": 7,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 8
+    },
+    "32024R1618": {
+      "content_types": {
+        "annex": 3,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 6
+    },
+    "32024R1728": {
+      "content_types": {
+        "article": 4,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 5
+    },
+    "32024R1772": {
+      "content_types": {
+        "article": 13,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 14
+    },
+    "32024R1773": {
+      "content_types": {
+        "article": 11,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 12
+    },
+    "32024R1780": {
+      "content_types": {
+        "article": 16,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 17
+    },
+    "32024R1872": {
+      "content_types": {
+        "annex": 2,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 5
+    },
+    "32024R2795": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32025R0295": {
+      "content_types": {
+        "annex": 1,
+        "article": 7,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 9
+    },
+    "32025R0301": {
+      "content_types": {
+        "article": 7,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 8
+    },
+    "32025R0302": {
+      "content_types": {
+        "annex": 4,
+        "article": 9,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 14
+    },
+    "32025R0379": {
+      "content_types": {
+        "annex": 10,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 13
+    },
+    "32025R0420": {
+      "content_types": {
+        "article": 6,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 7
+    },
+    "32025R0532": {
+      "content_types": {
+        "article": 7,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 8
+    },
+    "32025R0753": {
+      "content_types": {
+        "annex": 1,
+        "article": 6,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 8
+    },
+    "32025R0754": {
+      "content_types": {
+        "article": 9,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 10
+    },
+    "32025R0755": {
+      "content_types": {
+        "article": 8,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 9
+    },
+    "32025R0789": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32025R0790": {
+      "content_types": {
+        "annex": 7,
+        "article": 29,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 37
+    },
+    "32025R0791": {
+      "content_types": {
+        "annex": 1,
+        "article": 43,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 45
+    },
+    "32025R0855": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32025R0878": {
+      "content_types": {
+        "article": 4,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 5
+    },
+    "32025R1190": {
+      "content_types": {
+        "annex": 8,
+        "article": 17,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 26
+    },
+    "32025R1265": {
+      "content_types": {
+        "annex": 1,
+        "article": 7,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 9
+    },
+    "32025R1311": {
+      "content_types": {
+        "annex": 1,
+        "article": 10,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 12
+    },
+    "32025R1496": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32025R2179": {
+      "content_types": {
+        "annex": 7,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 10
+    },
+    "32025R2180": {
+      "content_types": {
+        "article": 11,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 12
+    },
+    "32025R2303": {
+      "content_types": {
+        "annex": 3,
+        "article": 11,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 15
+    },
+    "32025R2338": {
+      "content_types": {
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 3
+    },
+    "32025R2475": {
+      "content_types": {
+        "annex": 1,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 4
+    },
+    "32026R0465": {
+      "content_types": {
+        "article": 11,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 12
+    },
+    "32026R0466": {
+      "content_types": {
+        "article": 11,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 12
+    },
+    "32026R0519": {
+      "content_types": {
+        "annex": 4,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 7
+    },
+    "32026R0543": {
+      "content_types": {
+        "annex": 2,
+        "article": 2,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 5
+    },
+    "32026R0544": {
+      "content_types": {
+        "annex": 8,
+        "article": 12,
+        "preamble": 1
+      },
+      "empty_by_type": {},
+      "object_count": 21
+    }
+  },
+  "execution": {
+    "missing_xml_warning_count": 0,
+    "network_attempts": [],
+    "parser_error_marker_count": 0,
+    "summary_entries": 256,
+    "summary_false_entries": []
+  },
+  "green": true,
+  "historical_b3c_oracle": {
+    "content_types": {
+      "annex": 338,
+      "article": 4580,
+      "preamble": 256
+    },
+    "document_count": 256,
+    "empty_preamble_count": 56,
+    "total_objects": 5174
+  },
+  "historical_delta": {
+    "annex": 0,
+    "article": -1,
+    "document_count": 0,
+    "empty_preamble": 5,
+    "preamble": 0,
+    "total_objects": -1
+  },
+  "output": {
+    "content_types": {
+      "annex": 338,
+      "article": 4579,
+      "preamble": 256
+    },
+    "document_count": 256,
+    "duplicate_metadata_id_count": 0,
+    "duplicate_metadata_ids": {},
+    "empty_by_type": {
+      "preamble": 61
+    },
+    "empty_json_files": [],
+    "empty_txt": [],
+    "green": true,
+    "invalid_json": [],
+    "metadata_id_count": 5173,
+    "missing_json": [],
+    "missing_txt": [],
+    "total_objects": 5173,
+    "unexpected_json": [],
+    "unexpected_txt": []
+  },
+  "phase": "P2-05S3A",
+  "run_at_local": "2026-08-18T22:48:05.771618+02:00",
+  "s2u_sha256": "07bd2305c791d90ac88b9105c0980a676d9cc5bbd563b55118d6c84395d6a518",
+  "source": {
+    "crr_selected_celex": "02013R0575-20260626",
+    "document_count": 256,
+    "xml_subtree_bytes": 681612243,
+    "xml_subtree_file_count": 1371,
+    "xml_subtree_fingerprint": "d650e633fcf4876611fa090223ef480f2610da2b4d92de1e9edd7112a58cddc5"
+  },
+  "stage4_invoked": false,
+  "timing": {
+    "combined_hms": "00:08:47",
+    "combined_seconds": 526.6537542000297,
+    "stage3_parser_hms": "00:08:45",
+    "stage3_parser_seconds": 524.8258057000348,
+    "worktree_build_hms": "00:00:02",
+    "worktree_build_seconds": 1.8279484999948181
+  },
+  "worktree": "C:\\Users\\amine\\Documents\\EURLEX-1008\\ekb rpc\\tests_manual\\test_p2_05s3a_canonical_stage3_run\\worktree_documents",
+  "xml_parser_sha256": "b518da829419b4588ff24e96efe993e9f3473a965654062163c46847beb1ca6f"
+}

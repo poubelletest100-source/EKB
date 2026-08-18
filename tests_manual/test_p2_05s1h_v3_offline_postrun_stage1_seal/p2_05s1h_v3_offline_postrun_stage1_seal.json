@@ -1,0 +1,236 @@
+{
+  "checks": {
+    "all_19_roots_in_stage2_scope": true,
+    "all_eligible_urls_https": true,
+    "eligible_https_urls_13": true,
+    "fresh_blank_url_celex_exact": true,
+    "fresh_https_root_count_13": true,
+    "ineligible_celex_exact": true,
+    "ineligible_roots_6": true,
+    "logical_multiset_exact_corrected_oracle": true,
+    "manifest_documents_19": true,
+    "manifest_downloaded_13": true,
+    "manifest_downloaded_celex_13": true,
+    "manifest_failed_zero": true,
+    "manifest_missing_celex_exact": true,
+    "manifest_missing_url_6": true,
+    "normalized_roots_19": true,
+    "per_root_relations_exact_frozen_oracle": true,
+    "physical_pdf_count_13": true,
+    "production_depth_default_1": true,
+    "recursive_attempted_zero": true,
+    "recursive_downloaded_zero": true,
+    "rts_columns_exact": true,
+    "rts_rows_349": true,
+    "seal_network_not_used": true,
+    "source_copy_exact": true,
+    "stage2_distribution_exact": true,
+    "stage2_fresh_scope_256": true,
+    "stage2_frozen_distribution_exact": true,
+    "stage2_frozen_scope_256": true,
+    "stage2_scope_exact_frozen": true,
+    "trace_all_classed_eligible_root": true,
+    "trace_all_https": true,
+    "trace_distinct_urls_13": true,
+    "trace_each_url_once_at_session_level": true,
+    "trace_logical_requests_13": true,
+    "trace_urls_exact_eligible_set": true
+  },
+  "classification": "P2_05S1H_V3_FINAL_STAGE1_STRICT_HTTPS_POSTRUN_SEAL_GREEN",
+  "contract": {
+    "https_eligible_roots": 13,
+    "missing_or_ineligible_roots": 6,
+    "rts_download_depth": 1,
+    "rts_rows": 349,
+    "source_roots": 19,
+    "stage2_scope": 256,
+    "stage2_scope_method": "MAIN Type/Year/Number + eli_scraper._related_documents"
+  },
+  "existing_run": {
+    "manifest_sha256": "2db90f8a06940be1d78797911e7aa109e37f963bba98808cf00405bd61411640",
+    "manifest_status_counts": {
+      "downloaded": 13,
+      "missing_url": 6
+    },
+    "network_distinct_url_count": 13,
+    "network_logical_request_count": 13,
+    "network_status_counts": {
+      "200": 13
+    },
+    "network_url_counts": {
+      "https://finance.ec.europa.eu/document/download/05e22832-b00c-4a2e-a075-c7182c5c275a_en?filename=eugbs-regulation-level-2-measures-full_en.pdf": 1,
+      "https://finance.ec.europa.eu/document/download/106e090a-1ce3-4e48-8a7c-bf7cbea839a9_en?filename=crr-level-2-measures-full_en.pdf": 1,
+      "https://finance.ec.europa.eu/document/download/2516c8b9-0c5b-4fd5-b131-a681bb916734_en?filename=eusef-regulation-level-2-measures-full_en.pdf": 1,
+      "https://finance.ec.europa.eu/document/download/2c50ca59-498b-4148-96a6-c136e4d479b4_en?filename=ssm-regulation-level-2-measures-full_en.pdf": 1,
+      "https://finance.ec.europa.eu/document/download/312d4f0b-eeaf-4913-b696-21d1164f3eaf_en?filename=aifmd-level-2-measures-full_en.pdf": 1,
+      "https://finance.ec.europa.eu/document/download/7a2d42d8-4b48-4e2e-9b4c-c4e9107686d1_en?filename=dora-level-2-measures-full_en.pdf": 1,
+      "https://finance.ec.europa.eu/document/download/a409de8b-4c2d-40b7-8407-f7430b73bc52_en?filename=crd4-level-2-measures-full_en.pdf": 1,
+      "https://finance.ec.europa.eu/document/download/a6cf5c3e-0e83-4bd9-a5d4-f996efcead0b_en?filename=brrd-level-2-measures-full_en.pdf": 1,
+      "https://finance.ec.europa.eu/document/download/aad1fe8a-e402-4b78-a436-3f234b31276f_en?filename=mar-level-2-measures-full_en.pdf": 1,
+      "https://finance.ec.europa.eu/document/download/b11fa6c3-8065-446e-928c-9bbe3c56bcc3_en?filename=euveca-regulation-level-2-measures-full_en.pdf": 1,
+      "https://finance.ec.europa.eu/document/download/ba660735-1cbd-4bf6-b611-b92f2fb080e9_en?filename=ucits-directive-level-2-measures-full_en.pdf": 1,
+      "https://finance.ec.europa.eu/document/download/be37ccd1-98a4-48f2-8180-fb6653d3d1de_en?filename=emir-level-2-measures-full_en.pdf": 1,
+      "https://finance.ec.europa.eu/document/download/e620323b-70d8-44bb-97f0-fc915b732d7f_en?filename=csdr-level-2-measures-full_en.pdf": 1
+    },
+    "pdf_inventory": {
+      "count": 13,
+      "sha256": "31f0c9e97d8bfa3bfd0cd3857395bd754fa8b55c3e931b89e9929b1f685ba66e",
+      "total_bytes": 1371883
+    },
+    "recursive_attempted": 0,
+    "recursive_downloaded": 0,
+    "rts_sha256": "4e78424b3257f36a17b0f4faac5b6163d5575dd96cbccf5bab43fa86b3e9ba74",
+    "source_sha256": "18e57b186bd907523ce483b4e97898c4aceb87f0f1fa564ea898ebd893dc51ce",
+    "trace_sha256": "12e9e3a46e5f7fa5730b4655ee76316634a947f88c1fde9aa09943e22b7067f4"
+  },
+  "frozen_hashes": {
+    "S1D": {
+      "actual": "895d2756595ae0155765d6154dc889c58503a2a171a3d120cb7fd24a5a0879f6",
+      "expected": "895d2756595ae0155765d6154dc889c58503a2a171a3d120cb7fd24a5a0879f6",
+      "pass": true,
+      "path": "tests_manual\\test_p2_05s1d_stage1_depth1_default_patch\\p2_05s1d_stage1_depth1_default_patch.json"
+    },
+    "S1E2": {
+      "actual": "b61e638da0cb4aa41f2d6729e2dc31fc4fa3fdfd2aa54bb089852518fd08033d",
+      "expected": "b61e638da0cb4aa41f2d6729e2dc31fc4fa3fdfd2aa54bb089852518fd08033d",
+      "pass": true,
+      "path": "tests_manual\\test_p2_05s1e2_stage1_https_url_contract_red\\p2_05s1e2_stage1_https_url_contract_red.json"
+    },
+    "S1F_v2": {
+      "actual": "5e852bf7c26fab0b6cf4f7f87bfac13e0a33347acb7bc1315f7ee6601a059b58",
+      "expected": "5e852bf7c26fab0b6cf4f7f87bfac13e0a33347acb7bc1315f7ee6601a059b58",
+      "pass": true,
+      "path": "tests_manual\\test_p2_05s1f_v2_stage1_https_url_patch\\p2_05s1f_v2_stage1_https_url_patch.json"
+    },
+    "S1G": {
+      "actual": "d9ba59681ef1b67f139828c7bb268aa461b14533e10928f830b79dc2d749c208",
+      "expected": "d9ba59681ef1b67f139828c7bb268aa461b14533e10928f830b79dc2d749c208",
+      "pass": true,
+      "path": "tests_manual\\test_p2_05s1g_stage1_https_url_contract_green\\p2_05s1g_stage1_https_url_contract_green.json"
+    },
+    "S1H_v2_script": {
+      "actual": "362a473e7254664d68e2a46b4ef7999f3c789c5dff9bc9c7c3c01a65b6ec7c83",
+      "expected": "362a473e7254664d68e2a46b4ef7999f3c789c5dff9bc9c7c3c01a65b6ec7c83",
+      "pass": true,
+      "path": "tmp\\p2_05s1h_v2_final_stage1_strict_https_recertification.py"
+    },
+    "certified_RTS": {
+      "actual": "dfd4133137492b2ea468462808dc362329bfd103e33db08192851f90cadd3f8a",
+      "expected": "dfd4133137492b2ea468462808dc362329bfd103e33db08192851f90cadd3f8a",
+      "pass": true,
+      "path": "e2e_runs\\p2_03_clean_full_auto\\data\\RTS_links.xlsx"
+    },
+    "certified_audit": {
+      "actual": "5ee1884977906637e1e2f3bcdf4eb3ef9ddcbd623c75449598eea95b22900e48",
+      "expected": "5ee1884977906637e1e2f3bcdf4eb3ef9ddcbd623c75449598eea95b22900e48",
+      "pass": true,
+      "path": "e2e_runs\\p2_03_clean_full_auto\\output\\audit\\PIPELINE_AUDIT.xlsx"
+    },
+    "certified_resume": {
+      "actual": "59f727a3fb4999402b6b2f3b67dfa4c0515adc0813a0ebf7a702b283041e4751",
+      "expected": "59f727a3fb4999402b6b2f3b67dfa4c0515adc0813a0ebf7a702b283041e4751",
+      "pass": true,
+      "path": "e2e_runs\\p2_03_clean_full_auto\\data\\input\\.eli_stage2_resume\\12a7ea55c59c6ec221ffdb689f0d1bf8129f9b75e2739029a00756830b064054.json"
+    },
+    "certified_source": {
+      "actual": "18e57b186bd907523ce483b4e97898c4aceb87f0f1fa564ea898ebd893dc51ce",
+      "expected": "18e57b186bd907523ce483b4e97898c4aceb87f0f1fa564ea898ebd893dc51ce",
+      "pass": true,
+      "path": "e2e_runs\\p2_03_clean_full_auto\\source\\TEXTS_EURLEX.xlsx"
+    },
+    "config": {
+      "actual": "2af955f5283008f7388cc86aa78ff89c5b17a3abd63610cd696453ec27173636",
+      "expected": "2af955f5283008f7388cc86aa78ff89c5b17a3abd63610cd696453ec27173636",
+      "pass": true,
+      "path": "config.py"
+    },
+    "stage1_source": {
+      "actual": "a1a6d8b7e231fa9badb4869035d8c493069524081f6559858805acbdeba9a727",
+      "expected": "a1a6d8b7e231fa9badb4869035d8c493069524081f6559858805acbdeba9a727",
+      "pass": true,
+      "path": "modules\\rts_download.py"
+    },
+    "stage2_source": {
+      "actual": "02df78f0d0c7ab92fb803ca2c281f65b6a3e0371297cfb31aaec3a048be0bf9c",
+      "expected": "02df78f0d0c7ab92fb803ca2c281f65b6a3e0371297cfb31aaec3a048be0bf9c",
+      "pass": true,
+      "path": "modules\\eli_scraper.py"
+    }
+  },
+  "phase": "P2-05S1H-v3",
+  "product": {
+    "blank_url_celex": [
+      "32002L0087",
+      "32010R1093",
+      "32014L0049",
+      "32014R0468",
+      "32016R1011",
+      "32017R1129"
+    ],
+    "columns": [
+      "CELEX",
+      "Type",
+      "Year",
+      "Number",
+      "URL_RTS",
+      "filename",
+      "Order",
+      "Category",
+      "Name",
+      "Code",
+      "Id",
+      "Related_to_URL",
+      "Related_to_Type",
+      "Related_to_Year",
+      "Related_to_Number",
+      "Related_to_CELEX"
+    ],
+    "corrected_oracle_multiset_sha256": "4fcb7c9da08256a430257d218b22129fab6db0fb4c7b1303cbf64e9bd589ed9a",
+    "fresh_multiset_sha256": "4fcb7c9da08256a430257d218b22129fab6db0fb4c7b1303cbf64e9bd589ed9a",
+    "fresh_per_root_relation_sha256": "99cd4b74eec8220a1a2ffcf2520189d81935f82bd5a0ad4ba0b49786f492fccb",
+    "frozen_per_root_relation_sha256": "99cd4b74eec8220a1a2ffcf2520189d81935f82bd5a0ad4ba0b49786f492fccb",
+    "rows": 349
+  },
+  "safety": {
+    "canonical_checkpoints_unchanged": true,
+    "canonical_data_unchanged": true,
+    "certified_workspace_unchanged": true,
+    "config_unchanged": true,
+    "confluence_not_contacted": true,
+    "head_unchanged": true,
+    "interrupted_workspace_unchanged": true,
+    "modified_set_unchanged": true,
+    "production_not_written": true,
+    "s1c_workspace_unchanged": true,
+    "s1h_core_product_unchanged_by_seal": true,
+    "seal_network_not_used": true,
+    "stage1_not_rerun": true,
+    "stage1_source_unchanged": true,
+    "stage2_not_executed": true,
+    "stage2_source_unchanged": true,
+    "stage3_not_executed": true,
+    "stage4_not_executed": true,
+    "stage5_not_executed": true,
+    "staged_unchanged": true,
+    "tag_unchanged": true
+  },
+  "stage1_audit": {
+    "path": "e2e_runs\\p2_05_stage1_final_strict_https_recertification_v2\\audit_tables\\Stage1_Audit.csv",
+    "rows": 349,
+    "sha256": "152520611bd918d7a642425ffd5f4c6ea6a122ab5a934145d89d04129de1c514"
+  },
+  "stage1_green": true,
+  "stage2_authorized": true,
+  "stage2_executed": false,
+  "stage2_scope": {
+    "count": 256,
+    "sha256": "b0bd6808d09b13188d3c0edd312c9972d1272cbe742650df804a18dc6b652de5",
+    "source_roots_all_present": true,
+    "type_distribution": {
+      "Directive": 10,
+      "Regulation": 246
+    }
+  },
+  "stage3_executed": false,
+  "workspace": "e2e_runs\\p2_05_stage1_final_strict_https_recertification_v2"
+}

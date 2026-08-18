@@ -113,8 +113,8 @@ def load_reference_excel(
     - une colonne CELEX ;
     - ou les colonnes Type / Year / Number.
 
-    Une URL PDF EUR-Lex est générée si aucune colonne URL n'existe ou si
-    une URL est vide.
+    Seules les URL_RTS HTTPS sont éligibles au téléchargement RTS ; toute
+    valeur absente, vide ou non-HTTPS est normalisée en chaîne vide.
     """
     path = Path(ref_file_path)
     if not path.is_file():
@@ -173,9 +173,12 @@ def load_reference_excel(
 
     def resolve_url(row: pd.Series) -> str:
         value = row.get("URL_RTS")
-        if pd.isna(value) or not str(value).strip():
-            return build_eurlex_pdf_url(row["CELEX"])
-        return str(value).strip()
+        if pd.isna(value):
+            return ""
+        url = str(value).strip()
+        if not url.lower().startswith("https://"):
+            return ""
+        return url
 
     df["URL_RTS"] = df.apply(resolve_url, axis=1)
     df["filename"] = df["CELEX"].astype(str) + ".pdf"

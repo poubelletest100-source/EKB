@@ -54,7 +54,7 @@ FILE_CLEANER_NAME = "NamedCharacterEntityReferencesHTML_XML.xlsx"
 # ---------------------------------------------------------------------------
 
 MAX_DEPTH = int(os.getenv("EKB_MAX_DEPTH", "4"))
-RTS_DOWNLOAD_DEPTH = int(os.getenv("EKB_RTS_DOWNLOAD_DEPTH", "4"))
+RTS_DOWNLOAD_DEPTH = int(os.getenv("EKB_RTS_DOWNLOAD_DEPTH", "1"))
 ELI_MAX_RECURSION = int(os.getenv("EKB_ELI_MAX_RECURSION", "3"))
 
 
